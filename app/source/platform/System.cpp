@@ -131,6 +131,13 @@ namespace platform
         return changed;
     }
 
+    core::Language systemLanguage()
+    {
+        u8 language = 0;
+
+        return R_SUCCEEDED(CFGU_GetSystemLanguage(&language)) && language == CFG_LANGUAGE_JP ? core::Language::Japanese : core::Language::English;
+    }
+
     bool inputText(const std::string &hint, const std::string &accept, int maxLength, std::string &text)
     {
         static SwkbdState   keyboard;

@@ -54,5 +54,6 @@ namespace platform
         core::Battery   _battery;
     };
 
-    bool        inputText(const std::string &hint, const std::string &accept, int maxLength, std::string &text);
+    core::Language  systemLanguage();
+    bool            inputText(const std::string &hint, const std::string &accept, int maxLength, std::string &text);
 }

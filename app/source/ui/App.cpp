@@ -80,7 +80,7 @@ namespace ui
             return false;
 
         _startup = _installer.start();
-        _settings = loadSettings(_sd, _installer.layout().home + kSettingsName);
+        _settings = loadSettings(_sd, _installer.layout().home + kSettingsName, platform::systemLanguage());
         setLanguage(_settings.language);
         _canvas.setTheme(kThemes[_settings.theme]);
         _status.init();

@@ -9,7 +9,7 @@ include $(DEVKITARM)/3ds_rules
 
 -include $(TOPDIR)/local.mk
 
-VERSION     := 0.0.0
+VERSION     := 0.0.1
 CATALOG_URL ?= https://github.com/Yota1430/3gxStore/releases/download/catalog/catalog.json
 APP_URL     ?= https://github.com/Yota1430/3gxStore/releases/download/catalog/app.json
 API_URL     ?= https://api.github.com

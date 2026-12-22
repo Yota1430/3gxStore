@@ -15,6 +15,6 @@ namespace core
         bool        updatesCatalog = true;
     };
 
-    Settings    loadSettings(FileSystem &fs, const std::string &path);
+    Settings    loadSettings(FileSystem &fs, const std::string &path, Language systemLanguage);
     bool        saveSettings(FileSystem &fs, const std::string &path, const Settings &settings);
 }

@@ -8,10 +8,11 @@ namespace core
 
     static bool readSwitch(const Json &json) { return json.type() != Json::Type::Bool || json.boolean(); }
 
-    Settings loadSettings(FileSystem &fs, const std::string &path)
+    Settings loadSettings(FileSystem &fs, const std::string &path, Language systemLanguage)
     {
         Settings settings;
 
+        settings.language = systemLanguage;
         for (const std::string &candidate : { path, path + ".new" })
         {
             std::string text, error;

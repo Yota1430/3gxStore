@@ -1,0 +1,1673 @@
+{
+ "repos": {
+  "ponpoko094/Colorful-MHX3gx": {
+   "items": [
+    {
+     "id": "colorful-mhx",
+     "name": "Colorful MHX3gx",
+     "reading": "からふる",
+     "titles": [
+      "0004000000155400"
+     ],
+     "description": "Cheats for Monster Hunter X. About 200 codes.",
+     "ja": {
+      "description": "モンスターハンタークロスのチート。約 200 種類。"
+     }
+    }
+   ]
+  },
+  "Cracko298/megapackPlugin": {
+   "items": [
+    {
+     "id": "megapack-plugin",
+     "name": "megapackPlugin",
+     "reading": "まいんくらふと",
+     "titles": [
+      "000400000017FD00",
+      "00040000001B8700",
+      "000400000017CA00"
+     ],
+     "description": "Settings and extras for the Minecraft Modernization Megapack.",
+     "ja": {
+      "description": "Minecraft の Modernization Megapack 用の設定と便利機能。"
+     }
+    }
+   ]
+  },
+  "zaksabeast/Pokemon-Bank-Offline-Mod": {
+   "items": [
+    {
+     "id": "bank-offline",
+     "name": "Pokemon Bank Offline Mod",
+     "reading": "ぽけもんばんく",
+     "titles": [
+      "00040000000C9B00"
+     ],
+     "description": "Use Pokemon Bank offline. No longer developed; the author recommends another patch.",
+     "ja": {
+      "description": "ポケモンバンクをオフラインで使う。開発は終了し、作者は別のパッチをすすめている。"
+     }
+    }
+   ]
+  },
+  "KRTSD-0823/MH4G-3gx": {
+   "items": [
+    {
+     "id": "mh4g-3gx",
+     "name": "MH4G-3gx",
+     "reading": "もんすたーはんたー",
+     "titles": [
+      "000400000011D700"
+     ],
+     "description": "Cheats for Monster Hunter 4G: HP and item counts.",
+     "ja": {
+      "description": "モンスターハンター4G のチート。HP、アイテムの数。"
+     }
+    }
+   ]
+  },
+  "skrimby1/controlmole-3ds": {
+   "items": [
+    {
+     "id": "controlmole",
+     "name": "ControlMole",
+     "reading": "こんとろーるもーる",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Set a play time and get told when it is up. Also available as an app (see source).",
+     "ja": {
+      "description": "遊ぶ時間を決めておくと、時間になったら知らせる。英語。専用アプリもある(配布元)。"
+     }
+    }
+   ]
+  },
+  "andrey545454/ASL-AutoShinyLegends": {
+   "items": [
+    {
+     "id": "asl-legends",
+     "name": "ASL AutoShinyLegends",
+     "reading": "いろちがい",
+     "titles": [
+      "0004000000171000",
+      "0004000000171100",
+      "0004000000171200",
+      "0004000000172800"
+     ],
+     "description": "Finds shiny legendaries automatically in VC Pokemon Red, Blue, Yellow and Crystal (English versions).",
+     "ja": {
+      "description": "VC のポケモン 赤・青・ピカチュウ・クリスタル(英語版)で、色違いの伝説を自動で探す。英語。"
+     }
+    }
+   ]
+  },
+  "Yota1430/Yota-Plugin.3gx": {
+   "items": [
+    {
+     "id": "yota-busters",
+     "name": "Yota Plugin (Busters)",
+     "reading": "Yota Plugin (バスターズ) よたぷらぐいん ばすたーず",
+     "titles": [
+      "000400000016C700",
+      "000400000016C600"
+     ],
+     "description": "Cheats and tools for Yo-kai Watch Busters: Red Cat Team and White Dog Squad. In Japanese.",
+     "match": "^YotaPlugin(-Busters)?\\.3gx$",
+     "ja": {
+      "name": "Yota Plugin (バスターズ)",
+      "description": "妖怪ウォッチバスターズ 赤猫団・白犬隊のチートと便利ツール。"
+     }
+    },
+    {
+     "id": "yota-shinuchi",
+     "name": "Yota Plugin (Shinuchi)",
+     "reading": "Yota Plugin (真打) よたぷらぐいん しんうち",
+     "titles": [
+      "0004000000155100"
+     ],
+     "description": "Cheats and tools for Yo-kai Watch 2: Shinuchi. In Japanese.",
+     "match": "-Shinuchi\\.3gx$",
+     "ja": {
+      "name": "Yota Plugin (真打)",
+      "description": "妖怪ウォッチ2 真打のチートと便利ツール。"
+     }
+    },
+    {
+     "id": "yota-gansohonke",
+     "name": "Yota Plugin (Ganso/Honke)",
+     "reading": "Yota Plugin (元祖・本家) よたぷらぐいん がんそ ほんけ",
+     "titles": [
+      "000400000012F900",
+      "000400000012F800"
+     ],
+     "description": "Cheats and tools for Yo-kai Watch 2: Ganso and Honke. In Japanese.",
+     "match": "-GansoHonke\\.3gx$",
+     "ja": {
+      "name": "Yota Plugin (元祖・本家)",
+      "description": "妖怪ウォッチ2 元祖・本家のチートと便利ツール。"
+     }
+    },
+    {
+     "id": "yota-sukiyaki",
+     "name": "Yota Plugin (Sukiyaki)",
+     "reading": "Yota Plugin (スキヤキ) よたぷらぐいん すきやき",
+     "titles": [
+      "00040000001AF400"
+     ],
+     "description": "Cheats and tools for Yo-kai Watch 3: Sukiyaki. In Japanese.",
+     "match": "-Sukiyaki\\.3gx$",
+     "ja": {
+      "name": "Yota Plugin (スキヤキ)",
+      "description": "妖怪ウォッチ3 スキヤキのチートと便利ツール。"
+     }
+    },
+    {
+     "id": "yota-busters2",
+     "name": "Yota Plugin (Busters 2)",
+     "reading": "Yota Plugin (バスターズ2) よたぷらぐいん ばすたーず2",
+     "titles": [
+      "00040000001C9400",
+      "00040000001C9C00"
+     ],
+     "description": "Cheats and tools for Yo-kai Watch Busters 2: Sword and Magnum. In Japanese.",
+     "match": "-Busters2\\.3gx$",
+     "ja": {
+      "name": "Yota Plugin (バスターズ2)",
+      "description": "妖怪ウォッチバスターズ2 ソード・マグナムのチートと便利ツール。"
+     }
+    },
+    {
+     "id": "yota-nocheat",
+     "name": "Yota Plugin (Nocheat)",
+     "reading": "よたぷらぐいん のーちーと",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Tools only, for any game. No game-specific cheats. In Japanese.",
+     "match": "-Nocheat\\.3gx$",
+     "ja": {
+      "description": "どのゲームでも使える便利ツールだけの版。ゲームごとのチートは入っていない。"
+     }
+    }
+   ]
+  },
+  "Yota1430/Yo-kai-Watch2.3gx": {
+   "items": [
+    {
+     "id": "yota-yw2-old",
+     "name": "Yo-kai Watch2 (Yota, old)",
+     "reading": "Yo-kai Watch2 (Yota・旧) ようかいうぉっち2",
+     "titles": [
+      "0004000000155100"
+     ],
+     "description": "For Yo-kai Watch 2: Shinuchi. No longer developed.",
+     "ja": {
+      "name": "Yo-kai Watch2 (Yota・旧)",
+      "description": "妖怪ウォッチ2 真打用。開発は終了している。"
+     }
+    }
+   ]
+  },
+  "vanituser-p479/vanit-y1-plugin": {
+   "items": [
+    {
+     "id": "vanit-yw1-kr",
+     "name": "vanit (Yo-kai Watch KR)",
+     "reading": "vanit (妖怪ウォッチ・韓国版) ようかいうぉっち",
+     "titles": [
+      "0004000000167600"
+     ],
+     "description": "Cheats for the Korean version of Yo-kai Watch. In Korean.",
+     "ja": {
+      "name": "vanit (妖怪ウォッチ・韓国版)",
+      "description": "韓国版 妖怪ウォッチのチート。韓国語。"
+     }
+    }
+   ]
+  },
+  "vanituser-p479/vanit-busters-plugin": {
+   "items": [
+    {
+     "id": "vanit-busters-kr",
+     "name": "vanit (Busters KR)",
+     "reading": "vanit (バスターズ・韓国版) ようかいうぉっちばすたーず",
+     "titles": [
+      "00040000001CED00",
+      "00040000001CF200"
+     ],
+     "description": "Cheats for the Korean version of Yo-kai Watch Busters. In Korean.",
+     "ja": {
+      "name": "vanit (バスターズ・韓国版)",
+      "description": "韓国版 妖怪ウォッチバスターズのチート。韓国語。"
+     }
+    }
+   ]
+  },
+  "TaiyakiSontyo/PokemonXY": {
+   "items": [
+    {
+     "id": "noel-pokemonxy",
+     "name": "PokemonXY (noel)",
+     "reading": "ぽけもん",
+     "titles": [
+      "0004000000055D00",
+      "0004000000055E00"
+     ],
+     "description": "Cheats for Pokemon X and Y.",
+     "ja": {
+      "description": "ポケモン X・Y のチート。"
+     }
+    }
+   ]
+  },
+  "vanituser-p479/vanit-y2-plugin": {
+   "items": [
+    {
+     "id": "vanit-yw2-kr",
+     "name": "vanit (Yo-kai Watch 2 KR)",
+     "reading": "vanit (妖怪ウォッチ2 真打・韓国版) ようかいうぉっち2",
+     "titles": [
+      "00040000001B2A00"
+     ],
+     "description": "Cheats for the Korean version of Yo-kai Watch 2: Shinuchi. In Korean.",
+     "ja": {
+      "name": "vanit (妖怪ウォッチ2 真打・韓国版)",
+      "description": "韓国版 妖怪ウォッチ2 真打のチート。韓国語。"
+     }
+    }
+   ]
+  },
+  "mnaoki20081106-afk/Snackworld.3gx": {
+   "items": [
+    {
+     "id": "snackworld",
+     "name": "Snackworld.3gx",
+     "reading": "すなっくわーるど",
+     "titles": [
+      "00040000001C1800"
+     ],
+     "description": "Cheats for Snack World: Trejarers.",
+     "ja": {
+      "description": "スナックワールド トレジャラーズのチート。"
+     }
+    }
+   ]
+  },
+  "mattvideoproductions/Minecraft3D": {
+   "items": [
+    {
+     "id": "minecraft3d",
+     "name": "Minecraft3D",
+     "reading": "まいんくらふと",
+     "titles": [],
+     "description": "Adds stereoscopic 3D to Minecraft.",
+     "ja": {
+      "description": "Minecraft を立体視にする。英語。"
+     }
+    }
+   ]
+  },
+  "Elves-263/Ywb2_3GX": {
+   "items": [
+    {
+     "id": "ywb2-elves",
+     "name": "Ywb2_3GX",
+     "reading": "ようかいうぉっちばすたーず2",
+     "titles": [
+      "00040000001C9400",
+      "00040000001C9C00"
+     ],
+     "description": "For Yo-kai Watch Busters 2. The author gives no description.",
+     "ja": {
+      "description": "妖怪ウォッチバスターズ2 用。作者の説明はない。"
+     }
+    }
+   ]
+  },
+  "Kou1236/CelebiHunter": {
+   "items": [
+    {
+     "id": "celebi-reset",
+     "name": "CelebiHunter (Reset)",
+     "reading": "せれびぃ くりすたる",
+     "titles": [],
+     "description": "Resets automatically to find a shiny Celebi in VC Crystal (English version).",
+     "match": "^Reset\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのセレビィを自動でリセットして探す。"
+     }
+    },
+    {
+     "id": "celebi-rng",
+     "name": "CelebiHunter (RNG)",
+     "reading": "せれびぃ くりすたる",
+     "titles": [],
+     "description": "Uses RNG to get a shiny Celebi in VC Crystal (English version).",
+     "match": "^RNG\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのセレビィを乱数で狙う。"
+     }
+    }
+   ]
+  },
+  "SlabyLol/MiniGrok3DS": {
+   "items": [
+    {
+     "id": "minigrok",
+     "name": "MiniGrok",
+     "reading": "みにぐろっく",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "An AI assistant you can use during a game.",
+     "ja": {
+      "description": "ゲーム中に使える AI のアシスタント。英語。"
+     }
+    }
+   ]
+  },
+  "TaiyakiSontyo/Marine3gx": {
+   "items": [
+    {
+     "id": "marine",
+     "name": "Marine3gx",
+     "reading": "まりん でんぱにんげん",
+     "titles": [
+      "0004000000125D00"
+     ],
+     "description": "For Denpa Men RPG Free! (1.17.0).",
+     "ja": {
+      "description": "電波人間のRPG FREE!(1.17.0)用。"
+     }
+    }
+   ]
+  },
+  "tumes/rusty-shop": {
+   "items": [
+    {
+     "id": "rusty-shop",
+     "name": "Rusty's Shop",
+     "reading": "だるめし",
+     "titles": [
+      "0004000000106400"
+     ],
+     "description": "Makes the shop in Rusty's Real Deal Baseball (US) work again.",
+     "ja": {
+      "description": "Rusty's Real Deal Baseball(北米版)のお店を、もう一度使えるようにする。英語。"
+     }
+    }
+   ]
+  },
+  "RemSempai-256/RemNew_YWBS-0.0.8-": {
+   "items": [
+    {
+     "id": "remnew-ywbs",
+     "name": "RemNew YWBS 0.0.8",
+     "reading": "れむ ようかいうぉっちばすたーず",
+     "titles": [
+      "000400000016C600"
+     ],
+     "description": "For Yo-kai Watch Busters: White Dog Squad. Contains test codes.",
+     "ja": {
+      "description": "妖怪ウォッチバスターズ 白犬隊用。テスト中のコードが入っている。"
+     }
+    }
+   ]
+  },
+  "meerok/InGameMusic3DS": {
+   "items": [
+    {
+     "id": "ingamemusic",
+     "name": "InGameMusic3DS",
+     "reading": "おんがく",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Plays MP3 files from the SD card during a game.",
+     "ja": {
+      "description": "SD の MP3 を、ゲーム中に流す。英語。"
+     }
+    }
+   ]
+  },
+  "fabricioply/ocarina-3ds": {
+   "items": [
+    {
+     "id": "ocarina-mic",
+     "name": "ocarina-3ds",
+     "reading": "ぜるだ ときのおかりな",
+     "titles": [],
+     "description": "Play the ocarina by whistling or humming in Ocarina of Time 3D (US).",
+     "ja": {
+      "description": "時のオカリナ 3D(北米版)で、口笛や鼻歌でオカリナを吹く。英語。"
+     }
+    }
+   ]
+  },
+  "mattvideoproductions/Terraria3D": {
+   "items": [
+    {
+     "id": "terraria3d",
+     "name": "Terraria3D",
+     "reading": "てらりあ",
+     "titles": [],
+     "description": "Adds stereoscopic 3D to Terraria.",
+     "match": "^Terraria3D\\.3gx$",
+     "ja": {
+      "description": "テラリアを立体視にする。英語。"
+     }
+    },
+    {
+     "id": "terraria3d-old",
+     "name": "Terraria3D (Old 3DS)",
+     "reading": "てらりあ",
+     "titles": [],
+     "description": "Adds stereoscopic 3D to Terraria. For Old 3DS.",
+     "match": "Old3DS\\.3gx$",
+     "ja": {
+      "description": "テラリアを立体視にする。Old 3DS 用。英語。"
+     }
+    }
+   ]
+  },
+  "thetalldutchie/Pokemon-Sun-and-Moon-3D": {
+   "items": [
+    {
+     "id": "pokemon-sm-3d",
+     "name": "Pokemon Sun and Moon 3D",
+     "reading": "ぽけもん さん むーん",
+     "titles": [
+      "0004000000164800",
+      "0004000000175E00"
+     ],
+     "description": "Adds stereoscopic 3D to Pokemon Sun and Moon. Experimental; may run slowly.",
+     "ja": {
+      "description": "ポケモン サン・ムーンを立体視にする。試験中で、遅くなることがある。英語。"
+     }
+    }
+   ]
+  },
+  "mainexploit/mk7-tt-revamp": {
+   "items": [
+    {
+     "id": "mk7-tt",
+     "name": "Time Trials Revamped",
+     "reading": "まりおかーと7",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "For Mario Kart 7 time trials.",
+     "ja": {
+      "description": "マリオカート7 のタイムアタック用。英語。"
+     }
+    }
+   ]
+  },
+  "IcefirePhoenix/Tricord_3DS_Plugin": {
+   "items": [
+    {
+     "id": "tricord",
+     "name": "Tricord",
+     "reading": "ぜるだ とらいふぉーす3じゅうし",
+     "titles": [
+      "0004000000176E00",
+      "0004000000176F00",
+      "0004000000177000"
+     ],
+     "description": "Tools for Zelda: Tri Force Heroes.",
+     "ja": {
+      "description": "トライフォース3銃士の便利ツール。英語。"
+     }
+    }
+   ]
+  },
+  "Stevelee72/InazumaElevenCTRPF": {
+   "items": [
+    {
+     "id": "inazuma",
+     "name": "InazumaElevenCTRPF",
+     "reading": "いなずまいれぶん",
+     "titles": [],
+     "description": "Cheats for the Inazuma Eleven series.",
+     "ja": {
+      "description": "イナズマイレブンのシリーズ用のチート。英語。"
+     }
+    }
+   ]
+  },
+  "SirWaffly/luma-plugin-3dsrpc": {
+   "items": [
+    {
+     "id": "3dsrpc",
+     "name": "3dsrpc",
+     "reading": "でぃすこーど",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Shows the game you are playing on Discord. Needs extra setup (see source).",
+     "ja": {
+      "description": "遊んでいるゲームを Discord に出す。別の準備がいる(配布元)。英語。"
+     }
+    }
+   ]
+  },
+  "Roman808808/3DS-Auto-Shiny-Hunter": {
+   "items": [
+    {
+     "id": "auto-shiny",
+     "name": "Auto Shiny Hunter",
+     "reading": "いろちがい ぽけもん",
+     "titles": [
+      "000400000011C400",
+      "000400000011C500",
+      "0004000000164800",
+      "0004000000175E00",
+      "00040000001B5000",
+      "00040000001B5100"
+     ],
+     "description": "Resets automatically until a shiny appears. For ORAS, SM and USUM.",
+     "ja": {
+      "description": "色違いが出るまで、自動でリセットする。ORAS・SM・USUM。英語。"
+     }
+    }
+   ]
+  },
+  "zaksabeast/PokeReader": {
+   "items": [
+    {
+     "id": "pokereader",
+     "name": "PokeReader",
+     "reading": "ぽけりーだー らんすう",
+     "titles": [],
+     "description": "Shows information for Pokemon RNG on screen.",
+     "ja": {
+      "description": "ポケモンの乱数調整に使う情報を画面に出す。英語。"
+     }
+    }
+   ]
+  },
+  "DarkFlare69/MK7-Online-NTR-Plugin-v3": {
+   "items": [
+    {
+     "id": "mk7-ntr-v3",
+     "name": "MK7 NTR Plugin v3",
+     "reading": "まりおかーと7",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "Cheats for Mario Kart 7. Online use can get you banned and spoil the game for others.",
+     "ja": {
+      "description": "マリオカート7 のチート。英語。オンラインで使うと、停止になったり、相手の迷惑になったりする。"
+     }
+    }
+   ]
+  },
+  "STBrian/LunaCore": {
+   "items": [
+    {
+     "id": "lunacore",
+     "name": "LunaCore",
+     "reading": "るなこあ まいんくらふと",
+     "titles": [
+      "000400000017FD00",
+      "00040000001B8700",
+      "000400000017CA00"
+     ],
+     "description": "Runs Lua scripts in Minecraft.",
+     "match": "^LunaCore\\.3gx$",
+     "ja": {
+      "description": "Minecraft で Lua のスクリプトを動かす。英語。"
+     }
+    },
+    {
+     "id": "lunacore-jit",
+     "name": "LunaCore (JIT)",
+     "reading": "るなこあ まいんくらふと",
+     "titles": [
+      "000400000017FD00",
+      "00040000001B8700",
+      "000400000017CA00"
+     ],
+     "description": "The faster version of LunaCore.",
+     "match": "jit\\.3gx$",
+     "ja": {
+      "description": "LunaCore の速い版。英語。"
+     }
+    }
+   ]
+  },
+  "LittleCube-hax/albw-ap-plugin": {
+   "items": [
+    {
+     "id": "albw-ap",
+     "name": "ALBW AP",
+     "reading": "ぜるだ かみがみのとらいふぉーす2",
+     "titles": [
+      "00040000000EC300"
+     ],
+     "description": "Connects Zelda: A Link Between Worlds (US) to Archipelago. Needs extra setup (see source).",
+     "ja": {
+      "description": "神々のトライフォース2(北米版)を Archipelago につなぐ。別の準備がいる(配布元)。英語。"
+     }
+    }
+   ]
+  },
+  "David-Darras/gen6-studio-plugin": {
+   "items": [
+    {
+     "id": "sango",
+     "name": "Sango Plugin",
+     "reading": "ぽけもん あるふぁさふぁいあ",
+     "titles": [
+      "000400000011C500"
+     ],
+     "description": "For modding Pokemon Alpha Sapphire in C++.",
+     "match": "^sango_plugin(-release)?\\.3gx$",
+     "ja": {
+      "description": "アルファサファイアを C++ で改造するためのもの。英語。"
+     }
+    }
+   ]
+  },
+  "meerok/MeerCheatManager3ds": {
+   "items": [
+    {
+     "id": "mcm3",
+     "name": "McM3",
+     "reading": "みーあ ちーと",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Manages cheats for more than 640 games. The author says it may not work at the moment.",
+     "ja": {
+      "description": "640 本以上のゲームのチートを管理する。作者によると、いまは動かないことがある。英語。"
+     }
+    }
+   ]
+  },
+  "yorkedegg/tonic": {
+   "items": [
+    {
+     "id": "tonic",
+     "name": "tonic",
+     "reading": "まいんくらふと",
+     "titles": [],
+     "description": "Connects Minecraft (US) to Java Edition servers. Needs setup on the server (see source).",
+     "ja": {
+      "description": "Minecraft(北米版)から Java 版のサーバーにつなぐ。サーバー側の準備がいる(配布元)。英語。"
+     }
+    }
+   ]
+  },
+  "icebreaker2718/kotoba-3ds": {
+   "items": [
+    {
+     "id": "kotoba",
+     "name": "Kotoba3DS",
+     "reading": "ことば じしょ",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Reads Japanese text on the game screen and looks it up in a dictionary. For New 3DS. Needs separate data (see source).",
+     "match": "^Kotoba3DS\\.3gx$",
+     "ja": {
+      "description": "ゲーム画面の日本語を読み取って、辞書で調べる。New 3DS 用。データが別にいる(配布元)。英語。"
+     }
+    }
+   ]
+  },
+  "raicool/ctr-plugin": {
+   "items": [
+    {
+     "id": "raicool-mk7",
+     "name": "ctr-plugin (MK7)",
+     "reading": "まりおかーと7",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "Basic cheats for Mario Kart 7.",
+     "ja": {
+      "description": "マリオカート7 の基本的なチート。英語。"
+     }
+    }
+   ]
+  },
+  "FoofooTheGuy/Battle-Cats-Pop-The.-3DS-Plugin": {
+   "items": [
+    {
+     "id": "battle-cats",
+     "name": "Battle Cats Plugin",
+     "reading": "にゃんこだいせんそう",
+     "titles": [
+      "000400000015DA00",
+      "000400000018BC00",
+      "000400000018F500"
+     ],
+     "description": "Cheats for The Battle Cats POP!",
+     "ja": {
+      "description": "とびだす!にゃんこ大戦争のチート。英語。"
+     }
+    }
+   ]
+  },
+  "ilex-labs/crystal-auto-reset": {
+   "items": [
+    {
+     "id": "crystal-hooh",
+     "name": "crystal-auto-reset (HoOh)",
+     "reading": "くりすたる いろちがい ほうおう",
+     "titles": [],
+     "description": "Resets automatically until a shiny Ho-Oh appears in VC Crystal (English version).",
+     "match": "^HoOh\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのホウオウが出るまで自動でリセットする。英語。"
+     }
+    },
+    {
+     "id": "crystal-lugia",
+     "name": "crystal-auto-reset (Lugia)",
+     "reading": "くりすたる いろちがい るぎあ",
+     "titles": [],
+     "description": "Resets automatically until a shiny Lugia appears in VC Crystal (English version).",
+     "match": "^Lugia\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのルギアが出るまで自動でリセットする。英語。"
+     }
+    },
+    {
+     "id": "crystal-snorlax",
+     "name": "crystal-auto-reset (Snorlax)",
+     "reading": "くりすたる いろちがい かびごん",
+     "titles": [],
+     "description": "Resets automatically until a shiny Snorlax appears in VC Crystal (English version).",
+     "match": "^Snorlax\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのカビゴンが出るまで自動でリセットする。英語。"
+     }
+    },
+    {
+     "id": "crystal-suicune",
+     "name": "crystal-auto-reset (Suicune)",
+     "reading": "くりすたる いろちがい すいくん",
+     "titles": [],
+     "description": "Resets automatically until a shiny Suicune appears in VC Crystal (English version).",
+     "match": "^Suicune\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのスイクンが出るまで自動でリセットする。英語。"
+     }
+    },
+    {
+     "id": "crystal-shinybeastfinder",
+     "name": "crystal-auto-reset (ShinyBeastFinder)",
+     "reading": "くりすたる いろちがい らいこう えんてい",
+     "titles": [],
+     "description": "Resets automatically until a shiny Raikou or Entei appears in VC Crystal (English version).",
+     "match": "^ShinyBeastFinder\\.3gx$",
+     "ja": {
+      "description": "VC クリスタル(英語版)で、色違いのライコウ・エンテイが出るまで自動でリセットする。英語。"
+     }
+    }
+   ]
+  },
+  "realeo1704-a11y/3ds-discord-presence": {
+   "items": [
+    {
+     "id": "discord-presence",
+     "name": "3DS Discord Presence",
+     "reading": "でぃすこーど",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Shows the game you are playing on Discord. Needs a PC program (see source). In Italian.",
+     "ja": {
+      "description": "遊んでいるゲームを Discord に出す。PC のプログラムもいる(配布元)。イタリア語。"
+     }
+    }
+   ]
+  },
+  "mchurcher92/3ds-ocr": {
+   "items": [
+    {
+     "id": "3ds-ocr",
+     "name": "3ds-ocr",
+     "reading": "もじよみとり ほんやく",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Reads Japanese text on the game screen and shows dictionary entries and translations.",
+     "match": "universal\\.3gx$",
+     "ja": {
+      "description": "ゲーム画面の日本語を読み取って、辞書や翻訳を出す。英語。"
+     }
+    }
+   ]
+  },
+  "rmhomelab/RM-Leaf": {
+   "items": [
+    {
+     "id": "rm-leaf",
+     "name": "RM Leaf",
+     "reading": "とびだせどうぶつのもり",
+     "titles": [
+      "0004000000086200",
+      "0004000000086300",
+      "0004000000086400",
+      "0004000000086500",
+      "0004000000198D00",
+      "0004000000198E00",
+      "0004000000198F00",
+      "0004000000199000"
+     ],
+     "description": "A touch menu for Animal Crossing: New Leaf. In Spanish.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "とびだせ どうぶつの森のタッチ式のメニュー。スペイン語。"
+     }
+    }
+   ]
+  },
+  "souldewapp/souldew-3ds": {
+   "items": [
+    {
+     "id": "souldew",
+     "name": "souldew",
+     "reading": "ぽけもん なずろっく",
+     "titles": [],
+     "description": "Keeps a record of your Pokemon Nuzlocke.",
+     "ja": {
+      "description": "ポケモンのナズロックの記録をつける。英語。"
+     }
+    }
+   ]
+  },
+  "lucdubois/dq11-3ds-en-mods": {
+   "items": [
+    {
+     "id": "dq11mods",
+     "name": "DQ11 mods",
+     "reading": "どらごんくえすと11",
+     "titles": [],
+     "description": "Stereoscopic 3D and other mods for Dragon Quest XI. For New 3DS.",
+     "ja": {
+      "description": "ドラゴンクエストXI の立体視など。New 3DS 用。英語。"
+     }
+    }
+   ]
+  },
+  "World-Tree-Translation/World-Tree-Companion-App": {
+   "items": [
+    {
+     "id": "dqxi-worldtree",
+     "name": "World Tree Companion",
+     "reading": "どらごんくえすと11",
+     "titles": [],
+     "description": "For use with the Dragon Quest XI English patch.",
+     "ja": {
+      "description": "ドラゴンクエストXI の英語化パッチと一緒に使うもの。英語。"
+     }
+    }
+   ]
+  },
+  "patoharaduck/YokaiWatch2_Shinuti_Cheat": {
+   "items": [
+    {
+     "id": "yw2-tools",
+     "name": "YokaiWatch2Tools",
+     "reading": "ようかいうぉっち2 しんうち",
+     "titles": [
+      "0004000000155100"
+     ],
+     "description": "An editing menu for Yo-kai Watch 2: Shinuchi. For offline use.",
+     "ja": {
+      "description": "妖怪ウォッチ2 真打の編集メニュー。オフライン用。"
+     }
+    }
+   ]
+  },
+  "mnaoki20081106-afk/3ds-Randomizer": {
+   "items": [
+    {
+     "id": "3ds-randomizer",
+     "name": "3ds-Randomizer",
+     "reading": "らんだまいざー ようかいうぉっち",
+     "titles": [
+      "0004000000155100",
+      "00040000000CF400",
+      "00040000001AF400"
+     ],
+     "description": "A randomizer for the Yo-kai Watch series. The author warns that Sukiyaki may get stuck after chapter 6.",
+     "ja": {
+      "description": "妖怪ウォッチのランダマイザー。スキヤキは 6 章から先に進めなくなるおそれがある(作者の説明)。"
+     }
+    }
+   ]
+  },
+  "Massivendurchfall/NSMB.2-Randomizer-Plugin": {
+   "items": [
+    {
+     "id": "nsmb2-rando",
+     "name": "NSMB2 Randomizer",
+     "reading": "にゅーすーぱーまりお2",
+     "titles": [],
+     "description": "A randomizer for New Super Mario Bros. 2.",
+     "ja": {
+      "description": "New スーパーマリオブラザーズ 2 のランダマイザー。英語。"
+     }
+    }
+   ]
+  },
+  "patataofcourse/Saltwater": {
+   "items": [
+    {
+     "id": "saltwater",
+     "name": "Saltwater",
+     "reading": "りずむてんごく",
+     "titles": [],
+     "description": "Runs mods for Rhythm Heaven Megamix. Experimental.",
+     "ja": {
+      "description": "リズム天国 ザ・ベスト+ の改造データを動かす。試験中。英語。"
+     }
+    }
+   ]
+  },
+  "Slattz/Danball-Senki-Wars-Cheats": {
+   "items": [
+    {
+     "id": "danball-wars",
+     "name": "Danball Senki Wars Cheats",
+     "reading": "だんぼーるせんき うぉーず",
+     "titles": [
+      "00040000000F4000"
+     ],
+     "description": "Cheats for Danball Senki Wars.",
+     "ja": {
+      "description": "ダンボール戦機ウォーズのチート。英語。"
+     }
+    }
+   ]
+  },
+  "PabloMK7/OnionFS": {
+   "items": [
+    {
+     "id": "onionfs",
+     "name": "OnionFS",
+     "reading": "おにおん",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Loads game files and saves from the SD card instead.",
+     "ja": {
+      "description": "ゲームのデータやセーブの読み込み先を、SD に変える。英語。"
+     }
+    }
+   ]
+  },
+  "memoization/OP-MK7-Plugin": {
+   "items": [
+    {
+     "id": "op-mk7",
+     "name": "OP MK7 Plugin",
+     "reading": "まりおかーと7",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "Cheats for Mario Kart 7. Online use can get you banned and spoil the game for others.",
+     "ja": {
+      "description": "マリオカート7 のチート。英語。オンラインで使うと、停止になったり、相手の迷惑になったりする。"
+     }
+    }
+   ]
+  },
+  "RedShyGuy/Vapecord-ACNL-Plugin": {
+   "items": [
+    {
+     "id": "vapecord",
+     "name": "Vapecord",
+     "reading": "べいぷこーど とびだせどうぶつのもり",
+     "titles": [
+      "0004000000086200",
+      "0004000000086300",
+      "0004000000086400",
+      "0004000000086500",
+      "0004000000198D00",
+      "0004000000198E00",
+      "0004000000198F00",
+      "0004000000199000"
+     ],
+     "description": "A cheat menu for Animal Crossing: New Leaf. Some features also need the Vapecord folder from the zip at the source.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "とびだせ どうぶつの森のチートメニュー。一部の機能には、配布元の zip の Vapecord フォルダもいる。"
+     }
+    }
+   ]
+  },
+  "rydoginator/ACNL-NTR-Cheats": {
+   "items": [
+    {
+     "id": "acnl-ntr",
+     "name": "ACNL NTR Cheats",
+     "reading": "とびだせどうぶつのもり",
+     "titles": [
+      "0004000000086200",
+      "0004000000086300",
+      "0004000000086400",
+      "0004000000086500",
+      "0004000000198D00",
+      "0004000000198E00",
+      "0004000000198F00",
+      "0004000000199000"
+     ],
+     "description": "Cheats for Animal Crossing: New Leaf.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "とびだせ どうぶつの森のチート。英語。"
+     }
+    }
+   ]
+  },
+  "semaj14/Multi-PokemonFramework": {
+   "items": [
+    {
+     "id": "multi-pokemon",
+     "name": "Multi-PokemonFramework",
+     "reading": "まるちぽけもん",
+     "titles": [
+      "0004000000055D00",
+      "0004000000055E00",
+      "000400000011C400",
+      "000400000011C500",
+      "0004000000164800",
+      "0004000000175E00",
+      "00040000001B5000",
+      "00040000001B5100"
+     ],
+     "description": "Cheats for Pokemon XY, ORAS, SM and USUM.",
+     "ja": {
+      "description": "ポケモン XY・ORAS・SM・USUM のチート。英語。"
+     }
+    }
+   ]
+  },
+  "AnalogMan151/Re-Decode": {
+   "items": [
+    {
+     "id": "re-decode",
+     "name": "Re-Decode",
+     "reading": "でじもんわーるど",
+     "titles": [],
+     "description": "Cheats for Digimon World Re:Digitize Decode.",
+     "ja": {
+      "description": "デジモンワールド Re:Digitize Decode のチート。英語。"
+     }
+    }
+   ]
+  },
+  "biometrix76/AlolanCTRPluginFramework": {
+   "items": [
+    {
+     "id": "alolan",
+     "name": "Alolan CTRPluginFramework",
+     "reading": "あろーら ぽけもん",
+     "titles": [],
+     "description": "Cheats for Pokemon SM and USUM.",
+     "ja": {
+      "description": "ポケモン SM・USUM のチート。英語。"
+     }
+    }
+   ]
+  },
+  "biometrix76/Gen6CTRPluginFramework": {
+   "items": [
+    {
+     "id": "gen6",
+     "name": "Gen6 CTRPluginFramework",
+     "reading": "ぽけもん",
+     "titles": [],
+     "description": "Cheats for Pokemon XY and ORAS.",
+     "ja": {
+      "description": "ポケモン XY・ORAS のチート。英語。"
+     }
+    }
+   ]
+  },
+  "mortenson/jisho-3gx": {
+   "items": [
+    {
+     "id": "jisho",
+     "name": "Jisho",
+     "reading": "じしょ",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "A Japanese dictionary you can use during a game.",
+     "ja": {
+      "description": "ゲーム中に日本語の辞書を引く。英語。"
+     }
+    }
+   ]
+  },
+  "RedShyGuy/Vapecord-ACHHD-Plugin": {
+   "items": [
+    {
+     "id": "vapecord-hhd",
+     "name": "Vapecord (HHD)",
+     "reading": "べいぷこーど はっぴーほーむでざいなー",
+     "titles": [],
+     "description": "A cheat menu for Happy Home Designer (US and EU).",
+     "ja": {
+      "description": "ハッピーホームデザイナー(北米・欧州版)のチートメニュー。英語。"
+     }
+    }
+   ]
+  },
+  "Anthcny144/DQMJ3P-unobtainable-content": {
+   "items": [
+    {
+     "id": "dqmj3p",
+     "name": "DQMJ3P unobtainable content",
+     "reading": "どらごんくえすともんすたーず じょーかー3",
+     "titles": [],
+     "description": "Gets content for Dragon Quest Monsters: Joker 3 that is no longer distributed.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "ジョーカー3 の、配信が終わったものを手に入れる。英語。"
+     }
+    }
+   ]
+  },
+  "samaBR85/OcarinaCTRComposer": {
+   "items": [
+    {
+     "id": "ocarina-ctr",
+     "name": "OcarinaCTRComposer",
+     "reading": "ぜるだ ときのおかりな",
+     "titles": [
+      "0004000000033500"
+     ],
+     "description": "Cheats and tools for Ocarina of Time 3D (US). In English and other languages.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "時のオカリナ 3D(北米版)のチートとツール。英語ほか。"
+     }
+    }
+   ]
+  },
+  "MiRiFu/yw2-3gx": {
+   "items": [
+    {
+     "id": "murufu-yw2",
+     "name": "MuRuFu YW2",
+     "reading": "むるふ ようかいうぉっち2",
+     "titles": [
+      "0004000000155100"
+     ],
+     "description": "Cheats for Yo-kai Watch 2: Shinuchi.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "妖怪ウォッチ2 真打のチート。"
+     }
+    }
+   ]
+  },
+  "MiRiFu/yw3-3gx": {
+   "items": [
+    {
+     "id": "murufu-yw3",
+     "name": "MuRuFu YW3",
+     "reading": "むるふ ようかいうぉっち3",
+     "titles": [
+      "00040000001AF400"
+     ],
+     "description": "Cheats for Yo-kai Watch 3: Sukiyaki.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "妖怪ウォッチ3 スキヤキのチート。"
+     }
+    }
+   ]
+  },
+  "djaysan/3ds-ingame-guides": {
+   "items": [
+    {
+     "id": "ingame-guides",
+     "name": "3DS In-Game Guides",
+     "reading": "こうりゃく",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Read GameFAQs guides during a game.",
+     "ja": {
+      "description": "ゲーム中に、GameFAQs の攻略(英語)を読む。"
+     }
+    }
+   ]
+  },
+  "JohnGthy/PU-OverworldEncounters": {
+   "items": [
+    {
+     "id": "overworld",
+     "name": "OverworldEncounters",
+     "reading": "ぽけもん うるとらむーん",
+     "titles": [],
+     "description": "Makes wild Pokemon appear in the field in Pokemon Ultra Moon.",
+     "ja": {
+      "description": "ウルトラムーンで、野生のポケモンがフィールドに出る。英語。"
+     }
+    }
+   ]
+  },
+  "BlueClover635/-2-": {
+   "items": [
+    {
+     "id": "mitubaaoi-b2",
+     "name": "YWB2 MitubaAoi",
+     "reading": "みつばあおい ばすたーず2",
+     "titles": [
+      "00040000001C9400",
+      "00040000001C9C00"
+     ],
+     "description": "Cheats for Yo-kai Watch Busters 2.",
+     "ja": {
+      "description": "妖怪ウォッチバスターズ2 のチート。"
+     }
+    }
+   ]
+  },
+  "iduna1502/3gxdistribution": {
+   "items": [
+    {
+     "id": "iduna-isz",
+     "name": "iduna's CTRPF",
+     "reading": "あいすすてーしょん",
+     "titles": [
+      "00040000001BEA00"
+     ],
+     "description": "Cheats for Ice Station Z (JP).",
+     "ja": {
+      "description": "Ice Station Z(日本版)のチート。"
+     }
+    }
+   ]
+  },
+  "joj28769/MHXX-3gx": {
+   "items": [
+    {
+     "id": "joj-mhxx",
+     "name": "MHXX joj",
+     "reading": "もんすたーはんたーだぶるくろす",
+     "titles": [
+      "0004000000197100"
+     ],
+     "description": "Cheats for Monster Hunter XX.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "モンスターハンターダブルクロスのチート。"
+     }
+    }
+   ]
+  },
+  "MRsub1/yw2-3gx": {
+   "items": [
+    {
+     "id": "mrsub-yw2",
+     "name": "YW2 CTRPF B",
+     "reading": "ようかいうぉっち2",
+     "titles": [
+      "0004000000155100"
+     ],
+     "description": "Cheats for Yo-kai Watch 2: Shinuchi.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "妖怪ウォッチ2 真打のチート。"
+     }
+    }
+   ]
+  },
+  "Chouketteuh/Luna-Plugin": {
+   "items": [
+    {
+     "id": "luna",
+     "name": "Luna",
+     "reading": "るな とびだせどうぶつのもり",
+     "titles": [],
+     "description": "Cheats for Animal Crossing: New Leaf. In English and French.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "とびだせ どうぶつの森のチート。英語・フランス語。"
+     }
+    }
+   ]
+  },
+  "Aoi1027/ACNL_Deepsea.3gx": {
+   "items": [
+    {
+     "id": "deepsea",
+     "name": "Deepsea",
+     "reading": "でぃーぷしー とびだせどうぶつのもり",
+     "titles": [
+      "0004000000086200"
+     ],
+     "description": "Cheats for Animal Crossing: New Leaf.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "とびだせ どうぶつの森のチート。"
+     }
+    }
+   ]
+  },
+  "JANCTRPF/YWB1-JAN": {
+   "items": [
+    {
+     "id": "jan-busters",
+     "name": "YWB1 JAN",
+     "reading": "じゃん ばすたーず",
+     "titles": [
+      "000400000016C700",
+      "000400000016C600"
+     ],
+     "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew.",
+     "match": "_3DS\\.3gx$",
+     "ja": {
+      "description": "妖怪ウォッチバスターズ 月兎組のチート。"
+     }
+    }
+   ]
+  },
+  "u75218466-ux/u_Sukiyaki3GX": {
+   "items": [
+    {
+     "id": "u-sukiyaki",
+     "name": "Sukiyaki3GX",
+     "reading": "すきやき",
+     "titles": [
+      "00040000001AF400"
+     ],
+     "description": "Cheats for Yo-kai Watch 3: Sukiyaki.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "description": "妖怪ウォッチ3 スキヤキのチート。"
+     }
+    }
+   ]
+  },
+  "pokeprofbella/ultra-warp-ride": {
+   "items": [
+    {
+     "id": "ultra-warp",
+     "name": "Ultra Warp Ride",
+     "reading": "うるとらわーぷらいど ぽけもん",
+     "titles": [],
+     "description": "For Ultra Warp Ride in Pokemon USUM. In English, Spanish and other languages.",
+     "ja": {
+      "description": "USUM のウルトラワープライド用。英語・スペイン語など。"
+     }
+    }
+   ]
+  },
+  "LoboCor-Systems/amun-3ds": {
+   "items": [
+    {
+     "id": "amun",
+     "name": "AMUN",
+     "reading": "じっせき",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Adds achievements to games. Needs separate data (see source).",
+     "ja": {
+      "description": "ゲームに実績(トロフィー)をつける。データが別にいる(配布元)。英語。"
+     }
+    }
+   ]
+  },
+  "mikesenpachi/kakehashi": {
+   "items": [
+    {
+     "id": "kakehashi",
+     "name": "kakehashi",
+     "reading": "かけはし",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Sends the game screen to a PC to read Japanese text. Needs setup on the PC (see source).",
+     "ja": {
+      "description": "ゲーム画面を PC に送って、日本語を読み取る。PC の準備がいる(配布元)。英語。"
+     }
+    }
+   ]
+  },
+  "kierandevv/ANCL-PWP-Swapper": {
+   "items": [
+    {
+     "id": "pwp-swapper",
+     "name": "PWP Swapper (Vapecord mod)",
+     "reading": "PWP Swapper (Vapecord 改) とびだせどうぶつのもり こうきょうじぎょう",
+     "titles": [
+      "0004000000086200",
+      "0004000000086300",
+      "0004000000086400",
+      "0004000000086500",
+      "0004000000198D00",
+      "0004000000198E00",
+      "0004000000198F00",
+      "0004000000199000"
+     ],
+     "description": "Vapecord with public works project swapping added.",
+     "data": true,
+     "zip": true,
+     "ja": {
+      "name": "PWP Swapper (Vapecord 改)",
+      "description": "Vapecord に、公共事業の入れ替えを足したもの。英語。"
+     }
+    }
+   ]
+  },
+  "DarkFlare69/NSMB2-Plugin": {
+   "items": [
+    {
+     "id": "nsmb2-plugin",
+     "name": "NSMB2 Plugin",
+     "reading": "にゅーすーぱーまりお2",
+     "titles": [
+      "000400000007AD00",
+      "000400000007AE00",
+      "000400000007AF00"
+     ],
+     "description": "Cheats for New Super Mario Bros. 2.",
+     "ja": {
+      "description": "New スーパーマリオブラザーズ 2 のチート。英語。"
+     }
+    }
+   ]
+  },
+  "ISZ-Hacker-Organization/The-ISZ-GodMod-Menu": {
+   "items": [
+    {
+     "id": "isz-godmod",
+     "name": "ISZ GodMod Menu",
+     "reading": "あいすすてーしょん",
+     "titles": [
+      "00040000001BEA00",
+      "0004000000190300",
+      "0004000000199700"
+     ],
+     "description": "Cheats for Ice Station Z. Online use spoils the game for others.",
+     "ja": {
+      "description": "Ice Station Z のチート。英語。オンラインで使うと、相手の迷惑になる。"
+     }
+    }
+   ]
+  },
+  "EPHIXIA-KRONOS-OFFICIAL/PLUGIN-3DS-3GX": {
+   "items": [
+    {
+     "id": "dementium",
+     "name": "Dementium Remastered Plugin",
+     "reading": "でめんてぃうむ",
+     "titles": [
+      "000400000018AB00"
+     ],
+     "description": "Cheats for Dementium Remastered (EU).",
+     "match": "^DEMENTUIM",
+     "ja": {
+      "description": "Dementium Remastered(欧州版)のチート。英語。"
+     }
+    },
+    {
+     "id": "ephixia-isz",
+     "name": "Ice Station Z Plugin (Ephixia)",
+     "reading": "あいすすてーしょん",
+     "titles": [
+      "0004000000199700"
+     ],
+     "description": "Cheats for Ice Station Z (EU). Online use spoils the game for others.",
+     "match": "^ICE STATION",
+     "ja": {
+      "description": "Ice Station Z(欧州版)のチート。英語。オンラインで使うと、相手の迷惑になる。"
+     }
+    },
+    {
+     "id": "ephixia-albw",
+     "name": "ALBW Plugin (Ephixia)",
+     "reading": "ぜるだ かみがみのとらいふぉーす2",
+     "titles": [
+      "00040000000EC400"
+     ],
+     "description": "Cheats for Zelda: A Link Between Worlds (EU).",
+     "match": "^ZELDA",
+     "ja": {
+      "description": "神々のトライフォース2(欧州版)のチート。英語。"
+     }
+    }
+   ]
+  },
+  "MrScopes/3DSNuzlockeQOL": {
+   "items": [
+    {
+     "id": "nuzlocke-oras",
+     "name": "3DSNuzlockeQOL (ORAS)",
+     "reading": "なずろっく ぽけもん",
+     "titles": [
+      "000400000011C400",
+      "000400000011C500"
+     ],
+     "description": "Nuzlocke tools for Pokemon Omega Ruby and Alpha Sapphire.",
+     "match": "-ORAS\\.3gx$",
+     "ja": {
+      "description": "ナズロック用の便利機能。オメガルビー・アルファサファイア。英語。"
+     }
+    },
+    {
+     "id": "nuzlocke-sm",
+     "name": "3DSNuzlockeQOL (SM)",
+     "reading": "なずろっく ぽけもん",
+     "titles": [
+      "0004000000164800",
+      "0004000000175E00"
+     ],
+     "description": "Nuzlocke tools for Pokemon Sun and Moon.",
+     "match": "-SM\\.3gx$",
+     "ja": {
+      "description": "ナズロック用の便利機能。サン・ムーン。英語。"
+     }
+    },
+    {
+     "id": "nuzlocke-usum",
+     "name": "3DSNuzlockeQOL (USUM)",
+     "reading": "なずろっく ぽけもん",
+     "titles": [
+      "00040000001B5000",
+      "00040000001B5100"
+     ],
+     "description": "Nuzlocke tools for Pokemon Ultra Sun and Ultra Moon.",
+     "match": "-USUM\\.3gx$",
+     "ja": {
+      "description": "ナズロック用の便利機能。ウルトラサン・ウルトラムーン。英語。"
+     }
+    },
+    {
+     "id": "nuzlocke-xy",
+     "name": "3DSNuzlockeQOL (XY)",
+     "reading": "なずろっく ぽけもん",
+     "titles": [
+      "0004000000055D00",
+      "0004000000055E00"
+     ],
+     "description": "Nuzlocke tools for Pokemon X and Y.",
+     "match": "-XY\\.3gx$",
+     "ja": {
+      "description": "ナズロック用の便利機能。X・Y。英語。"
+     }
+    }
+   ]
+  },
+  "Evilmass/citra-mhxx-60fps-patch": {
+   "items": [
+    {
+     "id": "mhxx-60fps",
+     "name": "MHXX 60fps",
+     "reading": "もんすたーはんたーだぶるくろす",
+     "titles": [],
+     "description": "Runs Monster Hunter XX (v1.4.0) at 60 fps. In Chinese.",
+     "match": "allinone",
+     "ja": {
+      "description": "MHXX(v1.4.0)を 60fps にする。中国語。"
+     }
+    }
+   ]
+  },
+  "thebuginyourcode/BinguRecorder": {
+   "items": [
+    {
+     "id": "bingu",
+     "name": "BinguRecorder",
+     "reading": "ろくが",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Records game video and sound to the SD card. Also works on Old 3DS.",
+     "ja": {
+      "description": "ゲームの画面と音を、SD に録画する。Old 3DS でも動く。英語。"
+     }
+    }
+   ]
+  },
+  "ninjajuul/mario-3d-land-cheat-plugin": {
+   "items": [
+    {
+     "id": "sm3dl-cheat",
+     "name": "Mario 3D Land cheat",
+     "reading": "まりお3Dらんど",
+     "titles": [
+      "0004000000053F00"
+     ],
+     "description": "For Super Mario 3D Land (EU). Needs a separate cheat file (see source).",
+     "ja": {
+      "description": "スーパーマリオ 3Dランド(欧州版)用。チートのファイルが別にいる(配布元)。英語。"
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+/保管庫/
+/見本/
+/仕様.md
+/app/build*/
+/app/*.3dsx
+/app/*.cia
+/app/*.elf
+/app/*.smdh
+__pycache__/
+/app/local.mk
+/app/tests/
+/app/make_icon.py
+/app/cia/make_banner.py
+/tools/make_hosted.py

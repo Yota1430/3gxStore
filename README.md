@@ -1,0 +1,108 @@
+# 3gxストア (3gx Store)
+
+[English](#3gx-store-english)
+
+3gx プラグインを探して入れる、ニンテンドー3DS 用のアプリです。
+
+![ゲームの一覧・3gx の一覧・ダウンロード中の画面](images/ja.png)
+
+- ゲームの一覧(本体にあるゲームは本物のアイコン)から選ぶか、ゲームタイトル・3gx の名前で検索できます
+- 新しく出た 3gx を、新しい順に見られます
+- 最新の版も昔の版も入れられ、更新の内容を読んだり、まとめて更新したりできます
+- QR コードで、作者のページを開いたり、載せてほしい 3gx をリクエストしたりできます
+- SD に置く前に、ファイルが壊れていないかを SHA-256 で確かめます
+- SD の中の 3gx を全部一覧にして、名前変更・無効化・有効化・削除ができます
+- 古い形式の 3gx に必要な [MyLuma3DS](https://github.com/Yota1430/MyLuma3DS)(非公式の Luma3DS)に切り替えられます。今の `boot.firm` はバックアップとして残します
+- ダウンロード中は、進み具合・速さ・残り時間が出ます
+- 起動したときに、アプリの新しい版を確認してから、カタログを更新します(設定で別々にオフにできます)
+- 英語と日本語、4 つのテーマがあります
+
+## ダウンロード
+
+[Releases](https://github.com/Yota1430/3gxStore/releases/latest) から最新の版をダウンロードしてください。Luma3DS を入れた 3DS が必要です。
+
+- `3gxStore.cia`: FBI で入れます。HOME メニューに出ます
+- `3gxStore.3dsx`: SD の `/3ds/` に置いて、Homebrew Launcher から起動します
+
+どちらか 1 つで大丈夫です。次からは、アプリの中で更新できます。
+
+## 3gx の配り方
+
+ほとんどの 3gx は、3DS が作者の GitHub から直接ダウンロードします。ここには置いていません。ここに置くのは、作者が二次配布を許可しているものだけです。今は「師匠3gx Release 1」の 1 つです(配布元: https://ux.getuploader.com/3gxRelease/)。
+
+新しい版が出ていないかは、GitHub Actions が 1 日に 1 回調べて、一覧を自動で更新します。
+
+3gx はそれぞれの作者のものです。1 つずつの動作や安全性は確かめていません。オンラインでチートを使うと、利用停止になったり、ほかの人の迷惑になったりします。
+
+作者の方で、内容の変更や削除を希望される場合は、Issue でお知らせください。
+
+## ビルド
+
+やり方は、下の英語の「Building」にあります。
+
+## ライセンス
+
+ソースコードは [MIT License](LICENSE) です。アプリで使っているソフトのライセンスは [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt) にあります。3gx はそれぞれの作者のもので、このライセンスには含まれません。スクリーンショットの中のゲームのアイコンは、それぞれの権利者のものです。
+
+---
+
+# 3gx Store (English)
+
+A Nintendo 3DS homebrew app for finding and installing 3gx plugins.
+
+![Game list, plugin list and download screen](images/en.png)
+
+- Browse by game (with the real icons of the games on your console), or search by game title or plugin name
+- See the newest plugins first
+- Install the latest version or an older one, see what changed, and update everything at once
+- Open the author's page or request a plugin from your phone with a QR code
+- Every file is checked against its SHA-256 before it is placed on the SD card
+- List every 3gx on the SD card, and rename, disable, enable or delete it
+- Optionally switch to [MyLuma3DS](https://github.com/Yota1430/MyLuma3DS), an unofficial build of Luma3DS that old-format plugins need. The current `boot.firm` is kept as a backup
+- Progress bars with download speed and time left
+- Checks for a new version of the app and then updates the catalog at startup. Each can be turned off in the settings
+- English and Japanese, with four themes
+
+## Download
+
+Get the latest version from [Releases](https://github.com/Yota1430/3gxStore/releases/latest). You need a 3DS with Luma3DS.
+
+- `3gxStore.cia`: install it with FBI. The app appears on the HOME Menu
+- `3gxStore.3dsx`: put it in `/3ds/` on the SD card and start it from the Homebrew Launcher
+
+You only need one of them. After that, the app can update itself.
+
+## Where the plugins come from
+
+Most plugins are downloaded by the 3DS directly from their authors' GitHub pages. This project does not host those files. A plugin is hosted here only when its author allows redistribution. Currently that is one plugin, Shisho 3gx Release 1, distributed at https://ux.getuploader.com/3gxRelease/.
+
+The plugins belong to their authors and have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
+
+If you are an author and want an entry changed or removed, please open an issue.
+
+## Building
+
+You need devkitPro with `3ds-dev`, `3ds-curl`, `3ds-mbedtls` and `3ds-zlib`.
+
+```sh
+cd app
+make
+make cia BANNERTOOL=/path/to/bannertool
+```
+
+`make cia` also needs `makerom` and `bannertool`. The request screen only appears when `app/local.mk` sets `REQUEST_URL`.
+
+## Catalog
+
+The app reads `app.json` (its own latest version) and `catalog.json` from the `catalog` release. GitHub Actions looks for new versions once a day and updates it (`.github/workflows/catalog.yml`). If something looks wrong, the previous catalog is kept.
+
+Game names are in `ゲーム.json`, the GitHub repositories are in `github.json`, and the plugins hosted here are in `hosted.json`. To make the catalog by hand (needs a logged-in `gh`):
+
+```sh
+python tools/fetch_github.py index.json.gz
+python tools/make_catalog.py index.json.gz catalog.json app.json
+```
+
+## License
+
+The source code is under the [MIT License](LICENSE). The licenses of the software used by the app are in [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). The plugins are not covered: each one belongs to its author. Game icons in the screenshots belong to their respective owners.

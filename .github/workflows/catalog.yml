@@ -1,0 +1,61 @@
+name: Update catalog
+
+on:
+  schedule:
+    - cron: "17 19 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/catalog.yml"
+      - "tools/**"
+      - "github.json"
+      - "hosted.json"
+      - "ゲーム.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Get the current catalog
+        run: |
+          mkdir work old
+          gh release view catalog --json assets > work/assets.json
+          gh release download catalog --pattern catalog.json --pattern index.json.gz --pattern app.json --dir old
+          cp old/index.json.gz work/
+      - name: Look for new versions
+        run: python3 -I tools/fetch_github.py work/index.json.gz
+      - name: Make and check the catalog
+        run: |
+          python3 -I tools/make_catalog.py work/index.json.gz work/catalog.json work/app.json
+          python3 -I tools/check_catalog.py old work
+      - name: Publish what changed
+        run: |
+          for name in catalog.json app.json index.json.gz; do
+            if cmp -s "old/$name" "work/$name"; then
+              echo "$name: no change"
+              continue
+            fi
+            for try in 1 2 3 4 5; do
+              if gh release upload catalog "work/$name" --clobber; then
+                echo "$name: updated"
+                continue 2
+              fi
+              sleep 10
+            done
+            exit 1
+          done

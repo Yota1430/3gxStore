@@ -1,0 +1,83 @@
+[
+ {
+  "id": "shisho-release1",
+  "name": "Shisho 3gx Release 1",
+  "reading": "師匠3gx ししょう sishou shishou shisho",
+  "author": "Shisho 3gx team (code: Maha, Emu, Keito, Daichi and others)",
+  "date": "2020-09-24",
+  "description": "For Animal Crossing: New Leaf, Yo-kai Watch Busters: Moon Rabbit Crew, Monster Hunter XX and Denpa Men. Shows a slightly inappropriate message at startup. In Japanese.",
+  "source": "https://ux.getuploader.com/3gxRelease/",
+  "permission": "Allowed by the included README, with credit to the source.",
+  "ja": {
+   "name": "師匠3gx Release 1",
+   "author": "師匠3gx の配布者 (コード: Maha、Emu、Keito、Daichi ほか)",
+   "description": "とびだせ動物の森・妖怪ウォッチバスターズ月兎組・MHXX・電波人間に対応したプラグイン。起動時に、少し問題のあるメッセージが出ます。",
+   "permission": "同梱の README: 二次配布はOKですが、配布元を記載してください。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00",
+   "000400000016C600",
+   "000400000016C700",
+   "0004000000197100",
+   "0004000000125D00"
+  ],
+  "versions": [
+   {
+    "version": "Release 1",
+    "date": "2020-09-24",
+    "format": 1,
+    "files": [
+     {
+      "path": "AmiiboVegeta198D00/BottomBackground.bmp",
+      "size": 168054,
+      "sha256": "3e870476ddbaedbf938d07d9492bb93d6af7e277272b9534940918626151c0ac",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-3e870476ddbaedbf.bmp"
+     },
+     {
+      "path": "AmiiboVegeta198D00/TopBackground.bmp",
+      "size": 204054,
+      "sha256": "c7c9e5f6b7725b47da04c036397ec0158383699f1811d4d4c25002ff06a6c8e1",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-c7c9e5f6b7725b47.bmp"
+     },
+     {
+      "path": "Gogeta125D00/offsetAddition.txt",
+      "size": 178,
+      "sha256": "726ec06d1b7dbb6e930e9329d89fefb756994fb38428bd62874d38261a1b0c2b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-726ec06d1b7dbb6e.txt"
+     },
+     {
+      "path": "{title}/Shishou_Release1.3gx",
+      "size": 2054236,
+      "sha256": "adc029aefd923ce6429d731c9c0aeb6b5ad0bbe33bbdc54bb3b04fb6d02c8c3b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-adc029aefd923ce6.3gx"
+     },
+     {
+      "path": "Vegeta86200/BottomBackground.bmp",
+      "size": 168054,
+      "sha256": "3e870476ddbaedbf938d07d9492bb93d6af7e277272b9534940918626151c0ac",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-3e870476ddbaedbf.bmp"
+     },
+     {
+      "path": "Vegeta86200/TopBackground.bmp",
+      "size": 204054,
+      "sha256": "c7c9e5f6b7725b47da04c036397ec0158383699f1811d4d4c25002ff06a6c8e1",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-c7c9e5f6b7725b47.bmp"
+     },
+     {
+      "path": "AmiiboVegeta198D00/items.txt",
+      "size": 93,
+      "sha256": "71d46032444c7f6c58da8ab73cddbc8b9b7daa0550ae45ee6ca9b44040a97296",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-71d46032444c7f6c.txt"
+     },
+     {
+      "path": "Vegeta86200/items.txt",
+      "size": 93,
+      "sha256": "71d46032444c7f6c58da8ab73cddbc8b9b7daa0550ae45ee6ca9b44040a97296",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shisho-release1-71d46032444c7f6c.txt"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -37,11 +37,17 @@ def problems(old, new, old_app, new_app, hosted, size):
     count = lambda c: sum(len(p["versions"]) for p in c["plugins"])
     if count(new) < count(old) * 0.8:
         yield f"版が減りすぎ: {count(old)} -> {count(new)}"
+    counted = lambda c: sum("downloads" in p for p in c["plugins"])
+    if counted(new) < counted(old) * 0.8:
+        yield f"回数のわかる 3gx が減りすぎ: {counted(old)} -> {counted(new)}"
     found = {p["id"]: p for p in new["plugins"]}
     for item in hosted:
         if found.get(item["id"]) != item:
             yield f"こちらで配るものが違う: {item['id']}"
     for plugin in new["plugins"]:
+        for key in ("downloads", "stars"):
+            if type(plugin.get(key, 0)) is not int or plugin.get(key, 0) < 0:
+                yield f"数が正しくない: {plugin['id']}: {key}: {plugin[key]}"
         for url in urls(plugin):
             if not url.startswith(SOURCES):
                 yield f"使えない URL: {plugin['id']}: {url}"

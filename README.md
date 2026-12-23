@@ -11,7 +11,7 @@
 3gx はそれぞれの作者のものです。載せてほしくない作者の方は、[Issue](https://github.com/Yota1430/3gxStore/issues) か Discord (yota1430) でお知らせください。すぐに外します。
 
 - ゲームの一覧(本体にあるゲームは本物のアイコン)から選ぶか、ゲームタイトル・3gx の名前で検索できます
-- 新しく出た 3gx を、新しい順に見られます
+- 3gx を、新しい順か、ダウンロードの多い人気順で見られます。よくダウンロードされている 3gx には「人気」の印が付きます
 - 最新の版も昔の版も入れられ、更新の内容を読んだり、まとめて更新したりできます
 - QR コードで、作者のページを開いたり、載せてほしい 3gx をリクエストしたりできます
 - SD に置く前に、ファイルが壊れていないかを SHA-256 で確かめます
@@ -38,6 +38,8 @@
 
 1 つずつの動作や安全性は確かめていません。オンラインでチートを使うと、利用停止になったり、ほかの人の迷惑になったりします。
 
+「人気」の印は、1,000 回以上ダウンロードされた 3gx に付きます。おすすめや、安全という意味ではありません。回数は、配布元の GitHub のリリースの合計です。100 回未満のものと、リリースで配られていないものは、回数を出しません。師匠3gx Release 1 は、元の配布ページに出ていた回数(20,926 回)です。
+
 ## ビルド
 
 やり方は、下の英語の「Building」にあります。
@@ -59,7 +61,7 @@ A Nintendo 3DS homebrew app for finding and installing 3gx plugins.
 Each plugin belongs to its author. If you are an author and do not want your plugin listed, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.
 
 - Browse by game (with the real icons of the games on your console), or search by game title or plugin name
-- See the newest plugins first
+- Sort plugins by newest or most popular. Widely downloaded plugins have a "Popular" badge
 - Install the latest version or an older one, see what changed, and update everything at once
 - Open the author's page or request a plugin from your phone with a QR code
 - Every file is checked against its SHA-256 before it is placed on the SD card
@@ -83,6 +85,8 @@ You only need one of them. After that, the app can update itself.
 Most plugins are downloaded by the 3DS directly from the GitHub pages where they are published. This project does not host those files, and the authors have not been asked individually. A plugin is hosted here only when its author allows redistribution. Currently that is one plugin, Shisho 3gx Release 1, distributed at https://ux.getuploader.com/3gxRelease/.
 
 The plugins have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
+
+The "Popular" badge marks plugins with 1,000 or more downloads. It is not a recommendation, and it does not mean that a plugin is safe. The number is the total downloads of the plugin's GitHub releases. No number is shown below 100 downloads or when a plugin has no GitHub release. For Shisho 3gx Release 1, it is the number shown on its original download page (20,926).
 
 ## Building
 

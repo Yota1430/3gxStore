@@ -189,6 +189,7 @@ namespace ui
         const RecentItem    &item = _recent[static_cast<size_t>(_homeList.selected)];
         const Plugin        &plugin = _catalog.plugins[item.plugin];
         const Version       &version = plugin.versions[item.version];
+        const std::string   numbers = popularityText(plugin);
         const float         width = kTopWidth - kPad * 2, line = 18;
         std::string         games;
         float               y = kHeader + 8;
@@ -196,7 +197,9 @@ namespace ui
         _canvas.textFit(kPad, y, 26, width, plugin.name.shown(), kBig, Color::Ink);
         y += 26;
         _canvas.textFit(kPad, y, line, width, fill(Str::DetailVersion, versionText(version)) + "  " + dateText(item.date), kNormal, Color::Dim);
-        y += line + 8;
+        y += line;
+        _canvas.textFit(kPad, y, line, width, numbers, kNormal, Color::Ink);
+        y += (numbers.empty() ? 0 : line) + 8;
         for (size_t game : plugin.gamesOf(version))
             games += (games.empty() ? "" : tr(Str::ListSeparator)) + _catalog.games[game].name.shown();
         for (const std::string &text : wrapText(games, width, _canvas.measure(kNormal)))

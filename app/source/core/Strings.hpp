@@ -52,6 +52,7 @@ namespace core
         BatchDone, BatchUpdated, BatchSkipped, BatchFailed, BatchLeft, SkipChanged, SkipMoved,
         SkipLuma, More, WhatsNew, NotesLoading, NotesNone, NotesWait, NotesFailed,
         SourceQr, RequestPlugin, RequestNote, BatchNoSpace,
+        Popular, Downloads, DownloadsShort, Stars, OrderNew, OrderPopular, TabPopular, RecentFooter,
         Count,
     };
 
@@ -62,4 +63,5 @@ namespace core
     std::string tr(Str id, Language language);
     std::string fill(Str id, std::string_view value);
     std::string countText(size_t count, Str one, Str many);
+    std::string shortCount(uint32_t count);
 }

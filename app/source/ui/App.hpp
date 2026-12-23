@@ -21,7 +21,7 @@
 
 namespace ui
 {
-    constexpr float kTabHeight = 30, kMoreX = 236;
+    constexpr float kTabHeight = 30, kOrderHeight = 28, kMoreX = 236;
     constexpr int   kTabCount = 5, kDialogLines = 9, kDetailLines = 9;
 
     class App
@@ -104,6 +104,9 @@ namespace ui
         void    finishCatalog();
         void    rescanTitles();
         void    selectTab(Tab tab);
+        void    listRecent();
+        void    setOrder(bool byPopularity);
+        bool    canSort() const { return _tab == Tab::Recent && _hasPopular; }
         void    openGame(size_t game);
         void    openDetail(size_t plugin, const std::string &titleId);
         void    openRecent(const core::RecentItem &item);
@@ -201,8 +204,12 @@ namespace ui
         void    drawArticle(const Article &article, float top, int visible);
         void    drawScrollbar(const ListView &list);
         void    drawIcon(float x, float y, float size, const core::Game &game);
+        float   drawRowBase(float y, float height, bool selected, const std::string &right, Color rightColor);
         void    drawRow(float y, float height, bool selected, const std::string &name, const std::string &right, const core::Game *game = nullptr,
                         Color nameColor = Color::Ink, Color rightColor = Color::Dim);
+        void    drawPluginRow(float y, float height, bool selected, const core::Plugin &plugin, const std::string &right, int rank = 0);
+        void    drawPluginName(float x, float y, float height, float room, const core::Plugin &plugin, bool hasBadge, Color color);
+        void    drawHalfTabs(float y, float height, core::Str left, core::Str right, bool onRight, float scale);
         void    drawGameRows(const std::vector<size_t> &games);
         void    drawButton(float y, const std::string &text, bool primary, float x = 10, float width = kBottomWidth - 20);
         void    drawGameSummary(const core::Game &game, float bottom);
@@ -256,6 +263,7 @@ namespace ui
         ListView                _homeList;
         std::vector<size_t>     _homeGames;
         std::vector<core::RecentItem>   _recent;
+        bool                    _hasPopular = false, _byPopularity = false;
         std::vector<core::BatchItem>    _updates;
         ListView                _pluginList;
         size_t                  _game = 0;
@@ -344,6 +352,8 @@ namespace ui
     std::string sizeText(uint32_t bytes);
     std::string dateText(const std::string &date);
     std::string versionText(const core::Version &version);
+    std::string downloadsText(const core::Plugin &plugin);
+    std::string popularityText(const core::Plugin &plugin);
     std::string shownPath(const std::string &path);
     std::string placeText(const std::string &titleId);
 }

@@ -64,7 +64,7 @@ namespace core
             { Str::ShortAll, "All", "すべて" },
             { Str::ShortInstalled, "Installed", "入れたもの" },
             { Str::ShortSdCard, "SD card", "SDカード" },
-            { Str::HomeOfflineFooter, "Showing the saved catalog  X: Reload", "前回のカタログを表示中　X: 読み直す" },
+            { Str::HomeOfflineFooter, "Showing the saved catalog", "前回のカタログを表示中" },
             { Str::HomeFooter, "A: Open  Y: Search  SELECT: Settings  START: Exit", "A: えらぶ  Y: 検索  SELECT: 設定  START: 終わる" },
             { Str::InstalledFooter, "A: Actions  X: Remove  B: Back", "A: 操作　X: 消す　B: 戻る" },
             { Str::InstalledVersion, "Version: {}", "版: {}" },
@@ -284,7 +284,7 @@ namespace core
             { Str::TryAgain, "Try again", "もう一度試す" },
 
             { Str::TabRecent, "New plugins", "新着" },
-            { Str::ShortRecent, "New", "新着" },
+            { Str::ShortRecent, "New/Top", "新着・人気" },
             { Str::AppUpdateLabel, "App update", "アプリの更新" },
             { Str::CheckingApp, "Checking for app updates", "アプリの更新を確認しています" },
             { Str::AppCheckFailed, "Could not check for updates", "更新を確認できませんでした" },
@@ -317,6 +317,14 @@ namespace core
             { Str::RequestPlugin, "Request a 3gx", "3gx をリクエスト" },
             { Str::RequestNote, "Send a request from your phone.", "スマホから送れます。" },
             { Str::BatchNoSpace, "Not enough free space on the SD card.", "SD の空きが足りません。" },
+            { Str::Popular, "Popular", "人気" },
+            { Str::Downloads, "Downloads: {}", "ダウンロード: {}回" },
+            { Str::DownloadsShort, "{} DL", "{}回" },
+            { Str::Stars, "GitHub stars: {}", "GitHub のスター: {}" },
+            { Str::OrderNew, "Newest", "新しい順" },
+            { Str::OrderPopular, "Most popular", "人気順" },
+            { Str::TabPopular, "Popular plugins", "人気の 3gx" },
+            { Str::RecentFooter, "A: Open  X: Sort  Y: Search  SELECT: Settings", "A: えらぶ  X: 並べ替え  Y: 検索  SELECT: 設定" },
         };
 
         constexpr int countHoles(const char *text)
@@ -369,5 +377,33 @@ namespace core
     std::string countText(size_t count, Str one, Str many)
     {
         return fill(count == 1 ? one : many, std::to_string(count));
+    }
+
+    std::string shortCount(uint32_t count)
+    {
+        struct Unit
+        {
+            uint32_t    size;
+            const char  *name;
+        };
+        static constexpr Unit   kUnits[kLanguageCount][2] = { { { 1000000, "M" }, { 1000, "K" } }, { { 100000000, "億" }, { 10000, "万" } } };
+        uint32_t                digit = 1;
+
+        while (count / digit >= 100)
+            digit *= 10;
+        count -= count % digit;
+        for (const Unit &unit : kUnits[static_cast<size_t>(g_language)])
+            if (count >= unit.size)
+            {
+                const uint32_t tenths = count % unit.size / (unit.size / 10);
+
+                return std::to_string(count / unit.size) + (tenths == 0 ? "" : "." + std::to_string(tenths)) + unit.name;
+            }
+
+        std::string text = std::to_string(count);
+
+        if (text.size() > 3)
+            text.insert(text.size() - 3, 1, ',');
+        return text;
     }
 }

@@ -4,6 +4,7 @@ import json
 import re
 import subprocess
 import sys
+import urllib.parse
 import urllib.request
 from pathlib import Path, PurePosixPath
 
@@ -112,6 +113,18 @@ def make_version(version, item, known):
         raise Skip(f"ファイルが多すぎる ({len(out['files'])})")
     return out, titles
 
+def plugin_names(url, assets):
+    name = urllib.parse.unquote(url.split("/")[-1])
+    if url not in assets:
+        return [name]
+    info = assets[url]["info"] or {}
+    return [name] if "plugin" in info else [m["name"].split("/")[-1] for m in info.get("members", []) if m.get("plugin")]
+
+def popularity(item, data):
+    pattern = re.compile(item.get("match", ""), re.I)
+    counts = [count for url, count in data.get("downloads", {}).items() if any(pattern.search(name) for name in plugin_names(url, data["assets"]))]
+    return ({"downloads": sum(counts)} if counts else {}) | ({"stars": data["stars"]} if "stars" in data else {})
+
 def github_items(games, notes, path):
     config = json.loads((ROOT / "github.json").read_text(encoding="utf-8"))
     index = {r.get("repo_key", r["repo"]).lower(): r for r in json.loads(gzip.decompress(path.read_bytes()))}
@@ -153,7 +166,7 @@ def github_items(games, notes, path):
                 for made, _ in versions:
                     made["files"] = [f for f in made["files"] if not f["path"].startswith("{title}/") or f["path"].endswith(".3gx")]
             yield {"id": item["id"], "name": item["name"], "reading": item["reading"], "author": data["owner"], "date": versions[0][0]["date"],
-                   "description": item["description"], "source": f"https://github.com/{data['repo']}",
+                   "description": item["description"], "source": f"https://github.com/{data['repo']}", **popularity(item, data),
                    "permission": "Downloaded directly from the author's GitHub.",
                    "ja": item.get("ja", {}) | {"permission": "作者の GitHub から直接ダウンロードします。"}, "titles": titles, "versions": [v[0] for v in versions]}
 

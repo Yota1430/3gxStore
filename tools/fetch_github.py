@@ -21,6 +21,7 @@ MAX_MEMBER = 64 * 1024 * 1024
 MAX_MEMBERS_TOTAL = 1024 * 1024 * 1024
 MAX_VERSIONS = 30
 MAX_COMMITS = 10
+MAX_PAGES = 10
 
 def gh(path):
     for _ in range(4):
@@ -31,6 +32,15 @@ def gh(path):
             return None
         time.sleep(5)
     raise RuntimeError(f"GitHub から読めない: {path}: {r.stderr[:120]}")
+
+def releases_of(repo):
+    found = []
+    for page in range(1, MAX_PAGES + 1):
+        part = gh(f"repos/{repo}/releases?per_page=100&page={page}") or []
+        found += part
+        if len(part) < 100:
+            break
+    return sorted((r for r in found if not r["draft"]), key=lambda r: r["published_at"], reverse=True)
 
 def safe(text):
     return re.sub(r'[^\w.()+-]', "_", text).strip(".") or "_"
@@ -133,7 +143,10 @@ def collect(repo, option, known, store):
     if meta is None:
         return {"repo": repo, "error": "リポジトリがない", "assets": {}}
     folder = store / repo.replace("/", "__") if store else None
-    out = {"repo": meta["full_name"], "owner": meta["owner"]["login"], "versions": [], "problems": [], "assets": {}}
+    out = {"repo": meta["full_name"], "owner": meta["owner"]["login"], "stars": meta["stargazers_count"], "downloads": {}, "versions": [], "problems": [], "assets": {}}
+
+    def wanted(name):
+        return name.lower().endswith((".3gx", ".zip")) and not re.search(option.get("skip_assets", r"$^"), name, re.I)
 
     def look(name, url, size, stamp, digest, path):
         old = known.get(url)
@@ -148,14 +161,12 @@ def collect(repo, option, known, store):
         out["assets"][url] = {"stamp": stamp, "info": describe(name, data)}
         return out["assets"][url]["info"]
 
-    releases = [r for r in gh(f"repos/{repo}/releases?per_page=100") or [] if not r["draft"]]
-    releases.sort(key=lambda r: r["published_at"], reverse=True)
+    releases = releases_of(repo)
+    out["downloads"] = {a["browser_download_url"]: a["download_count"] for r in releases for a in r["assets"] if wanted(a["name"])}
     for r in releases:
         assets = []
         for a in r["assets"]:
-            if not a["name"].lower().endswith((".3gx", ".zip")) or a["size"] > MAX_ASSET:
-                continue
-            if re.search(option.get("skip_assets", r"$^"), a["name"], re.I):
+            if not wanted(a["name"]) or a["size"] > MAX_ASSET:
                 continue
             digest = (a.get("digest") or "").removeprefix("sha256:")
             try:

@@ -2,6 +2,7 @@
 
 #include <algorithm>
 #include <array>
+#include <cmath>
 
 namespace ui
 {
@@ -106,19 +107,66 @@ namespace ui
             _canvas.icon(x, y, size, game.icon);
     }
 
-    void App::drawRow(float y, float height, bool selected, const std::string &name, const std::string &right, const Game *game,
-                      Color nameColor, Color rightColor)
+    float App::drawRowBase(float y, float height, bool selected, const std::string &right, Color rightColor)
     {
-        const float rightWidth = _canvas.width(right, kSmall);
-        const float left = game != nullptr ? kPad + 32 + 8 : kPad;
-
         if (selected)
             _canvas.rect(0, y, kBottomWidth, height - 1, Color::Accent);
         _canvas.rect(0, y + height - 1, kBottomWidth, 1, Color::Line);
+        _canvas.text(kBottomWidth - kPad, y, height - 1, right, kSmall,
+                     selected ? (rightColor == Color::Ok ? Color::OnAccentOk : Color::OnAccentDim) : rightColor, Align::Right);
+        return kBottomWidth - kPad - (right.empty() ? 0 : _canvas.width(right, kSmall) + 8);
+    }
+
+    void App::drawPluginName(float x, float y, float height, float room, const Plugin &plugin, bool hasBadge, Color color)
+    {
+        constexpr float     kGap = 6, kBadgeHeight = 15;
+        const std::string   badge = tr(Str::Popular);
+        const float         badgeWidth = std::ceil(_canvas.width(badge, kSmall)) + 8;
+        const std::string   name = ellipsize(plugin.name.shown(), hasBadge ? room - kGap - badgeWidth : room, _canvas.measure(kNormal));
+
+        _canvas.text(x, y, height, name, kNormal, color);
+        if (!hasBadge)
+            return;
+        x = std::round(x + _canvas.width(name, kNormal) + kGap);
+        y = std::round(y + (height - kBadgeHeight) / 2);
+        _canvas.roundRect(x, y, badgeWidth, kBadgeHeight, 3, Color::Badge);
+        _canvas.text(x + badgeWidth / 2, y, kBadgeHeight, badge, kSmall, Color::OnBadge, Align::Center);
+    }
+
+    void App::drawPluginRow(float y, float height, bool selected, const Plugin &plugin, const std::string &right, int rank)
+    {
+        const float left = rank == 0 ? kPad : kPad + 22;
+        const float room = drawRowBase(y, height, selected, right, Color::Dim) - left;
+
+        if (rank != 0)
+            _canvas.text(kPad + 16, y, height - 1, std::to_string(rank), kSmall, selected ? Color::OnAccentDim : Color::Dim, Align::Right);
+        drawPluginName(left, y, height - 1, room, plugin, rank == 0 && plugin.isPopular(), selected ? Color::OnAccent : Color::Ink);
+    }
+
+    void App::drawHalfTabs(float y, float height, Str left, Str right, bool onRight, float scale)
+    {
+        const float half = kBottomWidth / 2;
+
+        for (const bool isRight : { false, true })
+        {
+            const bool  active = isRight == onRight;
+            const float x = isRight ? half : 0;
+
+            _canvas.rect(x, y, half, height - 2, Color::Panel);
+            _canvas.rect(x, y + height - 2, half, 2, active ? Color::Accent : Color::Line);
+            _canvas.text(x + half / 2, y, height - 2, tr(isRight ? right : left), scale, active ? Color::Ink : Color::Dim, Align::Center);
+        }
+    }
+
+    void App::drawRow(float y, float height, bool selected, const std::string &name, const std::string &right, const Game *game,
+                      Color nameColor, Color rightColor)
+    {
+        const float left = game != nullptr ? kPad + 32 + 8 : kPad;
+        const float room = drawRowBase(y, height, selected, right, rightColor) - left;
+
         if (game != nullptr)
             drawIcon(kPad, y + (height - 1 - 32) / 2, 32, *game);
 
-        const float room = kBottomWidth - kPad - left - (right.empty() ? 0 : rightWidth + 8);
         const Color color = selected ? (nameColor == Color::Ok ? Color::OnAccentOk : nameColor == Color::Dim ? Color::OnAccentDim : Color::OnAccent) : nameColor;
 
         if (game != nullptr && _canvas.width(name, kNormal) > room)
@@ -136,8 +184,6 @@ namespace ui
         }
         else
             _canvas.textFit(left, y, height - 1, room, name, kNormal, color);
-        _canvas.text(kBottomWidth - kPad, y, height - 1, right, kSmall,
-                     selected ? (rightColor == Color::Ok ? Color::OnAccentOk : Color::OnAccentDim) : rightColor, Align::Right);
     }
 
     void App::drawGameRows(const std::vector<size_t> &games)
@@ -195,7 +241,7 @@ namespace ui
         {
             if (y + kLineHeight > bottom)
                 break;
-            _canvas.textFit(kPad, y, kLineHeight, kTopWidth - kPad * 2, _catalog.plugins[plugin].name.shown(), kNormal, Color::Ink);
+            drawPluginName(kPad, y, kLineHeight, kTopWidth - kPad * 2, _catalog.plugins[plugin], _catalog.plugins[plugin].isPopular(), Color::Ink);
             y += kLineHeight;
         }
     }
@@ -204,7 +250,8 @@ namespace ui
     {
         const float                     width = kTopWidth - kPad * 2;
         const std::vector<std::string>  lines = wrapText(plugin.description.shown(), width, _canvas.measure(kNormal));
-        const std::string               date = dateText(version.date.empty() ? plugin.date : version.date);
+        const std::string               date = dateText(plugin.dateOf(version)), numbers = popularityText(plugin);
+        const size_t                    count = numbers.empty() ? 6 : 5;
         const float                     dateWidth = _canvas.width(date, kNormal);
         float                           y = kHeader + 8;
 
@@ -212,9 +259,11 @@ namespace ui
         y += 26;
         _canvas.textFit(kPad, y, kLineHeight, width - dateWidth - 12, plugin.author.shown().empty() ? "" : fill(Str::By, plugin.author.shown()), kNormal, Color::Dim);
         _canvas.text(kTopWidth - kPad, y, kLineHeight, date, kNormal, Color::Dim, Align::Right);
-        y += kLineHeight + 8;
-        for (size_t i = 0; i < lines.size() && i < 6; i++, y += kLineHeight)
-            _canvas.text(kPad, y, kLineHeight, i == 5 && lines.size() > 6 ? ellipsize(lines[i] + "......", width, _canvas.measure(kNormal)) : lines[i],
+        y += kLineHeight;
+        _canvas.textFit(kPad, y, kLineHeight, width, numbers, kNormal, Color::Ink);
+        y += (numbers.empty() ? 0 : kLineHeight) + 8;
+        for (size_t i = 0; i < lines.size() && i < count; i++, y += kLineHeight)
+            _canvas.text(kPad, y, kLineHeight, i == count - 1 && lines.size() > count ? ellipsize(lines[i] + "......", width, _canvas.measure(kNormal)) : lines[i],
                          kNormal, Color::Ink);
         if (version.isOldFormat())
             _canvas.text(kPad, y + 8, kLineHeight, tr(Str::OldFormat), kNormal, Color::Warn);
@@ -226,7 +275,7 @@ namespace ui
 
         const size_t games = static_cast<size_t>(std::count_if(_homeGames.begin(), _homeGames.end(), [this](size_t i) { return !_catalog.games[i].isAny(); }));
 
-        drawTopHeader(tr(kTitles[static_cast<int>(_tab)]), _tab == Tab::Installed || _tab == Tab::Recent ? countText(tabCount() - updateRows(), Str::PluginOne, Str::PluginMany)
+        drawTopHeader(tr(canSort() && _byPopularity ? Str::TabPopular : kTitles[static_cast<int>(_tab)]), _tab == Tab::Installed || _tab == Tab::Recent ? countText(tabCount() - updateRows(), Str::PluginOne, Str::PluginMany)
                       : _tab == Tab::SdCard ? countText(tabCount(), Str::FileOne, Str::FileMany) : countText(games, Str::GameOne, Str::GameMany));
         const bool  offline = _offline && _tab != Tab::Installed && _tab != Tab::SdCard;
 
@@ -253,7 +302,7 @@ namespace ui
         else
             drawEmpty(kHeader + 8, { tr(Str::NoSupportedGames), tr(Str::AllGamesHint) });
         if (offline)
-            drawFooter(kTopWidth, tr(Str::HomeOfflineFooter));
+            drawFooter(kTopWidth, tr(Str::HomeOfflineFooter) + (canSort() ? "" : "  " + tr(Str::Reload)));
         else if (_tab == Tab::SdCard && _scan.incomplete)
             drawFooter(kTopWidth, tr(Str::ScanIncomplete));
     }
@@ -385,7 +434,10 @@ namespace ui
                 continue;
             if (_tab == Tab::Recent)
             {
-                drawRow(y, _homeList.rowHeight, i == _homeList.selected, _catalog.plugins[_recent[index].plugin].name.shown(), dateText(_recent[index].date));
+                const Plugin &plugin = _catalog.plugins[_recent[index].plugin];
+
+                drawPluginRow(y, _homeList.rowHeight, i == _homeList.selected, plugin, _byPopularity ? downloadsText(plugin) : dateText(_recent[index].date),
+                              _byPopularity ? i + 1 : 0);
                 continue;
             }
             if (index < updateRows())
@@ -415,7 +467,9 @@ namespace ui
         }
         drawScrollbar(_homeList);
         drawTabs();
-        drawFooter(kBottomWidth, tr(_tab == Tab::Recent ? Str::HomeFooter : _tab == Tab::SdCard ? Str::SdCardFooter : selectedInstalled() == nullptr && !_updates.empty() ? Str::FooterSelect : Str::InstalledFooter));
+        if (canSort())
+            drawHalfTabs(kTabHeight, kOrderHeight, Str::OrderNew, Str::OrderPopular, _byPopularity, kSmall);
+        drawFooter(kBottomWidth, tr(canSort() ? Str::RecentFooter : _tab == Tab::Recent ? Str::HomeFooter : _tab == Tab::SdCard ? Str::SdCardFooter : selectedInstalled() == nullptr && !_updates.empty() ? Str::FooterSelect : Str::InstalledFooter));
     }
 
     void App::drawActionsTop()
@@ -475,8 +529,7 @@ namespace ui
             float           y;
 
             if (_pluginList.row(i, y))
-                drawRow(y, _pluginList.rowHeight, i == _pluginList.selected, plugin.name.shown(),
-                        sizeText(plugin.versions[plugin.defaultVersion(_game)].downloadSize));
+                drawPluginRow(y, _pluginList.rowHeight, i == _pluginList.selected, plugin, downloadsText(plugin));
         }
         drawScrollbar(_pluginList);
         _canvas.rect(0, 0, kBottomWidth, 28, Color::Panel);
@@ -515,9 +568,6 @@ namespace ui
 
     void App::drawSearchBottom()
     {
-        static constexpr Str    kTabs[] = { Str::GameTitle, Str::PluginName };
-        const float             half = kBottomWidth / 2;
-
         if (_searchPlugins)
         {
             for (int i = 0; i < _searchList.count; i++)
@@ -526,7 +576,7 @@ namespace ui
                 float           y;
 
                 if (_searchList.row(i, y))
-                    drawRow(y, _searchList.rowHeight, i == _searchList.selected, plugin.name.shown(), countText(plugin.games.size(), Str::SupportsOne, Str::SupportsMany));
+                    drawPluginRow(y, _searchList.rowHeight, i == _searchList.selected, plugin, countText(plugin.games.size(), Str::SupportsOne, Str::SupportsMany));
             }
             drawScrollbar(_searchList);
         }
@@ -534,14 +584,7 @@ namespace ui
             drawGameRows(_found);
 
         _canvas.rect(0, 0, kBottomWidth, 72, Color::Back);
-        for (int i = 0; i < 2; i++)
-        {
-            const bool active = (i == 1) == _searchPlugins;
-
-            _canvas.rect(half * i, 0, half, 30, Color::Panel);
-            _canvas.rect(half * i, 30, half, 2, active ? Color::Accent : Color::Line);
-            _canvas.text(half * i + half / 2, 0, 30, tr(kTabs[i]), kNormal, active ? Color::Ink : Color::Dim, Align::Center);
-        }
+        drawHalfTabs(0, 32, Str::GameTitle, Str::PluginName, _searchPlugins, kNormal);
         _canvas.roundRect(kPad, 37, kBottomWidth - kPad * 2, 30, 4, Color::Line);
         _canvas.roundRect(kPad + 1, 38, kBottomWidth - kPad * 2 - 2, 28, 3, Color::Input);
         _canvas.textFit(kPad + 9, 38, 28, kBottomWidth - kPad * 2 - 18, _query, kNormal, Color::Ink);

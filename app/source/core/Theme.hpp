@@ -21,6 +21,8 @@ namespace core
         OnAccentOk,
         Warn,
         Input,
+        Badge,
+        OnBadge,
         Count,
     };
 
@@ -46,5 +48,6 @@ namespace core
         { Color::Ink, Color::Panel }, { Color::Dim, Color::Panel }, { Color::Warn, Color::Panel }, { Color::Ok, Color::Panel },
         { Color::Ink, Color::Input },
         { Color::OnAccent, Color::Accent }, { Color::OnAccentDim, Color::Accent }, { Color::OnAccentOk, Color::Accent },
+        { Color::OnBadge, Color::Badge },
     };
 }

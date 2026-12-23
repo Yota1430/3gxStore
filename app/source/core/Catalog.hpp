@@ -73,6 +73,8 @@ namespace core
         bool                    isOldFormat() const { return format == 1; }
     };
 
+    constexpr uint32_t kPopularDownloads = 1000, kShownDownloads = 100;
+
     struct Plugin
     {
         std::string             id, date, source;
@@ -81,7 +83,10 @@ namespace core
         std::vector<uint16_t>   baseGames;
         std::vector<uint16_t>   games;
         std::vector<Version>    versions;
+        uint32_t                downloads = 0, stars = 0;
 
+        bool                    isPopular() const { return downloads >= kPopularDownloads; }
+        const std::string       &dateOf(const Version &version) const { return version.date.empty() ? date : version.date; }
         const std::vector<uint16_t> &gamesOf(const Version &version) const { return version.games.empty() ? baseGames : version.games; }
         bool                    supports(const Version &version, size_t game) const;
         size_t                  defaultVersion() const;
@@ -123,6 +128,7 @@ namespace core
 
     bool                    isDate(std::string_view text);
     std::vector<RecentItem> recentPlugins(const Catalog &catalog, size_t limit = kRecentLimit);
+    std::vector<RecentItem> popularPlugins(const Catalog &catalog, size_t limit = kRecentLimit);
 
     std::string     titleIdText(uint64_t id);
 

@@ -7,6 +7,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <set>
+#include <tuple>
 
 namespace core
 {
@@ -134,6 +135,29 @@ namespace core
                 items.push_back(std::move(item));
         }
         std::stable_sort(items.begin(), items.end(), [](const RecentItem &a, const RecentItem &b) { return a.date > b.date; });
+        if (items.size() > limit)
+            items.resize(limit);
+        return items;
+    }
+
+    static bool isMorePopular(const Plugin &a, const Plugin &b)
+    {
+        return std::tie(a.downloads, a.stars, a.date) > std::tie(b.downloads, b.stars, b.date);
+    }
+
+    std::vector<RecentItem> popularPlugins(const Catalog &catalog, size_t limit)
+    {
+        std::vector<RecentItem> items;
+
+        for (size_t i = 0; i < catalog.plugins.size(); i++)
+        {
+            const Plugin    &plugin = catalog.plugins[i];
+            const size_t    version = plugin.defaultVersion();
+
+            if (plugin.downloads >= kShownDownloads)
+                items.push_back({ i, version, plugin.dateOf(plugin.versions[version]) });
+        }
+        std::stable_sort(items.begin(), items.end(), [&](const RecentItem &a, const RecentItem &b) { return isMorePopular(catalog.plugins[a.plugin], catalog.plugins[b.plugin]); });
         if (items.size() > limit)
             items.resize(limit);
         return items;
@@ -323,6 +347,13 @@ namespace core
         return true;
     }
 
+    static uint32_t readCount(const Json &json)
+    {
+        uint32_t count = 0;
+
+        return json.toUint(count) ? count : 0;
+    }
+
     static bool readPlugin(const Json &json, bool allowLocalHttp, const Catalog &catalog, Plugin &plugin, size_t &skipped)
     {
         plugin.id = json["id"].str();
@@ -334,6 +365,8 @@ namespace core
         plugin.date = cleanText(json["date"].str(), 20);
         plugin.description = readText(json, "description", 2000, true);
         plugin.source = cleanText(json["source"].str(), 300);
+        plugin.downloads = readCount(json["downloads"]);
+        plugin.stars = readCount(json["stars"]);
         plugin.permission = readText(json, "permission", 500, true);
         plugin.searchKey = makeSearchKey(plugin.name, json["reading"].str());
         plugin.baseGames = readTitles(json["titles"], catalog);
@@ -535,6 +568,8 @@ namespace core
             if (!readPlugins(reader, allowLocalHttp, out, progress))
                 return fail(CatalogError::BadJson);
         }
+        for (Game &game : out.games)
+            std::stable_sort(game.plugins.begin(), game.plugins.end(), [&out](size_t a, size_t b) { return isMorePopular(out.plugins[a], out.plugins[b]); });
         return out.plugins.empty() && out.skipped != skippedGames ? fail(CatalogError::Empty) : CatalogError::None;
     }
 

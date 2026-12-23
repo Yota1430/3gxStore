@@ -45,6 +45,19 @@ namespace ui
         return version.prerelease ? fill(Str::PreRelease, version.name) : version.name;
     }
 
+    std::string downloadsText(const Plugin &plugin)
+    {
+        return plugin.downloads < kShownDownloads ? std::string() : fill(Str::DownloadsShort, shortCount(plugin.downloads));
+    }
+
+    std::string popularityText(const Plugin &plugin)
+    {
+        const std::string downloads = plugin.downloads < kShownDownloads ? std::string() : fill(Str::Downloads, shortCount(plugin.downloads));
+        const std::string stars = plugin.stars == 0 ? std::string() : fill(Str::Stars, std::to_string(plugin.stars));
+
+        return downloads + (downloads.empty() || stars.empty() ? "" : "  ") + stars;
+    }
+
     std::string placeText(const std::string &titleId)
     {
         return "/luma/plugins/" + (titleId == kAnyTitleId ? std::string(kDefaultPlugin) : titleId + "/");
@@ -311,7 +324,9 @@ namespace ui
         else
             notes.push_back({ tr(_catalog.plugins.empty() ? Str::CouldNotLoadCatalog : Str::CouldNotReloadCatalog) + "\n" + _newMessage, Color::Warn });
         _newCatalog = Catalog();
-        _recent = recentPlugins(_catalog);
+        _hasPopular = !popularPlugins(_catalog, 1).empty();
+        _byPopularity = _byPopularity && _hasPopular;
+        listRecent();
         selectTab(_tab);
 
         if (!_titles.ok)
@@ -353,6 +368,17 @@ namespace ui
         return !game.plugins.empty() && (_tab == Tab::All || isOnConsole(game));
     }
 
+    void App::listRecent() { _recent = _byPopularity ? popularPlugins(_catalog) : recentPlugins(_catalog); }
+
+    void App::setOrder(bool byPopularity)
+    {
+        if (byPopularity == _byPopularity)
+            return;
+        _byPopularity = byPopularity;
+        listRecent();
+        _homeList.reset(static_cast<int>(tabCount()));
+    }
+
     void App::selectTab(Tab tab)
     {
         const bool  same = tab == _tab;
@@ -366,7 +392,10 @@ namespace ui
                 if (isListed(_catalog.games[i]))
                     _homeGames.push_back(i);
         std::stable_partition(_homeGames.begin(), _homeGames.end(), [this](size_t i) { return !_catalog.games[i].isAny(); });
-        _homeList.place(kTabHeight, kHeight - 26 - kTabHeight, tab == Tab::Local || tab == Tab::All ? 39 : 31);
+
+        const float top = kTabHeight + (canSort() ? kOrderHeight : 0);
+
+        _homeList.place(top, kHeight - 26 - top, tab == Tab::Local || tab == Tab::All ? 39 : 31);
         _homeList.reset(static_cast<int>(tabCount()));
         if (same && _homeList.count > 0)
         {
@@ -543,6 +572,10 @@ namespace ui
             if (_query.empty())
                 back();
         }
+        else if (canSort() && _input.pressed(KEY_X))
+            setOrder(!_byPopularity);
+        else if (canSort() && _input.tappedIn(0, kTabHeight, kBottomWidth, kOrderHeight))
+            setOrder(_input.touch.x >= kBottomWidth / 2);
         else if (_input.pressed(KEY_X) && (_offline || _catalog.plugins.empty()))
             loadCatalog(true);
         else if (_tab == Tab::Recent)
@@ -654,10 +687,10 @@ namespace ui
                 _targetList.selected = static_cast<int>(i);
         _targetList.showSelected();
 
-        const std::string &date = version.date.empty() ? plugin.date : version.date;
+        const std::string numbers = popularityText(plugin);
 
         _article = Article();
-        addText(_article, width, fill(Str::DetailVersion, versionText(version)) + "  " + dateText(date), Color::Ink);
+        addText(_article, width, fill(Str::DetailVersion, versionText(version)) + "  " + dateText(plugin.dateOf(version)), Color::Ink);
         if (!plugin.author.shown().empty())
             addText(_article, width, fill(Str::Author, plugin.author.shown()), Color::Ink);
         if (!plugin.source.empty())
@@ -666,6 +699,8 @@ namespace ui
 
             addText(_article, width, fill(Str::Source, plugin.source.substr(scheme == std::string::npos ? 0 : scheme + 3)), Color::Ink);
         }
+        if (!numbers.empty())
+            addText(_article, width, numbers, Color::Ink);
         if (!plugin.permission.shown().empty())
             addText(_article, width, fill(Str::Redistribution, plugin.permission.shown()), Color::Dim);
         if (version.isOldFormat())

@@ -43,6 +43,7 @@ jobs:
         run: |
           python3 -I tools/make_catalog.py work/index.json.gz work/catalog.json work/app.json
           python3 -I tools/check_catalog.py old work
+          python3 -I tools/make_list.py work/catalog.json work/list.md
       - name: Publish what changed
         run: |
           for name in catalog.json app.json index.json.gz; do
@@ -59,3 +60,11 @@ jobs:
             done
             exit 1
           done
+      - name: Update the plugin list
+        run: |
+          gh release view catalog --json body --jq .body | tr -d '\r' > old/list.md
+          if [ "$(cat old/list.md)" = "$(cat work/list.md)" ]; then
+            echo "list: no change"
+          else
+            gh release edit catalog --notes-file work/list.md
+          fi

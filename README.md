@@ -6,6 +6,10 @@
 
 ![ゲームの一覧・3gx の一覧・ダウンロード中の画面](images/ja.png)
 
+**[載せている 3gx の一覧(作者と配布元)](https://github.com/Yota1430/3gxStore/releases/tag/catalog)**
+
+3gx はそれぞれの作者のものです。載せてほしくない作者の方は、[Issue](https://github.com/Yota1430/3gxStore/issues) か Discord (yota1430) でお知らせください。すぐに外します。
+
 - ゲームの一覧(本体にあるゲームは本物のアイコン)から選ぶか、ゲームタイトル・3gx の名前で検索できます
 - 新しく出た 3gx を、新しい順に見られます
 - 最新の版も昔の版も入れられ、更新の内容を読んだり、まとめて更新したりできます
@@ -28,13 +32,11 @@
 
 ## 3gx の配り方
 
-ほとんどの 3gx は、3DS が作者の GitHub から直接ダウンロードします。ここには置いていません。ここに置くのは、作者が二次配布を許可しているものだけです。今は「師匠3gx Release 1」の 1 つです(配布元: https://ux.getuploader.com/3gxRelease/)。
+ほとんどの 3gx は、3DS が配布元の GitHub から直接ダウンロードします。ここには置いていません。作者から個別の許可は取っていません。ここに置くのは、作者が二次配布を許可しているものだけです。今は「師匠3gx Release 1」の 1 つです(配布元: https://ux.getuploader.com/3gxRelease/)。
 
 新しい版が出ていないかは、GitHub Actions が 1 日に 1 回調べて、一覧を自動で更新します。
 
-3gx はそれぞれの作者のものです。1 つずつの動作や安全性は確かめていません。オンラインでチートを使うと、利用停止になったり、ほかの人の迷惑になったりします。
-
-作者の方で、内容の変更や削除を希望される場合は、Issue でお知らせください。
+1 つずつの動作や安全性は確かめていません。オンラインでチートを使うと、利用停止になったり、ほかの人の迷惑になったりします。
 
 ## ビルド
 
@@ -51,6 +53,10 @@
 A Nintendo 3DS homebrew app for finding and installing 3gx plugins.
 
 ![Game list, plugin list and download screen](images/en.png)
+
+**[List of plugins (authors and sources)](https://github.com/Yota1430/3gxStore/releases/tag/catalog)**
+
+Each plugin belongs to its author. If you are an author and do not want your plugin listed, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.
 
 - Browse by game (with the real icons of the games on your console), or search by game title or plugin name
 - See the newest plugins first
@@ -74,11 +80,9 @@ You only need one of them. After that, the app can update itself.
 
 ## Where the plugins come from
 
-Most plugins are downloaded by the 3DS directly from their authors' GitHub pages. This project does not host those files. A plugin is hosted here only when its author allows redistribution. Currently that is one plugin, Shisho 3gx Release 1, distributed at https://ux.getuploader.com/3gxRelease/.
+Most plugins are downloaded by the 3DS directly from the GitHub pages where they are published. This project does not host those files, and the authors have not been asked individually. A plugin is hosted here only when its author allows redistribution. Currently that is one plugin, Shisho 3gx Release 1, distributed at https://ux.getuploader.com/3gxRelease/.
 
-The plugins belong to their authors and have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
-
-If you are an author and want an entry changed or removed, please open an issue.
+The plugins have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
 
 ## Building
 
@@ -101,6 +105,7 @@ Game names are in `ゲーム.json`, the GitHub repositories are in `github.json`
 ```sh
 python tools/fetch_github.py index.json.gz
 python tools/make_catalog.py index.json.gz catalog.json app.json
+python tools/make_list.py catalog.json list.md
 ```
 
 ## License

@@ -1727,9 +1727,23 @@
      "ja": {
       "description": "どのゲームでも使える、チート検索・RAM ダンプ・Hex エディタ。チートは入っていない。"
      }
+    },
+    {
+     "id": "ctrcomposer-blank",
+     "name": "CTRComposer Blank",
+     "reading": "ひながた",
+     "match": "^CTRComposer-BlankTemplate\\.3gx$",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Template for developers. Its cheats do nothing.",
+     "caution": "A blank template with no features.",
+     "ja": {
+      "description": "開発する人向けのひな形。チートは何もしない。",
+      "caution": "中身のないひな形。"
+     }
     }
-   ],
-   "skip_assets": "BlankTemplate"
+   ]
   },
   "SleepyFish-YT/IronVape": {
    "items": [
@@ -1743,6 +1757,540 @@
      "description": "Cheats for IronFall: Invasion. Has codes that kick other players online; using them spoils the game for others.",
      "ja": {
       "description": "IronFall: Invasion のチート。英語。オンラインでほかの人をキックするコードがあり、使うと相手の迷惑になる。"
+     }
+    }
+   ]
+  },
+  "tylergraydev/usum-onescreen": {
+   "items": [
+    {
+     "id": "usum-onescreen",
+     "name": "USUM One Screen",
+     "reading": "うるとらさんむーん",
+     "titles": [
+      "00040000001B5000",
+      "00040000001B5100"
+     ],
+     "description": "Play Pokemon Ultra Sun / Moon on the top screen only.",
+     "caution": "Made for the Azahar PC emulator. It may not work on a real console.",
+     "ja": {
+      "description": "ポケモン ウルトラサン・ムーンを上画面だけで遊ぶ。",
+      "caution": "Azahar(PCのエミュレーター)用。実機では動かないことがある。"
+     }
+    }
+   ]
+  },
+  "bigslayerrr/stars-deluxe": {
+   "items": [
+    {
+     "id": "stars-deluxe",
+     "name": "Stars Deluxe",
+     "reading": "すたーずでらっくす",
+     "match": "^usum-onescreen.*\\.3gx$",
+     "titles": [
+      "00040000001B5000"
+     ],
+     "description": "Pokemon Ultra Sun on one 16:9 screen, made for phones and PCs.",
+     "caution": "Made for the Azahar PC emulator. It may not work on a real console.",
+     "ja": {
+      "description": "ポケモン ウルトラサンを16:9の1画面で遊ぶ。スマホ・PC向け。",
+      "caution": "Azahar(PCのエミュレーター)用。実機では動かないことがある。"
+     }
+    }
+   ]
+  },
+  "gigamaster97-stack/azahar-latency-plugin": {
+   "items": [
+    {
+     "id": "azahar-ping",
+     "name": "AzaharPing",
+     "reading": "あざはるぴんぐ",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Shows the delay to other players in local play.",
+     "caution": "Made for the Azahar PC emulator. It may not work on a real console.",
+     "ja": {
+      "description": "通信プレイの相手との遅れを表示する。",
+      "caution": "Azahar(PCのエミュレーター)用。実機では動かないことがある。"
+     }
+    }
+   ]
+  },
+  "SamuTecYT/ORAS-MMO": {
+   "items": [
+    {
+     "id": "oras-mmo",
+     "name": "Pokemon ORAS MMO",
+     "reading": "おめがるびー",
+     "match": "^OrasMmo\\.3gx$",
+     "titles": [
+      "000400000011C400",
+      "000400000011C500"
+     ],
+     "description": "Play Omega Ruby / Alpha Sapphire online with friends.",
+     "caution": "Made for the Azahar PC emulator. It may not work on a real console.",
+     "ja": {
+      "description": "オメガルビー・アルファサファイアを友達とオンラインで遊ぶ。",
+      "caution": "Azahar(PCのエミュレーター)用。実機では動かないことがある。"
+     }
+    }
+   ]
+  },
+  "droid-jpg/oras-mmo": {
+   "items": [
+    {
+     "id": "oras-mmo-droid",
+     "name": "oras-mmo",
+     "reading": "おめがるびー",
+     "match": "^oras-mmo\\.3gx$",
+     "titles": [
+      "000400000011C500"
+     ],
+     "description": "Play Alpha Sapphire online with friends.",
+     "caution": "Made for the Azahar PC emulator. It may not work on a real console.",
+     "ja": {
+      "description": "アルファサファイアを友達とオンラインで遊ぶ。",
+      "caution": "Azahar(PCのエミュレーター)用。実機では動かないことがある。"
+     }
+    }
+   ]
+  },
+  "PabloMK7/kartdlphax": {
+   "items": [
+    {
+     "id": "kartdlphax",
+     "name": "kartdlphax",
+     "reading": "かーとでぃーえるぴー",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "Mario Kart 7 download play exploit, used to set up another console.",
+     "caution": "This runs code on another console. Use it only on consoles you own.",
+     "ja": {
+      "description": "マリオカート7のダウンロードプレイを使って、別の本体を改造する道具。",
+      "caution": "別の本体でコードを動かす道具。自分の本体にだけ使うこと。"
+     }
+    }
+   ]
+  },
+  "PretendoNetwork/HokakuCTR": {
+   "items": [
+    {
+     "id": "hokakuctr",
+     "name": "HokakuCTR",
+     "reading": "ほかく",
+     "match": "^Hokaku.*\\.3gx$",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Saves a game's online traffic to the SD card.",
+     "caution": "Saved traffic can contain personal information. Do not share the files.",
+     "ja": {
+      "description": "ゲームの通信をSDに保存する。",
+      "caution": "保存した通信には個人の情報が入ることがある。ファイルを人に渡さない。"
+     }
+    }
+   ]
+  },
+  "mikewii/Luma3DS-plugin": {
+   "items": [
+    {
+     "id": "mw-plugin",
+     "name": "MW Plugin",
+     "reading": "えむだぶりゅー",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "General tools based on CTRPF.",
+     "caution": "Needs a special boot.firm. It may not work with the normal Luma3DS.",
+     "ja": {
+      "description": "CTRPFを元にした汎用ツール。",
+      "caution": "専用のboot.firmが必要。ふつうのLuma3DSでは動かないことがある。"
+     }
+    }
+   ]
+  },
+  "hamsterb0t/fontswap-3ds": {
+   "items": [
+    {
+     "id": "fontswap",
+     "name": "FontSwap",
+     "reading": "ふぉんとすわっぷ",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Swaps the system font to match each game's region.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "ゲームの地域に合わせて本体の文字を入れ替える。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "navewave/smt4-60fps-patch": {
+   "items": [
+    {
+     "id": "smt4-60fps-jp",
+     "name": "SMT IV 60 fps (JPN)",
+     "reading": "めがてん",
+     "asset": "JPN_FINAL_1\\.1",
+     "titles": [
+      "0004000000166B00"
+     ],
+     "description": "Runs Shin Megami Tensei IV at 60 fps.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "真・女神転生IVを60fpsにする。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    },
+    {
+     "id": "smt4-60fps-us",
+     "name": "SMT IV 60 fps (USA)",
+     "reading": "めがてん",
+     "asset": "_USA",
+     "titles": [
+      "000400000019A200"
+     ],
+     "description": "Runs Shin Megami Tensei IV at 60 fps.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "真・女神転生IVを60fpsにする。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    },
+    {
+     "id": "smt4-60fps-eu",
+     "name": "SMT IV 60 fps (EUR)",
+     "reading": "めがてん",
+     "asset": "_EUR",
+     "titles": [
+      "00040000001A6B00"
+     ],
+     "description": "Runs Shin Megami Tensei IV at 60 fps.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "真・女神転生IVを60fpsにする。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "Epic0522/3DSIsaacEID": {
+   "items": [
+    {
+     "id": "isaac-eid",
+     "name": "Isaac EID",
+     "reading": "あいざっく",
+     "titles": [
+      "000400000F701700"
+     ],
+     "description": "Item descriptions for The Binding of Isaac: Rebirth.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "アイザックの伝説(日本版)のアイテムの説明を表示する。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "jester-frost/MH3U-multiplayer-plugin": {
+   "items": [
+    {
+     "id": "mh3u-online",
+     "name": "MH3U Multiplayer",
+     "reading": "もんすたーはんたー",
+     "titles": [
+      "00040000000AE400"
+     ],
+     "description": "Online play for Monster Hunter 3 Ultimate. Portuguese.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "モンスターハンター3Gの北米版をオンラインで遊ぶ。ポルトガル語。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "samaBR85/Gen6CTRPFrameworkOverhauled": {
+   "items": [
+    {
+     "id": "gen6-overhauled",
+     "name": "Gen 6 CTRPluginFramework",
+     "reading": "ぽけもん",
+     "titles": [
+      "0004000000055D00",
+      "0004000000055E00",
+      "000400000011C400",
+      "000400000011C500"
+     ],
+     "description": "Helpers for Pokemon X / Y / Omega Ruby / Alpha Sapphire.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "ポケモンX・Y・オメガルビー・アルファサファイアの便利機能。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "MKW3DS/MKW3DSPlugin": {
+   "items": [
+    {
+     "id": "mkw3ds",
+     "name": "Mario Kart Wii 3DS",
+     "reading": "まりおかーと",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "Plugin of the Mario Kart Wii 3DS modpack.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "マリオカートWiiを再現する改造パックのプラグイン。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "MEKCCK/MHGU-Link": {
+   "items": [
+    {
+     "id": "mhgu-link",
+     "name": "MHGULink",
+     "reading": "もんすたーはんたー",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Local play over the internet, part of the MHGU-Link app.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "通信プレイをインターネット越しにする。MHGU-Linkアプリの部品。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "Cracko298/Ultimate-Ice-Station-Z-Plugin": {
+   "items": [
+    {
+     "id": "cracktus-isz",
+     "name": "Cracktus ISZ Plugin",
+     "reading": "あいすすてーしょん",
+     "titles": [
+      "0004000000190300",
+      "0004000000199700"
+     ],
+     "description": "Base plugin for Ice Station Z cheat files.",
+     "caution": "The 3gx alone is not enough. You also need other files from the author's page.",
+     "ja": {
+      "description": "Ice Station Zのチートファイルと一緒に使う土台。",
+      "caution": "3gxだけでは動かない。作者のページのほかのファイルも必要。"
+     }
+    }
+   ]
+  },
+  "2876-joj/MHXX-joj-3gx": {
+   "items": [
+    {
+     "id": "mhxx-joj-old",
+     "name": "MHXX joj (old)",
+     "reading": "もんすたーはんたー",
+     "titles": [
+      "0004000000197100"
+     ],
+     "description": "Old version of joj's Monster Hunter XX cheats.",
+     "caution": "Old version. A newer one is listed separately.",
+     "ja": {
+      "description": "モンスターハンターダブルクロスのチートの古い版。",
+      "caution": "古い版。新しい版は別に載っている。"
+     }
+    }
+   ]
+  },
+  "SirSnorealot/3DSShinyHunter": {
+   "items": [
+    {
+     "id": "shinyhunter-sun",
+     "name": "3DSShinyHunter Ultra Sun",
+     "reading": "いろちがい",
+     "match": "UltraSun\\.3gx$",
+     "titles": [
+      "00040000001B5000"
+     ],
+     "description": "Lets a PC program read Pokemon data from the game.",
+     "caution": "Needs a companion program on a PC. It does nothing by itself.",
+     "ja": {
+      "description": "PCのプログラムがゲームのポケモンのデータを読むためのもの。",
+      "caution": "PCのプログラムと一緒に使うもの。これだけでは使えない。"
+     }
+    },
+    {
+     "id": "shinyhunter-moon",
+     "name": "3DSShinyHunter Ultra Moon",
+     "reading": "いろちがい",
+     "match": "UltraMoon\\.3gx$",
+     "titles": [
+      "00040000001B5100"
+     ],
+     "description": "Lets a PC program read Pokemon data from the game.",
+     "caution": "Needs a companion program on a PC. It does nothing by itself.",
+     "ja": {
+      "description": "PCのプログラムがゲームのポケモンのデータを読むためのもの。",
+      "caution": "PCのプログラムと一緒に使うもの。これだけでは使えない。"
+     }
+    }
+   ]
+  },
+  "Djesteur/3DRAMS": {
+   "items": [
+    {
+     "id": "3drams",
+     "name": "3DRAMS",
+     "reading": "らむ",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "View and edit 3DS memory from a PC over Wi-Fi.",
+     "caution": "Needs a companion program on a PC. It does nothing by itself.",
+     "ja": {
+      "description": "PCから3DSのメモリを見たり書き換えたりする。",
+      "caution": "PCのプログラムと一緒に使うもの。これだけでは使えない。"
+     }
+    }
+   ]
+  },
+  "takeyo93/YW3-CTRPF": {
+   "items": [
+    {
+     "id": "takeyo-yw3",
+     "name": "Takeyo YW3 (beta)",
+     "reading": "ようかいうぉっち",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Yo-kai Watch 3 cheats in English. Beta.",
+     "caution": "The supported region is not stated. It may freeze the wrong version.",
+     "ja": {
+      "description": "妖怪ウォッチ3のチートのベータ版。英語。",
+      "caution": "対応する地域がわからない。ちがう版で使うと止まることがある。"
+     }
+    }
+   ]
+  },
+  "NetawakuRyusei/3DS-sVoiceChat": {
+   "items": [
+    {
+     "id": "svoicechat",
+     "name": "3DS-sVoiceChat",
+     "reading": "ぼいすちゃっと",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Voice chat experiment.",
+     "caution": "The server address is not set, so it does not work as is.",
+     "ja": {
+      "description": "ボイスチャットの試作。",
+      "caution": "送り先が設定されていないので、このままでは使えない。"
+     }
+    }
+   ]
+  },
+  "rruukusai/anarruu": {
+   "items": [
+    {
+     "id": "anarruu",
+     "name": "anarruu",
+     "reading": "あなるー",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "A single jump cheat.",
+     "caution": "The game it is for is not stated. It may freeze another game.",
+     "ja": {
+      "description": "ジャンプのチート1つ。",
+      "caution": "対応ゲームがわからない。ちがうゲームで使うと止まることがある。"
+     }
+    }
+   ]
+  },
+  "saigantomoki/saigantomoki": {
+   "items": [
+    {
+     "id": "saigan-mk7",
+     "name": "MarioKart7 (re-upload)",
+     "reading": "まりおかーと",
+     "match": "^MarioKart7\\.3gx$",
+     "titles": [
+      "0004000000030600",
+      "0004000000030700",
+      "0004000000030800"
+     ],
+     "description": "A re-uploaded Mario Kart 7 plugin.",
+     "caution": "Uploaded by someone other than the author. Its origin cannot be checked.",
+     "ja": {
+      "description": "再配布されたマリオカート7のプラグイン。",
+      "caution": "作者ではない人が置いたもの。出どころを確かめられない。"
+     }
+    }
+   ]
+  },
+  "danipaises/3ds-Universal-Game-Guide": {
+   "items": [
+    {
+     "id": "universal-guide",
+     "name": "Universal Game Guide",
+     "reading": "こうりゃく",
+     "match": "^default\\.3gx$",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Offline game guides in Portuguese. Alpha.",
+     "caution": "Test version with known crashes.",
+     "ja": {
+      "description": "オフラインの攻略ガイド。ポルトガル語の試験版。",
+      "caution": "試験版で、落ちることがわかっている。"
+     }
+    }
+   ]
+  },
+  "Nanquitas/CTRPluginFramework-BlankTemplate": {
+   "items": [
+    {
+     "id": "ctrpf-blank",
+     "name": "CTRPF Blank Template",
+     "reading": "ひながた",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "The official blank template of CTRPluginFramework.",
+     "caution": "A blank template with no features.",
+     "ja": {
+      "description": "CTRPluginFrameworkの公式のひな形。",
+      "caution": "中身のないひな形。"
+     }
+    }
+   ]
+  },
+  "hide0123/plgbuilder": {
+   "items": [
+    {
+     "id": "plgbuilder-test",
+     "name": "plgbuilder test",
+     "reading": "てすと",
+     "match": "^Test3gx\\.3gx$",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Test output of an online 3gx builder.",
+     "caution": "A developer or test tool, not meant for playing.",
+     "ja": {
+      "description": "3gxを作るサービスの試験用の出力。",
+      "caution": "開発・試験用。遊ぶためのものではない。"
      }
     }
    ]

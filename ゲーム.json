@@ -3,7 +3,9 @@
   "0004000000086300": {"name": "Animal Crossing: New Leaf (US)", "reading": "とびだせ どうぶつの森 (北米版) とびだせ どうぶつのもり animal crossing new leaf acnl", "icon": {"text": "N", "color": "#4f9a5b"}, "ja": {"name": "とびだせ どうぶつの森 (北米版)"}},
   "0004000000086400": {"name": "Animal Crossing: New Leaf (EU)", "reading": "とびだせ どうぶつの森 (欧州版) とびだせ どうぶつのもり animal crossing new leaf acnl", "icon": {"text": "N", "color": "#4f9a5b"}, "ja": {"name": "とびだせ どうぶつの森 (欧州版)"}},
   "0004000000086500": {"name": "Animal Crossing: New Leaf (KR)", "reading": "とびだせ どうぶつの森 (韓国版) とびだせ どうぶつのもり animal crossing new leaf acnl", "icon": {"text": "N", "color": "#4f9a5b"}, "ja": {"name": "とびだせ どうぶつの森 (韓国版)"}},
+  "00040000000AE400": {"name": "Monster Hunter 3 Ultimate (US)", "reading": "Monster Hunter 3 Ultimate (US) monster hunter もんすたーはんたー mh3g", "icon": {"text": "M", "color": "#7a5a8a"}, "ja": {"name": "モンスターハンター3 Ultimate (北米版)"}},
   "000400000015B100": {"name": "IronFall: Invasion", "reading": "IronFall Invasion あいあんふぉーる いんべーじょん ironfall", "icon": {"text": "I", "color": "#8a5a3c"}, "ja": {"name": "IronFall: Invasion"}},
+  "0004000000166B00": {"name": "Shin Megami Tensei IV (JP)", "reading": "shin megami tensei smt めがみてんせい めがてん 真・女神転生IV", "icon": {"text": "M", "color": "#4a4a7a"}, "ja": {"name": "真・女神転生IV (日本版)"}},
   "0004000000198D00": {"name": "Animal Crossing: New Leaf amiibo (JP)", "reading": "とびだせ どうぶつの森 amiibo+ とびだせ どうぶつのもり あみーぼ animal crossing new leaf acnl", "icon": {"text": "N", "color": "#2f7f78"}, "ja": {"name": "とびだせ どうぶつの森 amiibo+"}},
   "0004000000198E00": {"name": "Animal Crossing: New Leaf amiibo (US)", "reading": "とびだせ どうぶつの森 amiibo+ (北米版) とびだせ どうぶつのもり あみーぼ animal crossing new leaf acnl", "icon": {"text": "N", "color": "#2f7f78"}, "ja": {"name": "とびだせ どうぶつの森 amiibo+ (北米版)"}},
   "0004000000198F00": {"name": "Animal Crossing: New Leaf amiibo (EU)", "reading": "とびだせ どうぶつの森 amiibo+ (欧州版) とびだせ どうぶつのもり あみーぼ animal crossing new leaf acnl", "icon": {"text": "N", "color": "#2f7f78"}, "ja": {"name": "とびだせ どうぶつの森 amiibo+ (欧州版)"}},
@@ -29,6 +31,8 @@
   "000400000011C500": {"name": "Pokemon Alpha Sapphire", "reading": "ポケットモンスター アルファサファイア ぽけっともんすたー ぽけもん pokemon あるふぁさふぁいあ alpha sapphire oras", "icon": {"text": "A", "color": "#4a6fb5"}, "ja": {"name": "ポケットモンスター アルファサファイア"}},
   "0004000000164800": {"name": "Pokemon Sun", "reading": "ポケットモンスター サン ぽけっともんすたー ぽけもん pokemon さん sun sm", "icon": {"text": "S", "color": "#b5702c"}, "ja": {"name": "ポケットモンスター サン"}},
   "0004000000175E00": {"name": "Pokemon Moon", "reading": "ポケットモンスター ムーン ぽけっともんすたー ぽけもん pokemon むーん moon sm", "icon": {"text": "M", "color": "#7d5fb0"}, "ja": {"name": "ポケットモンスター ムーン"}},
+  "000400000019A200": {"name": "Shin Megami Tensei IV (US)", "reading": "shin megami tensei smt めがみてんせい めがてん 真・女神転生IV", "icon": {"text": "M", "color": "#4a4a7a"}, "ja": {"name": "真・女神転生IV (北米版)"}},
+  "00040000001A6B00": {"name": "Shin Megami Tensei IV (EU)", "reading": "shin megami tensei smt めがみてんせい めがてん 真・女神転生IV", "icon": {"text": "M", "color": "#4a4a7a"}, "ja": {"name": "真・女神転生IV (欧州版)"}},
   "00040000001B5000": {"name": "Pokemon Ultra Sun", "reading": "ポケットモンスター ウルトラサン ぽけっともんすたー ぽけもん pokemon うるとらさん ultra sun usum", "icon": {"text": "S", "color": "#c9543f"}, "ja": {"name": "ポケットモンスター ウルトラサン"}},
   "00040000001B5100": {"name": "Pokemon Ultra Moon", "reading": "ポケットモンスター ウルトラムーン ぽけっともんすたー ぽけもん pokemon うるとらむーん ultra moon usum", "icon": {"text": "M", "color": "#4a6fb5"}, "ja": {"name": "ポケットモンスター ウルトラムーン"}},
   "00040000000C9B00": {"name": "Pokemon Bank", "reading": "ポケモンバンク ぽけもんばんく pokemon bank", "icon": {"text": "B", "color": "#2f7f78"}, "ja": {"name": "ポケモンバンク"}},
@@ -89,5 +93,6 @@
   "0004000000190300": {"name": "Ice Station Z (US)", "reading": "Ice Station Z (北米版) あいすすてーしょん ice station z isz", "icon": {"text": "Z", "color": "#3f86b8"}, "ja": {"name": "Ice Station Z (北米版)"}},
   "0004000000199700": {"name": "Ice Station Z (EU)", "reading": "Ice Station Z (欧州版) あいすすてーしょん ice station z isz", "icon": {"text": "Z", "color": "#3f86b8"}, "ja": {"name": "Ice Station Z (欧州版)"}},
   "00040000001C1800": {"name": "Snack World: Trejarers (JP)", "reading": "スナックワールド トレジャラーズ すなっくわーるど とれじゃらーず", "icon": {"text": "S", "color": "#b0567f"}, "ja": {"name": "スナックワールド トレジャラーズ"}},
+  "000400000F701700": {"name": "The Binding of Isaac: Rebirth (JP)", "reading": "The Binding of Isaac: Rebirth (JP) isaac あいざっく", "icon": {"text": "I", "color": "#7a5a8a"}, "ja": {"name": "アイザックの伝説 リバース"}},
   "0000000000000000": {"name": "Any game", "reading": "any all どのゲームでも どのげーむでも ぜんぶ すべて", "icon": {"text": "*", "color": "#6d7a77"}, "ja": {"name": "どのゲームでも"}}
 }

@@ -44,7 +44,9 @@ def problems(old, new, old_app, new_app, hosted, size):
     for item in hosted:
         if found.get(item["id"]) != item:
             yield f"こちらで配るものが違う: {item['id']}"
-    for plugin in new["plugins"]:
+    if {p["id"] for p in new["plugins"]} & {p["id"] for p in new.get("cautious", [])}:
+        yield "注意つきと普通の id が重なっている"
+    for plugin in new["plugins"] + new.get("cautious", []):
         for key in ("downloads", "stars"):
             if type(plugin.get(key, 0)) is not int or plugin.get(key, 0) < 0:
                 yield f"数が正しくない: {plugin['id']}: {key}: {plugin[key]}"

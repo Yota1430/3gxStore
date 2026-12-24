@@ -33,11 +33,13 @@ def safe(text):
 
 def label(plugin):
     japanese = plugin.get("ja", {}).get("name")
-    return safe(plugin["name"]) + (f" / {safe(japanese)}" if japanese else "")
+    mark = " (注意 / caution)" if "caution" in plugin else ""
+    return safe(plugin["name"]) + (f" / {safe(japanese)}" if japanese else "") + mark
 
 
 def main():
-    plugins = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))["plugins"]
+    catalog = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+    plugins = catalog["plugins"] + catalog.get("cautious", [])
     sources = {}
     for plugin in plugins:
         if not re.fullmatch(r"https://[A-Za-z0-9._~/%-]+", plugin["source"]):

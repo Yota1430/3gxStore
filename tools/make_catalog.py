@@ -42,7 +42,7 @@ def folder_title(path):
 def make_version(version, item, known, allow):
     pattern = re.compile(item.get("match", r"\.3gx$"), re.I)
     found = []
-    for order, a in enumerate({**a, **known[a["url"]]["info"]} for a in version["assets"]):
+    for order, a in enumerate({**a, **known[a["url"]]["info"]} for a in version["assets"] if re.search(item.get("asset", ""), a["name"], re.I)):
         entries = [(None, a["plugin"], a.get("path") or a["name"])] if "plugin" in a else [(m, m["plugin"], m["name"]) for m in a["members"] if m.get("plugin")]
         for member, info, path in entries:
             name = path.split("/")[-1]
@@ -171,6 +171,7 @@ def github_items(games, notes, path):
             yield {"id": item["id"], "name": item["name"], "reading": item["reading"], "author": data["owner"], "date": versions[0][0]["date"],
                    "description": item["description"], "source": f"https://github.com/{data['repo']}", **popularity(item, data),
                    "permission": "Downloaded directly from the author's GitHub.",
+                   **({"caution": item["caution"]} if "caution" in item else {}),
                    "ja": item.get("ja", {}) | {"permission": "作者の GitHub から直接ダウンロードします。"}, "titles": titles, "versions": [v[0] for v in versions]}
 
 def luma_release():
@@ -230,7 +231,7 @@ def main():
     if len(set(ids)) != len(ids) or not all(re.fullmatch(r"[a-z0-9-]+", i) for i in ids):
         sys.exit("id が重なっているか、正しくない")
     used = {t for p in plugins for t in p["titles"]}
-    catalog = {"schema": 2, "luma": luma_release(), "games": {t: games[t] for t in sorted(used, key=lambda t: (t == ANY, games[t]["name"].lower(), t))}, "plugins": plugins}
+    catalog = {"schema": 2, "luma": luma_release(), "games": {t: games[t] for t in sorted(used, key=lambda t: (t == ANY, games[t]["name"].lower(), t))}, "plugins": [p for p in plugins if "caution" not in p], "cautious": [p for p in plugins if "caution" in p]}
     text = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
     out.write_text(text, encoding="utf-8", newline="\n")
     app_out.write_text(json.dumps(app_release() or {}, separators=(",", ":")), encoding="utf-8", newline="\n")

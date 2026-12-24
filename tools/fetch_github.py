@@ -22,6 +22,14 @@ MAX_MEMBERS_TOTAL = 1024 * 1024 * 1024
 MAX_VERSIONS = 30
 MAX_COMMITS = 10
 MAX_PAGES = 10
+SCAN = 1
+RISKS = {
+    "pin": rb"(?i)luma[/\\]pin|(?<![a-z0-9_])pin\.bin|PINF\x01\x00",
+    "luma-config": rb"(?i)luma[/\\]config\.bin",
+    "luma-ini": rb"(?i)luma[/\\]config\.ini",
+    "boot": rb"(?i)boot\.firm|boot9strap|arm9loaderhax|luma[/\\]payloads",
+    "nand": rb"(?i)nand:/|ctrnand|twln:/",
+}
 
 def gh(path):
     for _ in range(4):
@@ -71,6 +79,11 @@ def download(url, path, size):
     raise RuntimeError(f"取れない: {url}: {error}")
 
 
+def risks(data):
+    views = (data, data[0::2], data[1::2])
+    return sorted(name for name, pattern in RISKS.items() if any(re.search(pattern, view) for view in views))
+
+
 def parse_3gx(data):
     fmt = {b"3GX$0001": 1, b"3GX$0002": 2, b"3GX$0003": 3}.get(data[:8])
     if fmt is None or len(data) < 0x94:
@@ -97,7 +110,7 @@ def parse_3gx(data):
         if 0 < count <= 256 and mark + 8 + count * 4 <= len(data):
             titles = [f"{u32(mark + 8 + 4 * i):08X}" for i in range(count)]
     return {"format": fmt, "targets": titles, "author": text(strings, strings + 4), "title": text(strings + 8, strings + 12),
-            "summary": text(strings + 16, strings + 20)}
+            "summary": text(strings + 16, strings + 20), "risk": risks(data)}
 
 def describe(name, data):
     out = {"size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
@@ -138,7 +151,7 @@ def describe(name, data):
     return {**out, "members": members} if any(m.get("plugin") for m in members) else None
 
 
-def collect(repo, option, known, store):
+def collect(repo, option, known, store, flagged):
     meta = gh(f"repos/{repo}")
     if meta is None:
         return {"repo": repo, "error": "リポジトリがない", "assets": {}}
@@ -150,7 +163,7 @@ def collect(repo, option, known, store):
 
     def look(name, url, size, stamp, digest, path):
         old = known.get(url)
-        if old and old["stamp"] == stamp:
+        if old and old["stamp"] == stamp and old.get("scan") == SCAN:
             out["assets"][url] = old
             return old["info"]
         data = download(url, path, size)
@@ -158,7 +171,13 @@ def collect(repo, option, known, store):
             return None
         if digest and hashlib.sha256(data).hexdigest() != digest:
             raise RuntimeError(f"SHA-256 が GitHub と違う: {name}")
-        out["assets"][url] = {"stamp": stamp, "info": describe(name, data)}
+        out["assets"][url] = {"stamp": stamp, "scan": SCAN, "info": describe(name, data)}
+        info = out["assets"][url]["info"]
+        if info:
+            found = [info["plugin"]] if "plugin" in info else [m["plugin"] for m in info["members"] if m.get("plugin")]
+            bad = sorted({r for p in found for r in p["risk"]} - set(option.get("allow", [])))
+            if bad:
+                flagged.append(f"{repo} {bad} {url}")
         return out["assets"][url]["info"]
 
     releases = releases_of(repo)
@@ -207,11 +226,13 @@ def main():
     config = json.loads((ROOT / "github.json").read_text(encoding="utf-8"))
     old = {r.get("repo_key", r["repo"]).lower(): r for r in json.loads(gzip.decompress(path.read_bytes()))} if path.is_file() else {}
 
+    flagged = []
+
     def one(repo, option):
         before = old.get(repo.lower())
         known = before["assets"] if before else {}
         try:
-            now = collect(repo, option, known, store)
+            now = collect(repo, option, known, store, flagged)
         except RuntimeError as e:
             if before is None:
                 raise
@@ -227,6 +248,9 @@ def main():
         index = list(ex.map(lambda kv: one(*kv), config["repos"].items()))
     text = json.dumps(index, ensure_ascii=False, separators=(",", ":")).encode()
     path.write_bytes(gzip.compress(text, 9, mtime=0))
+    if flagged:
+        path.with_name("flagged.txt").write_text("\n".join(sorted(flagged)) + "\n", encoding="utf-8")
+        print("\n".join(["危ない記述のある 3gx(載せない):"] + sorted(flagged)))
     print("リポジトリ", len(index), "版", sum(len(i.get("versions", [])) for i in index), f"{path.stat().st_size // 1024} KB")
 
 

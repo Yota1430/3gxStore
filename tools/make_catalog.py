@@ -39,7 +39,7 @@ def folder_title(path):
             return i
     return -1
 
-def make_version(version, item, known):
+def make_version(version, item, known, allow):
     pattern = re.compile(item.get("match", r"\.3gx$"), re.I)
     found = []
     for order, a in enumerate({**a, **known[a["url"]]["info"]} for a in version["assets"]):
@@ -47,6 +47,8 @@ def make_version(version, item, known):
         for member, info, path in entries:
             name = path.split("/")[-1]
             if not pattern.search(name) or name.startswith("._"):
+                continue
+            if set(info["risk"]) - allow:
                 continue
             in_zip = member is not None
             rank = (bool(NOT_MAIN.search(path)) or ("match" not in item and bool(NOT_MAIN.search(a["name"]))), in_zip != bool(item.get("zip")), order)
@@ -135,7 +137,7 @@ def github_items(games, notes, path):
             versions, seen, contents = [], set(), set()
             for v in data["versions"] if data and data.get("versions") else []:
                 try:
-                    made = make_version(v, item, data["assets"])
+                    made = make_version(v, item, data["assets"], set(option.get("allow", [])))
                 except Skip as e:
                     notes.append(f"{item['id']} {v['version']}: {e}")
                     continue

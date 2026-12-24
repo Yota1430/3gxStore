@@ -68,3 +68,9 @@ jobs:
           else
             gh release edit catalog --notes-file work/list.md
           fi
+      - name: Report blocked plugins
+        run: |
+          if [ -f work/flagged.txt ]; then
+            cat work/flagged.txt
+            exit 1
+          fi

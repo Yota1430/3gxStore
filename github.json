@@ -1685,22 +1685,6 @@
     }
    ]
   },
-  "NousagiClover/Analysis3GX": {
-   "items": [
-    {
-     "id": "analysis3gx",
-     "name": "Analysis3GX",
-     "reading": "あなりしす",
-     "titles": [
-      "0000000000000000"
-     ],
-     "description": "Analysis tools: patch code maker, watchpoints, registers, hex calculator, range writes. Japanese.",
-     "ja": {
-      "description": "解析の道具。パッチコードの自動生成、ウォッチポイント、レジスタの確認、16 進電卓、範囲書き込みなど。"
-     }
-    }
-   ]
-  },
   "HaramakiPtr/CalcLED3gx": {
    "items": [
     {
@@ -1734,6 +1718,22 @@
     }
    ],
    "skip_assets": "BlankTemplate"
+  },
+  "SleepyFish-YT/IronVape": {
+   "items": [
+    {
+     "id": "ironvape",
+     "name": "IronVape",
+     "reading": "あいあんふぉーる",
+     "titles": [
+      "000400000015B100"
+     ],
+     "description": "Cheats for IronFall: Invasion. Has codes that kick other players online; using them spoils the game for others.",
+     "ja": {
+      "description": "IronFall: Invasion のチート。英語。オンラインでほかの人をキックするコードがあり、使うと相手の迷惑になる。"
+     }
+    }
+   ]
   }
  }
 }

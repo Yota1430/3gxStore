@@ -68,7 +68,8 @@ def make_version(version, item, known):
     if COMMON_NAME.fullmatch(name):
         name = item["id"] + ".3gx"
     dest = "{title}/" + check_dest(name)
-    out = {"version": version["version"], "date": version["date"], "format": info["format"]}
+    label = version["date"] if version["version"].startswith("untagged-") else version["version"]
+    out = {"version": label, "date": version["date"], "format": info["format"]}
     if version["prerelease"]:
         out["prerelease"] = True
     if member is None:

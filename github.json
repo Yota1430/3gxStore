@@ -1668,6 +1668,72 @@
      }
     }
    ]
+  },
+  "salmarine469/ideaCTRPF": {
+   "items": [
+    {
+     "id": "idea-ctrpf",
+     "name": "ideaCTRPF",
+     "reading": "あいであ",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Mini games (Tetris, 2048, Life Game), paint, Bad Apple!!, music player, code tools and more. Mostly Japanese.",
+     "ja": {
+      "description": "ミニゲーム(テトリス・2048・ライフゲーム)、ペイント、Bad Apple!!、音楽の再生、コード作成の道具など。"
+     }
+    }
+   ]
+  },
+  "NousagiClover/Analysis3GX": {
+   "items": [
+    {
+     "id": "analysis3gx",
+     "name": "Analysis3GX",
+     "reading": "あなりしす",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Analysis tools: patch code maker, watchpoints, registers, hex calculator, range writes. Japanese.",
+     "ja": {
+      "description": "解析の道具。パッチコードの自動生成、ウォッチポイント、レジスタの確認、16 進電卓、範囲書き込みなど。"
+     }
+    }
+   ]
+  },
+  "HaramakiPtr/CalcLED3gx": {
+   "items": [
+    {
+     "id": "calcled",
+     "name": "CalcLED3gx",
+     "reading": "かるくえるいーでぃー",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Flash the notification LED and use a hex calculator. Japanese.",
+     "ja": {
+      "description": "お知らせ LED を光らせる機能と、16 進電卓。"
+     }
+    }
+   ]
+  },
+  "samaBR85/CTRComposer": {
+   "items": [
+    {
+     "id": "ctrcomposer",
+     "name": "CTRComposer",
+     "reading": "こんぽーざー",
+     "match": "^default\\.3gx$",
+     "titles": [
+      "0000000000000000"
+     ],
+     "description": "Cheat search, RAM dumper and hex editor for any game. No cheats included.",
+     "ja": {
+      "description": "どのゲームでも使える、チート検索・RAM ダンプ・Hex エディタ。チートは入っていない。"
+     }
+    }
+   ],
+   "skip_assets": "BlankTemplate"
   }
  }
 }

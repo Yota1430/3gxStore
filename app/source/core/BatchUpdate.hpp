@@ -1,6 +1,7 @@
 #pragma once
 #include "core/Catalog.hpp"
 #include "core/Installer.hpp"
+#include "core/PluginFile.hpp"
 
 #include <functional>
 #include <string>
@@ -12,6 +13,25 @@ namespace core
     {
         std::string id, titleId, name, current, next;
         uint32_t    downloadSize = 0;
+        std::string path = "", sha256 = "";
+    };
+
+    struct KnownHash
+    {
+        std::string sha256;
+        uint32_t    size = 0;
+        uint16_t    plugin = 0, version = 0;
+    };
+
+    struct KnownFile
+    {
+        struct Match
+        {
+            std::string id, version;
+        };
+
+        std::string         path, sha256;
+        std::vector<Match>  matches;
     };
 
     enum class BatchStatus
@@ -19,7 +39,6 @@ namespace core
         NotDone,
         Updated,
         Changed,
-        Moved,
         Missing,
         NeedsLuma,
         Unreadable,
@@ -60,5 +79,10 @@ namespace core
     };
 
     std::vector<BatchItem>      listUpdates(const Catalog &catalog, const InstalledDb &db);
+    std::vector<KnownHash>      listHashes(const Catalog &catalog, bool allowLocalHttp);
+    bool                        isListed(const std::vector<KnownHash> &hashes, const std::string &sha256);
+    void                        identifyFiles(FileSystem &fs, const Catalog &catalog, const std::vector<KnownHash> &hashes, const std::string &plugins,
+                                              const std::vector<FoundPlugin> &files, const std::function<bool()> &cancelled, std::vector<KnownFile> &known);
+    std::vector<BatchItem>      listFileUpdates(const Catalog &catalog, const Installer &installer, const std::vector<FoundPlugin> &files, const std::vector<KnownFile> &known);
     std::vector<BatchResult>    updateAll(FileSystem &fs, Installer &installer, const Catalog &catalog, const std::vector<BatchItem> &items, const BatchTools &tools);
 }

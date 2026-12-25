@@ -16,6 +16,8 @@
 - QR コードで、作者のページを開いたり、載せてほしい 3gx をリクエストしたりできます
 - SD に置く前に、ファイルが壊れていないかを SHA-256 で確かめます
 - SD の中の 3gx を全部一覧にして、名前変更・無効化・有効化・削除ができます
+- このアプリで入れていない 3gx も、カタログにある版と中身が同じなら、新しい版に更新できます
+- 気になる 3gx をお気に入りに入れて、まとめて見られます
 - SD の中の 3gx に、SD を消す・`boot.firm` を書き換えるなどの危ない処理がないかを検査できます
 - 注意がいる 3gx には「注意」の札が付き、入れる前に 2 回確認します
 - 1 つのゲームに 3gx がいくつもあるとき、使うものを 1 つ選べます(公式の Luma3DS のとき)
@@ -74,6 +76,8 @@ Each plugin belongs to its author. If you are an author and do not want your plu
 - Open the author's page or request a plugin from your phone with a QR code
 - Every file is checked against its SHA-256 before it is placed on the SD card
 - List every 3gx on the SD card, and rename, disable, enable or delete it
+- Update plugins that you did not install with this app, if the file matches a version in the catalog
+- Add plugins to your favorites and see them in one list
 - Check the plugins on the SD card for risky code, such as wiping the SD card or replacing `boot.firm`
 - Plugins that need care have a "Caution" badge, and the app asks twice before installing them
 - Choose which plugin to use when a game has more than one (on official Luma3DS)

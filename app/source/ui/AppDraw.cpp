@@ -122,7 +122,7 @@ namespace ui
         constexpr float     kGap = 6, kBadgeHeight = 15;
         const std::string   badge = tr(plugin.isCautious() ? Str::CautionBadge : Str::Popular);
         const float         badgeWidth = std::ceil(_canvas.width(badge, kSmall)) + 8;
-        const std::string   name = ellipsize(plugin.name.shown(), hasBadge ? room - kGap - badgeWidth : room, _canvas.measure(kNormal));
+        const std::string   name = ellipsize(starredName(plugin), hasBadge ? room - kGap - badgeWidth : room, _canvas.measure(kNormal));
 
         if (plugin.isCautious() && color == Color::Ink)
             color = Color::Caution;
@@ -145,18 +145,18 @@ namespace ui
         drawPluginName(left, y, height - 1, room, plugin, plugin.isCautious() || (rank == 0 && plugin.isPopular()), selected ? Color::OnAccent : Color::Ink);
     }
 
-    void App::drawHalfTabs(float y, float height, Str left, Str right, bool onRight, float scale)
+    void App::drawSubTabs(float y, float height, const std::vector<Str> &names, size_t current, float scale)
     {
-        const float half = kBottomWidth / 2;
+        const float width = kBottomWidth / static_cast<float>(names.size());
 
-        for (const bool isRight : { false, true })
+        for (size_t i = 0; i < names.size(); i++)
         {
-            const bool  active = isRight == onRight;
-            const float x = isRight ? half : 0;
+            const bool  active = i == current;
+            const float x = width * static_cast<float>(i);
 
-            _canvas.rect(x, y, half, height - 2, Color::Panel);
-            _canvas.rect(x, y + height - 2, half, 2, active ? Color::Accent : Color::Line);
-            _canvas.text(x + half / 2, y, height - 2, tr(isRight ? right : left), scale, active ? Color::Ink : Color::Dim, Align::Center);
+            _canvas.rect(x, y, width, height - 2, Color::Panel);
+            _canvas.rect(x, y + height - 2, width, 2, active ? Color::Accent : Color::Line);
+            _canvas.text(x + width / 2, y, height - 2, tr(names[i]), scale, active ? Color::Ink : Color::Dim, Align::Center);
         }
     }
 
@@ -257,7 +257,7 @@ namespace ui
         const float                     dateWidth = _canvas.width(date, kNormal);
         float                           y = kHeader + 8;
 
-        _canvas.textFit(kPad, y, 26, width, plugin.name.shown(), kBig, Color::Ink);
+        _canvas.textFit(kPad, y, 26, width, starredName(plugin), kBig, Color::Ink);
         y += 26;
         _canvas.textFit(kPad, y, kLineHeight, width - dateWidth - 12, plugin.author.shown().empty() ? "" : fill(Str::By, plugin.author.shown()), kNormal, Color::Dim);
         _canvas.text(kTopWidth - kPad, y, kLineHeight, date, kNormal, Color::Dim, Align::Right);
@@ -277,8 +277,8 @@ namespace ui
 
         const size_t games = static_cast<size_t>(std::count_if(_homeGames.begin(), _homeGames.end(), [this](size_t i) { return !_catalog.games[i].isAny(); }));
 
-        drawTopHeader(tr(canSort() && _byPopularity ? Str::TabPopular : kTitles[static_cast<int>(_tab)]), _tab == Tab::Installed || _tab == Tab::Recent ? countText(tabCount() - updateRows(), Str::PluginOne, Str::PluginMany)
-                      : _tab == Tab::SdCard ? countText(tabCount(), Str::FileOne, Str::FileMany) : countText(games, Str::GameOne, Str::GameMany));
+        drawTopHeader(tr(canSort() && _order == Order::Popular ? Str::TabPopular : canSort() && _order == Order::Favorites ? Str::OrderFavorites : kTitles[static_cast<int>(_tab)]), _tab == Tab::Installed || _tab == Tab::Recent ? countText(tabCount() - updateRows(), Str::PluginOne, Str::PluginMany)
+                      : _tab == Tab::SdCard ? countText(_scan.files.size(), Str::FileOne, Str::FileMany) : countText(games, Str::GameOne, Str::GameMany));
         const bool  offline = _offline && _tab != Tab::Installed && _tab != Tab::SdCard;
 
         if (const InstalledEntry *entry = selectedInstalled())
@@ -297,6 +297,8 @@ namespace ui
             drawEmpty(kHeader + 8, { tr(_scanned ? Str::NoFiles : Str::ScanCanceled), tr(Str::ScanAgain) });
         else if (_catalog.plugins.empty())
             drawEmpty(kHeader + 8, { tr(Str::NoCatalog), tr(Str::Reload) });
+        else if (_tab == Tab::Recent && _order == Order::Favorites)
+            drawEmpty(kHeader + 8, { tr(Str::NoFavorites), tr(Str::FavoritesHint) });
         else if (_tab == Tab::Recent)
             drawEmpty(kHeader + 8, { tr(Str::NoResults) });
         else if (_tab == Tab::Local && !_titles.ok)
@@ -357,6 +359,8 @@ namespace ui
     {
         const float             width = kTopWidth - kPad * 2;
         const InstalledEntry    *owner = _installer.ownerOf(path);
+        const KnownFile         *known = knownFile(path);
+        const BatchItem         *update = fileUpdate(path);
         PluginFileName          file;
         std::string             titleId;
         float                   y = kHeader + 8;
@@ -388,6 +392,12 @@ namespace ui
         y += kLineHeight;
         if (owner != nullptr)
             _canvas.textFit(kPad, y, kLineHeight, width, fill(Str::InstalledAs, pluginName(owner->id, owner->name) + "  " + owner->version), kNormal, Color::Ink);
+        else if (known != nullptr)
+            _canvas.textFit(kPad, y, kLineHeight, width, fill(Str::InstalledVersion, pluginName(update != nullptr ? update->id : known->matches.front().id, "") + "  "
+                            + (update != nullptr ? update->current : known->matches.front().version)), kNormal, Color::Ink);
+        y += kLineHeight;
+        if (update != nullptr)
+            _canvas.textFit(kPad, y, kLineHeight, width, fill(Str::UpdateAvailable, update->next), kNormal, Color::Ok);
     }
 
     void App::drawTabs()
@@ -404,10 +414,20 @@ namespace ui
             _canvas.rect(x, active ? kTabHeight - 3 : kTabHeight - 1, width, active ? 3 : 1, active ? Color::OnAccent : Color::Line);
             if (i > 0)
                 _canvas.rect(x, 0, 1, kTabHeight, Color::Line);
-            _canvas.text(x + width / 2, 0, kTabHeight - 2, tr(kNames[i]), kSmall, active ? Color::OnAccent : Color::Dim, Align::Center);
+            _canvas.text(x + width / 2, 1, kTabHeight - 2, tr(kNames[i]), kSmall, active ? Color::OnAccent : Color::Dim, Align::Center);
         }
 
         const float hint = 0.38f;
+
+        if (_updateCount != 0)
+        {
+            const std::string   count = std::to_string(std::min<size_t>(_updateCount, 99));
+            const float         badge = std::max(13.0f, std::ceil(_canvas.width(count, hint)) + 6);
+            const float         right = width * static_cast<float>(static_cast<int>(Tab::Installed) + 1) - 2;
+
+            _canvas.roundRect(right - badge, 0, badge, 10, 3, Color::Badge);
+            _canvas.text(right - badge / 2, 0, 10, count, hint, Color::OnBadge, Align::Center);
+        }
 
         if (_canvas.width(tr(kNames[0]), kSmall) < width - 26)
             _canvas.text(4, 0, kTabHeight - 2, "L", hint, _tab == Tab::Local ? Color::OnAccentDim : Color::Dim);
@@ -438,8 +458,8 @@ namespace ui
             {
                 const Plugin &plugin = _catalog.plugins[_recent[index].plugin];
 
-                drawPluginRow(y, _homeList.rowHeight, i == _homeList.selected, plugin, _byPopularity ? downloadsText(plugin) : dateText(_recent[index].date),
-                              _byPopularity ? i + 1 : 0);
+                drawPluginRow(y, _homeList.rowHeight, i == _homeList.selected, plugin, _order == Order::Popular ? downloadsText(plugin) : dateText(_recent[index].date),
+                              _order == Order::Popular ? i + 1 : 0);
                 continue;
             }
             if (index < updateRows())
@@ -459,19 +479,25 @@ namespace ui
                         disabled ? Color::Dim : Color::Ink, update ? Color::Ok : Color::Dim);
                 continue;
             }
-            splitPluginPath(_scan.files[index].path, file);
+            const std::string   &path = _scan.files[index - updateRows()].path;
+            const bool          update = fileUpdate(path) != nullptr;
+
+            splitPluginPath(path, file);
             placeOf(file, _installer.layout().plugins, titleId);
-            if (file.isDisabled())
+            if (update)
+                right = tr(Str::UpdateMark);
+            else if (file.isDisabled())
                 right = tr(Str::Disabled);
             else if (!titleId.empty())
                 right = ellipsize(gameName(titleId, ""), 120, _canvas.measure(kSmall));
-            drawRow(y, _homeList.rowHeight, i == _homeList.selected, file.base, right, nullptr, file.isDisabled() ? Color::Dim : Color::Ink);
+            drawRow(y, _homeList.rowHeight, i == _homeList.selected, file.base, right, nullptr, file.isDisabled() ? Color::Dim : Color::Ink, update ? Color::Ok : Color::Dim);
         }
         drawScrollbar(_homeList);
         drawTabs();
         if (canSort())
-            drawHalfTabs(kTabHeight, kOrderHeight, Str::OrderNew, Str::OrderPopular, _byPopularity, kSmall);
-        drawFooter(kBottomWidth, tr(canSort() ? Str::RecentFooter : _tab == Tab::Recent ? Str::HomeFooter : _tab == Tab::SdCard ? Str::SdCardFooter : selectedInstalled() == nullptr && !_updates.empty() ? Str::FooterSelect : Str::InstalledFooter));
+            drawSubTabs(kTabHeight, kOrderHeight, _hasPopular ? std::vector<Str> { Str::OrderNew, Str::OrderPopular, Str::OrderFavorites }
+                        : std::vector<Str> { Str::OrderNew, Str::OrderFavorites }, currentOrder(), kSmall);
+        drawFooter(kBottomWidth, tr(canSort() ? Str::RecentFooter : _tab == Tab::Recent ? Str::HomeFooter : _tab == Tab::SdCard ? (selectedFile() == nullptr && !_updates.empty() ? Str::UpdateScanFooter : Str::SdCardFooter) : selectedInstalled() == nullptr && !_updates.empty() ? Str::FooterSelect : Str::InstalledFooter));
     }
 
     void App::drawActionsTop()
@@ -496,6 +522,7 @@ namespace ui
                 continue;
             switch (_actions[static_cast<size_t>(i)])
             {
+                case Action::Update:    name = Str::LumaUpdate; break;
                 case Action::Details:   name = Str::Details; break;
                 case Action::Rename:    name = Str::Rename; break;
                 case Action::Enable:    name = Str::Enable; break;
@@ -588,7 +615,7 @@ namespace ui
             drawGameRows(_found);
 
         _canvas.rect(0, 0, kBottomWidth, 72, Color::Back);
-        drawHalfTabs(0, 32, Str::GameTitle, Str::PluginName, _searchPlugins, kNormal);
+        drawSubTabs(0, 32, { Str::GameTitle, Str::PluginName }, _searchPlugins ? 1 : 0, kNormal);
         _canvas.roundRect(kPad, 37, kBottomWidth - kPad * 2, 30, 4, Color::Line);
         _canvas.roundRect(kPad + 1, 38, kBottomWidth - kPad * 2 - 2, 28, 3, Color::Input);
         _canvas.textFit(kPad + 9, 38, 28, kBottomWidth - kPad * 2 - 18, _query, kNormal, Color::Ink);
@@ -599,7 +626,7 @@ namespace ui
     {
         const Plugin &plugin = _catalog.plugins[_plugin];
 
-        drawTopHeader(plugin.name.shown(), sizeText(shownVersion().downloadSize));
+        drawTopHeader(starredName(plugin), sizeText(shownVersion().downloadSize));
         drawArticle(_article, kHeader + 8, kDetailLines);
         if (_article.lines.size() > static_cast<size_t>(kDetailLines))
             drawFooter(kTopWidth, tr(Str::FooterScroll));

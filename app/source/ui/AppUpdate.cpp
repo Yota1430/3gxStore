@@ -227,28 +227,34 @@ namespace ui
         }, DialogButton::Accept, tr(Str::Later));
     }
 
-    void App::askUpdateAll()
+    void App::askUpdate(const std::vector<BatchItem> &items, const std::string &title)
     {
         std::vector<std::pair<std::string, Color>>  lines;
         uint32_t                                    total = 0;
 
-        for (const BatchItem &item : _updates)
+        _batch = items;
+        for (const BatchItem &item : _batch)
             total += item.downloadSize;
-        lines.push_back({ countText(_updates.size(), Str::PluginOne, Str::PluginMany) + "  " + sizeText(total), Color::Ink });
-        for (const BatchItem &item : _updates)
+        lines.push_back({ countText(_batch.size(), Str::PluginOne, Str::PluginMany) + "  " + sizeText(total), Color::Ink });
+        for (const BatchItem &item : _batch)
+        {
+            const Plugin *plugin = _catalog.findPlugin(item.id);
+
             lines.push_back({ batchName(item) + "  " + item.current + " -> " + item.next, Color::Dim });
-        showMessage(tr(Str::UpdateAll), Color::Ink, lines, tr(Str::LumaUpdate), [this] { runUpdateAll(); });
+            if (plugin != nullptr && plugin->isCautious())
+                lines.push_back({ tr(Str::CautionBadge) + ": " + plugin->caution.shown(), Color::Warn });
+        }
+        showMessage(title, Color::Ink, lines, tr(Str::LumaUpdate), [this, title] { runUpdate(title); });
     }
 
     std::string App::batchName(const BatchItem &item) const { return pluginName(item.id, item.name); }
 
-    void App::runUpdateAll()
+    void App::runUpdate(const std::string &title)
     {
         Busy busy;
 
-        _batch = _updates;
         _batchIndex = 0;
-        busy.title = tr(Str::UpdateAll);
+        busy.title = title;
         busy.label = Str::CheckingSd;
         busy.canCancel = true;
         busy.isBatch = true;
@@ -298,7 +304,6 @@ namespace ui
             case BatchStatus::NotDone:
             case BatchStatus::Updated:          break;
             case BatchStatus::Changed:          return tr(Str::SkipChanged);
-            case BatchStatus::Moved:            return tr(Str::SkipMoved);
             case BatchStatus::Missing:          return tr(Str::FileNotFound);
             case BatchStatus::NeedsLuma:        return tr(Str::SkipLuma);
             case BatchStatus::Unreadable:       return tr(Str::SdRead);
@@ -349,7 +354,7 @@ namespace ui
         }
         _batch.clear();
         _batchResults.clear();
-        selectTab(_tab);
+        closeActions();
         showMessage(tr(Str::BatchDone), Color::Ink, lines);
     }
 }

@@ -120,7 +120,7 @@ namespace ui
 
     void App::openMore()
     {
-        _more.clear();
+        _more = { MoreRow::Favorite };
         if (!notesUrl().empty())
             _more.push_back(MoreRow::Notes);
         if (isAllowedUrl(_catalog.plugins[_plugin].source, false))
@@ -138,6 +138,10 @@ namespace ui
         else if (operateList(_moreList, _input))
             switch (_more[static_cast<size_t>(_moreList.selected)])
             {
+                case MoreRow::Favorite:
+                    back();
+                    toggleFavorite();
+                    break;
                 case MoreRow::Notes:
                     loadNotes();
                     break;
@@ -168,7 +172,8 @@ namespace ui
 
             if (_moreList.row(i, y))
                 drawRow(y, _moreList.rowHeight, i == _moreList.selected,
-                        tr(row == MoreRow::Notes ? Str::WhatsNew : row == MoreRow::Source ? Str::SourceQr : Str::ChooseVersion), "");
+                        tr(row == MoreRow::Favorite ? (isFavorite(_favorites, _catalog.plugins[_plugin].id) ? Str::RemoveFavorite : Str::AddFavorite)
+                           : row == MoreRow::Notes ? Str::WhatsNew : row == MoreRow::Source ? Str::SourceQr : Str::ChooseVersion), "");
         }
         drawFooter(kBottomWidth, tr(Str::FooterSelect));
     }

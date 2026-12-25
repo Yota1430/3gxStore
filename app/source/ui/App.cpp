@@ -19,6 +19,7 @@ namespace ui
     static uint64_t tickMs() { return static_cast<uint64_t>(static_cast<double>(svcGetSystemTick()) / CPU_TICKS_PER_MSEC); }
 
     static const char *const kSettingsName = "/settings.json";
+    static const char *const kFavoritesName = "/favorites.json";
 
     std::string sizeText(uint32_t bytes)
     {
@@ -94,6 +95,7 @@ namespace ui
 
         _startup = _installer.start();
         _settings = loadSettings(_sd, _installer.layout().home + kSettingsName, platform::systemLanguage());
+        _favoritesReady = loadFavorites(_sd, _installer.layout().home + kFavoritesName, _favorites);
         setLanguage(_settings.language);
         _canvas.setTheme(kThemes[_settings.theme]);
         _status.init();
@@ -318,6 +320,8 @@ namespace ui
         if (_newOk)
         {
             _catalog = std::move(_newCatalog);
+            _hashes.clear();
+            _scanTried = _scanTried && _tab == Tab::SdCard;
             _offline = _newOffline;
             if (_offline && !_newMessage.empty())
                 notes.push_back({ tr(Str::UsingSavedCatalog) + "\n" + _newMessage, Color::Ink });
@@ -326,7 +330,8 @@ namespace ui
             notes.push_back({ tr(_catalog.plugins.empty() ? Str::CouldNotLoadCatalog : Str::CouldNotReloadCatalog) + "\n" + _newMessage, Color::Warn });
         _newCatalog = Catalog();
         _hasPopular = !popularPlugins(_catalog, 1).empty();
-        _byPopularity = _byPopularity && _hasPopular;
+        if (_order == Order::Popular && !_hasPopular)
+            _order = Order::Newest;
         listRecent();
         selectTab(_tab);
 
@@ -370,13 +375,62 @@ namespace ui
         return !game.plugins.empty() && (_tab == Tab::All || isOnConsole(game));
     }
 
-    void App::listRecent() { _recent = _byPopularity ? popularPlugins(_catalog) : recentPlugins(_catalog); }
-
-    void App::setOrder(bool byPopularity)
+    void App::listRecent()
     {
-        if (byPopularity == _byPopularity)
+        switch (_order)
+        {
+            case Order::Newest:     _recent = recentPlugins(_catalog); break;
+            case Order::Popular:    _recent = popularPlugins(_catalog); break;
+            case Order::Favorites:  _recent = favoritePlugins(_catalog, _favorites); break;
+        }
+    }
+
+    std::vector<App::Order> App::orders() const
+    {
+        return _hasPopular ? std::vector<Order> { Order::Newest, Order::Popular, Order::Favorites } : std::vector<Order> { Order::Newest, Order::Favorites };
+    }
+
+    size_t App::currentOrder() const
+    {
+        const std::vector<Order> all = orders();
+
+        return static_cast<size_t>(std::find(all.begin(), all.end(), _order) - all.begin());
+    }
+
+    std::string App::starredName(const Plugin &plugin) const { return (isFavorite(_favorites, plugin.id) ? "\u2605 " : "") + plugin.name.shown(); }
+
+    void App::toggleFavorite()
+    {
+        const std::string           &id = _catalog.plugins[_plugin].id;
+        std::vector<std::string>    next = _favorites;
+
+        if (isFavorite(next, id))
+            next.erase(std::find(next.begin(), next.end(), id));
+        else if (next.size() < kMaxFavorites)
+            next.insert(next.begin(), id);
+        else
+        {
+            showMessage(tr(Str::OrderFavorites), Color::Warn, { { tr(Str::FavoritesFull), Color::Ink } });
             return;
-        _byPopularity = byPopularity;
+        }
+        if (!_favoritesReady || !saveFavorites(_sd, _installer.layout().home + kFavoritesName, next))
+        {
+            showMessage(tr(Str::OrderFavorites), Color::Warn, { { tr(_favoritesReady ? Str::SdWrite : Str::SdRead), Color::Ink } });
+            return;
+        }
+        _favorites = std::move(next);
+        if (_tab == Tab::Recent && _order == Order::Favorites)
+        {
+            listRecent();
+            selectTab(_tab);
+        }
+    }
+
+    void App::setOrder(Order order)
+    {
+        if (order == _order)
+            return;
+        _order = order;
         listRecent();
         _homeList.reset(static_cast<int>(tabCount()));
     }
@@ -387,7 +441,10 @@ namespace ui
         const int   selected = _homeList.selected - static_cast<int>(updateRows());
 
         _tab = tab;
-        _updates = tab == Tab::Installed ? listUpdates(_catalog, _installer.db()) : std::vector<BatchItem>();
+        _updates = listUpdates(_catalog, _installer.db());
+        _updateCount = _updates.size();
+        if (tab != Tab::Installed)
+            _updates = tab == Tab::SdCard ? listFileUpdates(_catalog, _installer, _scan.files, _known) : std::vector<BatchItem>();
         _homeGames.clear();
         if (tab == Tab::Local || tab == Tab::All)
             for (size_t i = 0; i < _catalog.games.size(); i++)
@@ -414,7 +471,7 @@ namespace ui
         {
             case Tab::Recent:       return _recent.size();
             case Tab::Installed:    return _installer.db().entries.size() + updateRows();
-            case Tab::SdCard:       return _scan.files.size();
+            case Tab::SdCard:       return _scan.files.size() + updateRows();
             default:                return _homeGames.size();
         }
     }
@@ -451,9 +508,11 @@ namespace ui
 
     const FoundPlugin *App::selectedFile() const
     {
-        if (_tab != Tab::SdCard || _homeList.count == 0)
+        const size_t index = static_cast<size_t>(_homeList.selected);
+
+        if (_tab != Tab::SdCard || _homeList.count == 0 || index < updateRows())
             return nullptr;
-        return &_scan.files[static_cast<size_t>(_homeList.selected)];
+        return &_scan.files[index - updateRows()];
     }
 
     bool operateList(ListView &list, const Input &input)
@@ -519,7 +578,7 @@ namespace ui
                 if (entry == nullptr)
                 {
                     if (!_updates.empty())
-                        askUpdateAll();
+                        askUpdate(_updates, tr(Str::UpdateAll));
                     return;
                 }
 
@@ -546,8 +605,15 @@ namespace ui
                 selectTab(_titles.ok ? Tab::Local : Tab::All);
             else if (_input.pressed(KEY_X))
                 startScan();
-            else if (operateList(_homeList, _input) && (file = selectedFile()) != nullptr)
+            else if (operateList(_homeList, _input))
             {
+                if ((file = selectedFile()) == nullptr)
+                {
+                    if (!_updates.empty())
+                        askUpdate(_updates, tr(Str::UpdateAll));
+                    return;
+                }
+
                 FileTarget              target;
                 const InstalledEntry    *owner = _installer.ownerOf(file->path);
 
@@ -575,9 +641,9 @@ namespace ui
                 back();
         }
         else if (canSort() && _input.pressed(KEY_X))
-            setOrder(!_byPopularity);
+            setOrder(orders()[(currentOrder() + 1) % orders().size()]);
         else if (canSort() && _input.tappedIn(0, kTabHeight, kBottomWidth, kOrderHeight))
-            setOrder(_input.touch.x >= kBottomWidth / 2);
+            setOrder(orders()[std::min(static_cast<size_t>(_input.touch.x * static_cast<float>(orders().size()) / kBottomWidth), orders().size() - 1)]);
         else if (_input.pressed(KEY_X) && (_offline || _catalog.plugins.empty()))
             loadCatalog(true);
         else if (_tab == Tab::Recent)
@@ -1215,9 +1281,11 @@ namespace ui
             if (!_newScan.cancelled)
             {
                 _scan = std::move(_newScan);
+                _known = std::move(_newKnown);
                 _scanned = true;
             }
             _newScan = ScanResult();
+            _newKnown.clear();
             selectTab(_tab);
         };
         startJob(std::move(busy), [this]
@@ -1231,7 +1299,10 @@ namespace ui
                 _scanFolders = static_cast<uint32_t>(folders);
                 _scanFound = static_cast<uint32_t>(files);
             };
+            _newKnown.clear();
             _newScan = scanPlugins(_sd, options);
+            if (!_newScan.cancelled)
+                identifyFiles(_sd, _catalog, knownHashes(), _installer.layout().plugins, _newScan.files, options.cancelled, _newKnown);
         });
     }
 
@@ -1289,34 +1360,47 @@ namespace ui
             if (_risky.empty() || _checkCancelled)
                 return;
 
-            const std::vector<std::string> listed = listedHashes();
+            const std::vector<KnownHash> &listed = knownHashes();
 
             _risky.erase(std::remove_if(_risky.begin(), _risky.end(), [&](const RiskFile &file)
             {
                 std::string sha256;
                 uint32_t    size = 0;
 
-                return _sd.hash(file.path, sha256, size) && std::binary_search(listed.begin(), listed.end(), sha256);
+                return _sd.hash(file.path, sha256, size) && core::isListed(listed, sha256);
             }), _risky.end());
         });
     }
 
-    std::vector<std::string> App::listedHashes() const
+    const std::vector<KnownHash> &App::knownHashes()
     {
-        std::vector<std::string> hashes;
+        if (_hashes.empty())
+            _hashes = listHashes(_catalog, platform::kAllowLocalHttp);
+        return _hashes;
+    }
 
-        for (const Plugin &plugin : _catalog.plugins)
-            for (const Version &version : plugin.versions)
-            {
-                VersionFiles files;
+    const KnownFile *App::knownFile(const std::string &path) const
+    {
+        const auto found = std::find_if(_known.begin(), _known.end(), [&](const KnownFile &file) { return file.path == path; });
 
-                if (loadVersion(_catalog, version, platform::kAllowLocalHttp, files))
-                    for (const CatalogFile &file : files.files)
-                        if (file.isPlugin)
-                            hashes.push_back(file.sha256);
-            }
-        std::sort(hashes.begin(), hashes.end());
-        return hashes;
+        return found != _known.end() ? &*found : nullptr;
+    }
+
+    const BatchItem *App::fileUpdate(const std::string &path) const
+    {
+        const auto found = std::find_if(_updates.begin(), _updates.end(), [&](const BatchItem &item) { return !item.path.empty() && item.path == path; });
+
+        return found != _updates.end() ? &*found : nullptr;
+    }
+
+    const BatchItem *App::targetUpdate() const
+    {
+        if (!_target.isEntry)
+            return fileUpdate(_target.path);
+
+        const auto found = std::find_if(_updates.begin(), _updates.end(), [&](const BatchItem &item) { return item.path.empty() && item.id == _target.id && item.titleId == _target.titleId; });
+
+        return found != _updates.end() ? &*found : nullptr;
     }
 
     void App::showSdCheck()
@@ -1349,8 +1433,19 @@ namespace ui
 
     void App::syncScan(const std::string &folder)
     {
-        if (_scanned)
-            refreshFolder(_sd, folder, _scan);
+        if (!_scanned)
+            return;
+
+        const std::string           key = foldCase(folder);
+        const auto                  isInside = [&](const std::string &path) { return foldCase(folderOf(path)) == key; };
+        std::vector<FoundPlugin>    files;
+
+        refreshFolder(_sd, folder, _scan);
+        _known.erase(std::remove_if(_known.begin(), _known.end(), [&](const KnownFile &file) { return isInside(file.path); }), _known.end());
+        for (const FoundPlugin &file : _scan.files)
+            if (isInside(file.path))
+                files.push_back(file);
+        identifyFiles(_sd, _catalog, knownHashes(), _installer.layout().plugins, files, nullptr, _known);
     }
 
     void App::selectFile(const std::string &path)
@@ -1359,7 +1454,7 @@ namespace ui
             return;
         for (size_t i = 0; i < _scan.files.size(); i++)
             if (foldCase(_scan.files[i].path) == foldCase(path))
-                _homeList.selected = static_cast<int>(i);
+                _homeList.selected = static_cast<int>(i + updateRows());
         _homeList.showSelected();
     }
 
@@ -1370,6 +1465,8 @@ namespace ui
 
         _target = target;
         _actions.clear();
+        if (targetUpdate() != nullptr)
+            _actions.push_back(Action::Update);
         if (!target.id.empty() && _catalog.findPlugin(target.id) != nullptr)
             _actions.push_back(Action::Details);
         if (target.isFound && splitPluginPath(target.path, file))
@@ -1409,6 +1506,10 @@ namespace ui
         splitPluginPath(_target.path, file);
         switch (_actions[static_cast<size_t>(_actionList.selected)])
         {
+            case Action::Update:
+                if (const BatchItem *item = targetUpdate())
+                    askUpdate({ *item }, batchName(*item));
+                break;
             case Action::Details:
                 if (const Plugin *plugin = _catalog.findPlugin(_target.id))
                     openDetail(static_cast<size_t>(plugin - _catalog.plugins.data()), _target.titleId);

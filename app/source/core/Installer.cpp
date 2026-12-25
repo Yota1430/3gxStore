@@ -479,6 +479,9 @@ namespace core
     {
         const InstalledEntry *entry = find(plan.id, plan.titleId);
 
+        if (!plan.current.empty() && sha256 == plan.current
+            && std::any_of(plan.files.begin(), plan.files.end(), [&](const PlanFile &file) { return file.isPlugin && samePath(file.path, path); }))
+            return true;
         return entry != nullptr && std::any_of(entry->files.begin(), entry->files.end(), [&](const InstalledFile &file)
                { return file.isPlugin && file.placed && file.sha256 == sha256 && samePath(file.path, path); });
     }
@@ -518,6 +521,21 @@ namespace core
             out.files.push_back(std::move(planned));
         }
         return !out.files.empty();
+    }
+
+    bool Installer::aimAt(InstallPlan &plan, const std::string &path, const std::string &current)
+    {
+        if (checkRecordPath(path, plan.titleId) != PathKind::Plugin || !isSha256(current))
+            return false;
+        for (PlanFile &file : plan.files)
+            if (file.isPlugin)
+            {
+                plan.origin = file.path == path ? std::string() : file.path;
+                plan.current = current;
+                file.path = path;
+                return true;
+            }
+        return false;
     }
 
     uint32_t Installer::sizeOf(const std::string &fullPath)
@@ -678,7 +696,9 @@ namespace core
         {
             if (cancelled && cancelled())
                 return stop(InstallStatus::Cancelled, file.path);
-            if (checkInstalledPath(file.path, plan.titleId) != (file.isPlugin ? PathKind::Plugin : PathKind::Data) || !isTempName(file.temp))
+            const PathKind kind = file.isPlugin && !plan.current.empty() ? checkRecordPath(file.path, plan.titleId) : checkInstalledPath(file.path, plan.titleId);
+
+            if (kind != (file.isPlugin ? PathKind::Plugin : PathKind::Data) || !isTempName(file.temp))
                 return stop(InstallStatus::Failed, file.path);
             if (!_fs.hash(tempPath(file.temp), sha256, size))
                 return stop(InstallStatus::Failed, file.path);
@@ -704,7 +724,7 @@ namespace core
         {
             const std::string   target = _layout.target(file.path);
             const EntryType     type = _fs.type(target);
-            InstalledFile       record = { file.path, file.sha256, true, file.isPlugin, "" };
+            InstalledFile       record = { file.path, file.sha256, true, file.isPlugin, file.isPlugin ? plan.origin : std::string() };
 
             if (type == EntryType::Error || type == EntryType::Directory)
                 return stop(InstallStatus::Failed, file.path);

@@ -2,6 +2,7 @@
 #include "core/BatchUpdate.hpp"
 #include "core/Catalog.hpp"
 #include "core/Diagnosis.hpp"
+#include "core/Favorites.hpp"
 #include "core/Installer.hpp"
 #include "core/Navigation.hpp"
 #include "core/PluginFile.hpp"
@@ -39,8 +40,9 @@ namespace ui
         enum class Screen { Home, Plugins, Search, Detail, Versions, Settings, Languages, Themes, Switch, Actions, More, Qr, Choose };
         enum class SettingRow { Language, Theme, AppStart, CatalogUpdate, AppUpdate, Luma, SdCheck, Diagnose, Request, Replies, Credits };
         enum class Tab { Local, All, Recent, Installed, SdCard };
-        enum class MoreRow { Notes, Source, Versions };
-        enum class Action { Details, Rename, Enable, Disable, Choose, Diagnose, Delete, Remove };
+        enum class Order { Newest, Popular, Favorites };
+        enum class MoreRow { Favorite, Notes, Source, Versions };
+        enum class Action { Update, Details, Rename, Enable, Disable, Choose, Diagnose, Delete, Remove };
 
         struct Line
         {
@@ -109,8 +111,12 @@ namespace ui
         void    rescanTitles();
         void    selectTab(Tab tab);
         void    listRecent();
-        void    setOrder(bool byPopularity);
-        bool    canSort() const { return _tab == Tab::Recent && _hasPopular; }
+        void    setOrder(Order order);
+        std::vector<Order> orders() const;
+        size_t  currentOrder() const;
+        bool    canSort() const { return _tab == Tab::Recent && !_catalog.plugins.empty(); }
+        void    toggleFavorite();
+        std::string starredName(const core::Plugin &plugin) const;
         void    openGame(size_t game);
         void    openDetail(size_t plugin, const std::string &titleId);
         void    openRecent(const core::RecentItem &item);
@@ -146,7 +152,10 @@ namespace ui
         std::string choiceName(const core::FoundPlugin &plugin) const;
         int     enabledChoices() const;
         size_t  currentChoice() const;
-        std::vector<std::string> listedHashes() const;
+        const std::vector<core::KnownHash> &knownHashes();
+        const core::KnownFile *knownFile(const std::string &path) const;
+        const core::BatchItem *fileUpdate(const std::string &path) const;
+        const core::BatchItem *targetUpdate() const;
         void    syncScan(const std::string &folder);
         void    selectFile(const std::string &path);
         void    openActions(const FileTarget &target);
@@ -180,12 +189,12 @@ namespace ui
         void    replaceApp();
         void    finishApp();
         void    showAppDone();
-        void    askUpdateAll();
-        void    runUpdateAll();
+        void    askUpdate(const std::vector<core::BatchItem> &items, const std::string &title);
+        void    runUpdate(const std::string &title);
         void    finishUpdateAll();
         std::string batchName(const core::BatchItem &item) const;
         std::string batchReason(const core::BatchResult &result) const;
-        size_t  updateRows() const { return _tab == Tab::Installed && !_updates.empty() ? 1 : 0; }
+        size_t  updateRows() const { return _updates.empty() ? 0 : 1; }
         void    openLuma();
         void    checkLuma();
         core::LumaPlan  lumaPlan() const;
@@ -230,7 +239,7 @@ namespace ui
                         Color nameColor = Color::Ink, Color rightColor = Color::Dim);
         void    drawPluginRow(float y, float height, bool selected, const core::Plugin &plugin, const std::string &right, int rank = 0);
         void    drawPluginName(float x, float y, float height, float room, const core::Plugin &plugin, bool hasBadge, Color color);
-        void    drawHalfTabs(float y, float height, core::Str left, core::Str right, bool onRight, float scale);
+        void    drawSubTabs(float y, float height, const std::vector<core::Str> &names, size_t current, float scale);
         void    drawGameRows(const std::vector<size_t> &games);
         void    drawButton(float y, const std::string &text, bool primary, float x = 10, float width = kBottomWidth - 20);
         void    drawGameSummary(const core::Game &game, float bottom);
@@ -286,7 +295,11 @@ namespace ui
         ListView                _homeList;
         std::vector<size_t>     _homeGames;
         std::vector<core::RecentItem>   _recent;
-        bool                    _hasPopular = false, _byPopularity = false;
+        bool                    _hasPopular = false;
+        Order                   _order = Order::Newest;
+        std::vector<std::string>        _favorites;
+        bool                    _favoritesReady = false;
+        size_t                  _updateCount = 0;
         std::vector<core::BatchItem>    _updates;
         ListView                _pluginList;
         size_t                  _game = 0;
@@ -313,6 +326,8 @@ namespace ui
         std::vector<std::string> _qrLines;
         std::string             _notes;
         core::ScanResult        _scan;
+        std::vector<core::KnownHash>    _hashes;
+        std::vector<core::KnownFile>    _known, _newKnown;
         bool                    _scanned = false;
         bool                    _scanTried = false;
         ListView                _settingList, _languageList, _themeList, _switchList;

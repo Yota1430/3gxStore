@@ -68,6 +68,7 @@ namespace core
         std::vector<PlanFile>   files;
         uint32_t                downloadSize = 0, requiredSize = 0;
         bool                    oldFormat = false;
+        std::string             current, origin;
     };
 
     struct Precheck
@@ -162,6 +163,8 @@ namespace core
 
         static bool             makePlan(const Catalog &catalog, const Plugin &plugin, const Version &version, const Game &game,
                                          bool allowLocalHttp, InstallPlan &out);
+
+        static bool             aimAt(InstallPlan &plan, const std::string &path, const std::string &current);
 
         Precheck                precheck(const InstallPlan &plan);
         InstallResult           install(const InstallPlan &plan, bool allowReplace,

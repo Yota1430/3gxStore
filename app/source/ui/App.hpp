@@ -5,6 +5,7 @@
 #include "core/Installer.hpp"
 #include "core/Navigation.hpp"
 #include "core/PluginFile.hpp"
+#include "core/Replies.hpp"
 #include "core/RiskScan.hpp"
 #include "core/QrCode.hpp"
 #include "core/SelfUpdate.hpp"
@@ -36,7 +37,7 @@ namespace ui
 
     private:
         enum class Screen { Home, Plugins, Search, Detail, Versions, Settings, Languages, Themes, Switch, Actions, More, Qr, Choose };
-        enum class SettingRow { Language, Theme, AppStart, CatalogUpdate, AppUpdate, Luma, SdCheck, Diagnose, Request, Credits };
+        enum class SettingRow { Language, Theme, AppStart, CatalogUpdate, AppUpdate, Luma, SdCheck, Diagnose, Request, Replies, Credits };
         enum class Tab { Local, All, Recent, Installed, SdCard };
         enum class MoreRow { Notes, Source, Versions };
         enum class Action { Details, Rename, Enable, Disable, Choose, Diagnose, Delete, Remove };
@@ -157,7 +158,11 @@ namespace ui
         void    runMove(const std::string &to);
         void    runDelete(bool isOwned);
         void    showFileError(core::FileStatus status, const std::string &path);
-        static std::string requestUrl();
+        static std::string requestPage();
+        std::string requestUrl() const;
+        void    openRequest();
+        void    loadReplies(bool isManual);
+        void    showReplies(bool isManual);
         std::string notesUrl() const;
         void    openMore();
         void    loadNotes();
@@ -366,6 +371,9 @@ namespace ui
         bool                    _appReady = false;
         bool                    _appUpdated = false;
         bool                    _needsCatalog = true;
+        bool                    _needsReplies = true;
+        std::string             _token;
+        core::RequestReplies    _replies;
 
         std::vector<core::BatchItem>    _batch;
         std::vector<core::BatchResult>  _batchResults;

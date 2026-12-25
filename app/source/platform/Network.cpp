@@ -272,14 +272,14 @@ namespace platform
         return download(url, path, size, true, transfer, nullptr);
     }
 
-    NetResult HttpClient::getUnsized(const std::string &url, const std::string &path, uint32_t limit, Transfer &transfer, const char *accept)
+    NetResult HttpClient::getUnsized(const std::string &url, const std::string &path, uint32_t limit, Transfer &transfer, const char *header)
     {
-        const NetResult result = download(url, path, limit, false, transfer, accept);
+        const NetResult result = download(url, path, limit, false, transfer, header);
 
         return result.status == NetStatus::Mismatch ? NetResult { NetStatus::Failed, core::tr(Str::NetTooLarge) } : result;
     }
 
-    NetResult HttpClient::download(const std::string &url, const std::string &path, uint32_t limit, bool exact, Transfer &transfer, const char *accept)
+    NetResult HttpClient::download(const std::string &url, const std::string &path, uint32_t limit, bool exact, Transfer &transfer, const char *header)
     {
         Sink sink;
 
@@ -292,7 +292,7 @@ namespace platform
         sink.curl = _impl->curl;
         sink.transfer = &transfer;
 
-        curl_slist *headers = accept != nullptr ? curl_slist_append(nullptr, accept) : nullptr;
+        curl_slist *headers = header != nullptr ? curl_slist_append(nullptr, header) : nullptr;
 
         if (_impl->ready)
             curl_easy_setopt(_impl->curl, CURLOPT_HTTPHEADER, headers);

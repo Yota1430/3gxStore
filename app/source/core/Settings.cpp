@@ -1,5 +1,6 @@
 #include "core/Settings.hpp"
 #include "core/Json.hpp"
+#include "core/Replies.hpp"
 #include "core/Theme.hpp"
 
 namespace core
@@ -28,6 +29,8 @@ namespace core
                     settings.language = static_cast<Language>(i);
             settings.updatesApp = readSwitch(json["updateApp"]);
             settings.updatesCatalog = readSwitch(json["updateCatalog"]);
+            if (isReplyTime(json["repliesSeen"].str()))
+                settings.repliesSeen = json["repliesSeen"].str();
             break;
         }
         return settings;
@@ -41,7 +44,8 @@ namespace core
         if (settings.theme >= kThemes.size() || language >= kLanguageCount || (fs.type(fresh) != EntryType::None && !fs.remove(fresh))
             || !fs.writeText(fresh, "{\"theme\":" + jsonQuote(kThemes[settings.theme].id) + ",\"language\":" + jsonQuote(kLanguageIds[language])
                              + ",\"updateApp\":" + (settings.updatesApp ? "true" : "false")
-                             + ",\"updateCatalog\":" + (settings.updatesCatalog ? "true" : "false") + "}\n"))
+                             + ",\"updateCatalog\":" + (settings.updatesCatalog ? "true" : "false")
+                             + (settings.repliesSeen.empty() ? "" : ",\"repliesSeen\":" + jsonQuote(settings.repliesSeen)) + "}\n"))
             return false;
         return (fs.type(path) == EntryType::None || fs.remove(path)) && fs.rename(fresh, path);
     }

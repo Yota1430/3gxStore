@@ -51,7 +51,7 @@ namespace core
         AppReopenToUse, AppReopen, AppExit, AppRestoreFailed, AppOther, AppInstallCode, UpdateAll,
         BatchDone, BatchUpdated, BatchSkipped, BatchFailed, BatchLeft, SkipChanged, SkipMoved,
         SkipLuma, More, WhatsNew, NotesLoading, NotesNone, NotesWait, NotesFailed,
-        SourceQr, RequestPlugin, RequestNote, BatchNoSpace,
+        SourceQr, RequestPlugin, RequestNote, Replies, RepliesNote, RepliesLoading, RepliesNew, RepliesNone, RepliesWaiting, BatchNoSpace,
         Popular, Downloads, DownloadsShort, Stars, OrderNew, OrderPopular, TabPopular, RecentFooter,
         SdCheck, SdChecking, SdCheckCount, SdCheckFound, SdCheckNone, SdCheckUnread, SdCheckLimit, SdCheckAction,
         RiskPin, RiskLumaConfig, RiskBoot, RiskNand, RiskWipe, RiskHidden, CautionBadge, CautionNext, CautionAgain, CautionSure,

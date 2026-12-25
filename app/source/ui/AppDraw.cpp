@@ -726,6 +726,9 @@ namespace ui
             case SettingRow::Request:
                 drawPage(Str::RequestPlugin, { { tr(Str::RequestNote), Color::Ink } });
                 break;
+            case SettingRow::Replies:
+                drawPage(Str::Replies, { { tr(Str::RepliesNote), Color::Ink } });
+                break;
             case SettingRow::Luma:
             {
                 std::vector<std::pair<std::string, Color>> lines = {
@@ -751,11 +754,11 @@ namespace ui
             { tr(Str::LanguageLabel), languageName(_settings.language) }, { tr(Str::ThemeLabel), tr(kThemes[_settings.theme].name) },
             { tr(Str::AppStartLabel), switchName(_settings.updatesApp) }, { tr(Str::CatalogUpdateLabel), switchName(_settings.updatesCatalog) },
             { tr(Str::AppUpdateLabel), appState() },
-            { tr(Str::LumaName), lumaState() }, { tr(Str::SdCheck), "" }, { tr(Str::Diagnose), "" }, { tr(Str::RequestPlugin), "" }, { tr(Str::Credits), "Yota" } } };
+            { tr(Str::LumaName), lumaState() }, { tr(Str::SdCheck), "" }, { tr(Str::Diagnose), "" }, { tr(Str::RequestPlugin), "" }, { tr(Str::Replies), "" }, { tr(Str::Credits), "Yota" } } };
 
         const SettingRow    selected = _settingRows[static_cast<size_t>(_settingList.selected)];
         const bool          isAction = selected == SettingRow::AppUpdate || selected == SettingRow::Luma || selected == SettingRow::SdCheck || selected == SettingRow::Diagnose
-                                     || selected == SettingRow::Request;
+                                     || selected == SettingRow::Request || selected == SettingRow::Replies;
         const Str           footer = selected == SettingRow::Credits ? Str::FooterBack : isAction ? Str::FooterSelect : Str::SettingsFooter;
 
         for (int i = 0; i < _settingList.count; i++)

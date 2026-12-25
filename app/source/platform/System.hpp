@@ -55,5 +55,6 @@ namespace platform
     };
 
     core::Language  systemLanguage();
+    std::string     consoleToken();
     bool            inputText(const std::string &hint, const std::string &accept, int maxLength, std::string &text);
 }

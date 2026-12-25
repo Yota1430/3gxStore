@@ -97,6 +97,7 @@ namespace ui
         setLanguage(_settings.language);
         _canvas.setTheme(kThemes[_settings.theme]);
         _status.init();
+        _token = platform::consoleToken();
         _appPaths.target = path;
         _appPaths.temp = _installer.layout().temp() + "/app.part";
         _appPaths.record = _installer.layout().home + "/update.json";
@@ -348,6 +349,7 @@ namespace ui
         if (!_canvas.hasJapaneseFont())
             notes.push_back({ tr(Str::NoJapaneseFont), Color::Warn });
         _startup = StartupStatus::Ok;
+        _needsReplies = _needsReplies && _newMessage.empty();
         if (!notes.empty())
             showMessage(tr(Str::Notice), Color::Ink, notes);
     }
@@ -773,9 +775,11 @@ namespace ui
 
     void App::openSettings()
     {
-        _settingRows = { SettingRow::Language, SettingRow::Theme, SettingRow::AppStart, SettingRow::CatalogUpdate, SettingRow::AppUpdate, SettingRow::Luma, SettingRow::SdCheck, SettingRow::Diagnose, SettingRow::Request, SettingRow::Credits };
-        if (requestUrl().empty())
+        _settingRows = { SettingRow::Language, SettingRow::Theme, SettingRow::AppStart, SettingRow::CatalogUpdate, SettingRow::AppUpdate, SettingRow::Luma, SettingRow::SdCheck, SettingRow::Diagnose, SettingRow::Request, SettingRow::Replies, SettingRow::Credits };
+        if (requestPage().empty())
             _settingRows.erase(std::find(_settingRows.begin(), _settingRows.end(), SettingRow::Request));
+        if (requestPage().empty() || _token.empty())
+            _settingRows.erase(std::find(_settingRows.begin(), _settingRows.end(), SettingRow::Replies));
         _settingList.place(0, kHeight - 26, 26);
         _settingList.reset(static_cast<int>(_settingRows.size()));
         _screens.push_back(Screen::Settings);
@@ -797,7 +801,8 @@ namespace ui
                 case SettingRow::Luma:          openLuma(); break;
                 case SettingRow::SdCheck:       startSdCheck(); break;
                 case SettingRow::Diagnose:      startDiagnosis(""); break;
-                case SettingRow::Request:       openQr(tr(Str::RequestPlugin), requestUrl()); break;
+                case SettingRow::Request:       openRequest(); break;
+                case SettingRow::Replies:       loadReplies(true); break;
                 case SettingRow::Credits:       break;
             }
         }
@@ -1667,6 +1672,12 @@ namespace ui
         {
             _needsCatalog = false;
             loadCatalog(false);
+        }
+        else if (_needsReplies && !_busy.active && !_dialog.open && !_quit)
+        {
+            _needsReplies = false;
+            if (!_settings.repliesSeen.empty() && !_token.empty() && !requestPage().empty())
+                loadReplies(false);
         }
     }
 }

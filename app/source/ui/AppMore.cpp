@@ -1,6 +1,7 @@
 #include "ui/App.hpp"
 #include "core/HiddenText.hpp"
 #include "core/ReleaseNotes.hpp"
+#include "core/Replies.hpp"
 #include "core/SafePath.hpp"
 
 #include <algorithm>
@@ -11,15 +12,95 @@ namespace ui
 
     static constexpr float kPad = 10, kHeader = 27;
 
-    std::string App::requestUrl()
+    std::string App::requestPage()
     {
 #ifdef REQUEST_URL
         static constexpr HiddenText kUrl(REQUEST_URL);
 
-        return kUrl.show() + (language() == Language::Japanese ? "?lang=ja" : "?lang=en");
+        return kUrl.show();
 #else
         return std::string();
 #endif
+    }
+
+    std::string App::requestUrl() const
+    {
+        return requestPage() + (language() == Language::Japanese ? "?lang=ja" : "?lang=en") + (_token.empty() ? "" : "&u=" + requestSender(_token));
+    }
+
+    void App::openRequest()
+    {
+        openQr(tr(Str::RequestPlugin), requestUrl());
+        if (!_token.empty() && _settings.repliesSeen.empty())
+        {
+            _settings.repliesSeen = "0";
+            saveSettings();
+        }
+    }
+
+    void App::loadReplies(bool isManual)
+    {
+        const std::string   since = isManual ? "" : "?since=" + _settings.repliesSeen;
+        Busy                busy;
+
+        busy.title = tr(Str::Replies);
+        busy.label = Str::RepliesLoading;
+        busy.canCancel = true;
+        busy.after = [this, isManual] { showReplies(isManual); };
+        startJob(std::move(busy), [this, url = requestPage() + "/api/replies" + since]
+        {
+            const std::string   path = _installer.layout().temp() + "/replies.part";
+            std::string         text;
+
+            _replies = RequestReplies();
+            _installer.cleanTemp();
+            _sd.progress().begin(Str::RepliesLoading, Unit::Download);
+            _netResult = platform::HttpClient().getUnsized(url, path, kMaxRepliesSize, _transfer, ("X-3gx-User: " + _token).c_str());
+            if (_netResult.status == platform::NetStatus::Ok)
+            {
+                if (!_sd.readText(path, text, kMaxRepliesSize))
+                    _netResult = { platform::NetStatus::Failed, tr(Str::SdRead) };
+                else if (!parseReplies(text, _replies))
+                    _netResult = { platform::NetStatus::Failed, tr(Str::LumaBadFile) };
+            }
+            if (_sd.type(path) == EntryType::File)
+                _sd.remove(path);
+        });
+    }
+
+    void App::showReplies(bool isManual)
+    {
+        const RequestReplies                        replies = std::move(_replies);
+        std::vector<std::pair<std::string, Color>>  lines;
+        bool                                        hasReply = false;
+
+        _replies = RequestReplies();
+        if (_netResult.status != platform::NetStatus::Ok)
+        {
+            if (isManual && _netResult.status != platform::NetStatus::Cancelled)
+                showMessage(tr(Str::NotesFailed), Color::Warn, { { _netResult.http == 429 ? tr(Str::NotesWait) : _netResult.message, Color::Ink } });
+            return;
+        }
+        for (const RequestThread &thread : replies.threads)
+        {
+            if (!isManual && thread.replies.empty())
+                continue;
+            lines.push_back({ (lines.empty() ? "" : "\n") + dateText(thread.date) + "  " + thread.name, Color::Dim });
+            for (const Reply &reply : thread.replies)
+                lines.push_back({ reply.body, Color::Ink });
+            if (thread.replies.empty())
+                lines.push_back({ tr(Str::RepliesWaiting), Color::Ink });
+            hasReply = hasReply || !thread.replies.empty();
+        }
+        if (isManual && lines.empty())
+            lines.push_back({ tr(Str::RepliesNone), Color::Ink });
+        if (hasReply && isLaterReply(replies.latest, _settings.repliesSeen))
+        {
+            _settings.repliesSeen = replies.latest;
+            saveSettings();
+        }
+        if (!lines.empty())
+            showMessage(tr(isManual ? Str::Replies : Str::RepliesNew), Color::Ink, lines);
     }
 
     std::string App::notesUrl() const

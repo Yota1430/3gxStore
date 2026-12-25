@@ -13,6 +13,7 @@ namespace core
         Language    language = Language::English;
         bool        updatesApp = true;
         bool        updatesCatalog = true;
+        std::string repliesSeen = {};
     };
 
     Settings    loadSettings(FileSystem &fs, const std::string &path, Language systemLanguage);

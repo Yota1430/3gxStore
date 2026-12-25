@@ -1,6 +1,7 @@
 #include "platform/System.hpp"
 #include "core/GameIcon.hpp"
 
+#include <cstdio>
 #include <ctime>
 
 namespace platform
@@ -136,6 +137,17 @@ namespace platform
         u8 language = 0;
 
         return R_SUCCEEDED(CFGU_GetSystemLanguage(&language)) && language == CFG_LANGUAGE_JP ? core::Language::Japanese : core::Language::English;
+    }
+
+    std::string consoleToken()
+    {
+        char    text[40];
+        u64     first = 0, second = 0;
+
+        if (R_FAILED(CFGU_GenHashConsoleUnique(0x3A501, &first)) || R_FAILED(CFGU_GenHashConsoleUnique(0x3A502, &second)) || (first | second) == 0)
+            return std::string();
+        std::snprintf(text, sizeof(text), "%016llx%016llx", static_cast<unsigned long long>(first), static_cast<unsigned long long>(second));
+        return text;
     }
 
     bool inputText(const std::string &hint, const std::string &accept, int maxLength, std::string &text)

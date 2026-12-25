@@ -5077,75 +5077,6 @@
   ]
  },
  {
-  "id": "sunoak",
-  "name": "SUNOAK (Moon Rabbit Crew CTRPF)",
-  "reading": "まは マハ 月兎組 げっとぐみ maha sunoak",
-  "author": "Maha",
-  "date": "2019-05-05",
-  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew. In Japanese.",
-  "source": "https://ux.getuploader.com/B1usagi/download/2",
-  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
-  "ja": {
-   "name": "SUNOAK(月兎組 CTRPF)",
-   "author": "マハ",
-   "description": "妖怪ウォッチバスターズ 月兎組のプラグイン。",
-   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
-  },
-  "titles": [
-   "000400000016C700",
-   "000400000016C600"
-  ],
-  "versions": [
-   {
-    "version": "1.6",
-    "date": "2019-05-05",
-    "format": 1,
-    "files": [
-     {
-      "path": "{title}/SUNOAK.3gx",
-      "size": 587940,
-      "sha256": "0e86eef9a89b88e585b9a3ffaa2a5d82ee85843a0da8d1b27a0d765a4d7ff632",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/sunoak-0e86eef9a89b88e5.3gx"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "8moji",
-  "name": "8moji",
-  "reading": "はちもじ まは マハ maha 8moji",
-  "author": "Maha",
-  "date": "2020-05-28",
-  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew. In Japanese.",
-  "source": "https://ux.getuploader.com/B1usagi/download/60",
-  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
-  "ja": {
-   "author": "マハ",
-   "description": "妖怪ウォッチバスターズ 月兎組のプラグイン。",
-   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
-  },
-  "titles": [
-   "000400000016C700",
-   "000400000016C600"
-  ],
-  "versions": [
-   {
-    "version": "2.3",
-    "date": "2020-05-28",
-    "format": 1,
-    "files": [
-     {
-      "path": "{title}/8moji.3gx",
-      "size": 593812,
-      "sha256": "a475b14f501833d3d445e0c6e43fcaa5a2124d91a4d58f3cf8610fbbc5046a0c",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/8moji-a475b14f501833d3.3gx"
-     }
-    ]
-   }
-  ]
- },
- {
   "id": "keito-new",
   "name": "Keito (New 3DS)",
   "reading": "けいと keito",
@@ -6004,63 +5935,16 @@
   ]
  },
  {
-  "id": "denpa-free",
-  "name": "DENPA FREE!",
-  "reading": "でんぱ 電波人間 denpa free",
-  "author": "Unknown",
-  "date": "2021-07-19",
-  "description": "Cheats for The Denpa Men RPG FREE! 1.16.0. In Japanese.",
-  "source": "https://ux.getuploader.com/NTR_CFW0000/download/38",
-  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
-  "ja": {
-   "author": "不明",
-   "description": "電波人間のRPG FREE!(1.16.0)のプラグイン。",
-   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
-  },
-  "titles": [
-   "0004000000125D00"
-  ],
-  "versions": [
-   {
-    "version": "CTRPF 0.7.0",
-    "date": "2021-07-19",
-    "format": 2,
-    "files": [
-     {
-      "path": "{title}/DENPA-FREE.3gx",
-      "size": 889780,
-      "sha256": "3d9c9db9d02929f9cdb25edc781b812b09242b009b2318e0b43641e8d14b4695",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/denpa-free-3d9c9db9d02929f9.3gx"
-     }
-    ]
-   },
-   {
-    "version": "CTRPF 0.5.1",
-    "date": "2021-07-19",
-    "format": 1,
-    "files": [
-     {
-      "path": "{title}/DENPA-FREE.3gx",
-      "size": 596940,
-      "sha256": "bcda7133f78402514befa9984314639acc0634c8bb82ea20fefc5a429519bbd7",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/denpa-free-bcda7133f7840251.3gx"
-     }
-    ]
-   }
-  ]
- },
- {
-  "id": "denpa-kinneru",
-  "name": "denpa (Kinneru)",
-  "reading": "でんぱ 電波人間 きんねる denpa kinneru taiyaki",
-  "author": "Kinneru, Taiyaki",
-  "date": "2021-06-13",
+  "id": "proset",
+  "name": "Proset",
+  "reading": "ぷろせっと でんぱ 電波人間 まろ proset denpa maro",
+  "author": "Maro",
+  "date": "2022-06-10",
   "description": "Cheats for The Denpa Men RPG FREE! In Japanese.",
-  "source": "https://ux.getuploader.com/youkaiplugin/download/35",
+  "source": "https://ux.getuploader.com/marochan/download/12",
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
-   "name": "denpa(きんねる)",
-   "author": "きんねる、たいやき",
+   "author": "まろ",
    "description": "電波人間のRPG FREE! のプラグイン。",
    "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
   },
@@ -6069,15 +5953,93 @@
   ],
   "versions": [
    {
-    "version": "2021-06-13",
-    "date": "2021-06-13",
+    "version": "1.6.6 (fix)",
+    "date": "2022-06-10",
     "format": 1,
     "files": [
      {
-      "path": "{title}/denpa.3gx",
-      "size": 546524,
-      "sha256": "4a7466bffc6b5c4c68a4f9f2f23842f55deff6091bb4162f8a2e92800438f8e9",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/denpa-kinneru-4a7466bffc6b5c4c.3gx"
+      "path": "{title}/Proset.3gx",
+      "size": 582948,
+      "sha256": "1116f9acaaea24f44c4f4fb5506bc95ae4d5e3fd0168ee2fed5d366b20487f5d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-1116f9acaaea24f4.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.6.6",
+    "date": "2022-05-29",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Proset.3gx",
+      "size": 582964,
+      "sha256": "de6c0c1e4e2c02daa15bcbcf2353e16cd92e68db9d8ef3171a78cb42e0e32b3a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-de6c0c1e4e2c02da.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.6.0",
+    "date": "2022-02-12",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Proset.3gx",
+      "size": 580844,
+      "sha256": "c46885e490a17d9ec48952d4871209c8194a140c0243bda4651c406ee1f35b44",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-c46885e490a17d9e.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.5.9 alpha",
+    "date": "2022-02-08",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Proset.3gx",
+      "size": 577364,
+      "sha256": "089734705c9dbd8c0386ae752a8b55f6dc526c23fa47e3f8242304c896354766",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-089734705c9dbd8c.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.5.9",
+    "date": "2022-02-05",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Proset.3gx",
+      "size": 576804,
+      "sha256": "f550494cdd2c48219b231855e323062a059ca43b975f046712925d6548316a08",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-f550494cdd2c4821.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.5.8",
+    "date": "2022-02-02",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Proset.3gx",
+      "size": 576068,
+      "sha256": "baf95dc4b38b4d1bdf0480beb226aa01a44f668919495169bbce474f147c7732",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-baf95dc4b38b4d1b.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-02-02",
+    "date": "2022-02-02",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Proset.3gx",
+      "size": 574948,
+      "sha256": "61bd6bb0cdd5fccca4bb99a44cbb97c4a412c4374c47bf01d9dc4f8013487675",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/proset-61bd6bb0cdd5fccc.3gx"
      }
     ]
    }

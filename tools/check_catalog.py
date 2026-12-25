@@ -22,7 +22,9 @@ def lost(hosted, assets):
     have = {a["url"]: a for a in assets}
     for item in hosted:
         for version in item["versions"]:
-            for part in version["files"]:
+            for part in version["files"] + version.get("archives", []):
+                if "archive" in part:
+                    continue
                 asset = have.get(part["url"])
                 if asset is None or asset["size"] != part["size"] or asset["digest"] != f"sha256:{part['sha256']}":
                     yield f"リリースにない、または中身が違う: {part['url']}"
@@ -40,7 +42,7 @@ def problems(old, new, old_app, new_app, hosted, size):
     counted = lambda c: sum("downloads" in p for p in c["plugins"])
     if counted(new) < counted(old) * 0.8:
         yield f"回数のわかる 3gx が減りすぎ: {counted(old)} -> {counted(new)}"
-    found = {p["id"]: p for p in new["plugins"]}
+    found = {p["id"]: p for p in new["plugins"] + new.get("cautious", [])}
     for item in hosted:
         if found.get(item["id"]) != item:
             yield f"こちらで配るものが違う: {item['id']}"

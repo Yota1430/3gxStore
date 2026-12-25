@@ -32,7 +32,11 @@
 
 ## 3gx の配り方
 
-ほとんどの 3gx は、3DS が配布元の GitHub から直接ダウンロードします。ここには置いていません。作者から個別の許可は取っていません。ここに置くのは、作者が二次配布を許可しているものだけです。今は「師匠3gx Release 1」の 1 つです(配布元: https://ux.getuploader.com/3gxRelease/)。
+ほとんどの 3gx は、3DS が配布元の GitHub から直接ダウンロードします。ここには置いていません。作者から個別の許可は取っていません。
+
+uploader.jp で配られていた 3gx は、ここに保存して配っています。uploader.jp は 2027年1月20日に全データを削除するので、そのあとは手に入らなくなるためです。作者が二次配布を禁止しているとわかったものは載せていません。ほとんどは作者の許可を確認できていません。許可がわかっているものは、アプリの中の 3gx の説明に書いてあります。
+
+**自分の 3gx を載せてほしくない作者の方は、[Issue](https://github.com/Yota1430/3gxStore/issues) か Discord (yota1430) でお知らせください。すぐに外します。**
 
 新しい版が出ていないかは、GitHub Actions が 1 日に 1 回調べて、一覧を自動で更新します。
 
@@ -82,7 +86,11 @@ You only need one of them. After that, the app can update itself.
 
 ## Where the plugins come from
 
-Most plugins are downloaded by the 3DS directly from the GitHub pages where they are published. This project does not host those files, and the authors have not been asked individually. A plugin is hosted here only when its author allows redistribution. Currently that is one plugin, Shisho 3gx Release 1, distributed at https://ux.getuploader.com/3gxRelease/.
+Most plugins are downloaded by the 3DS directly from the GitHub pages where they are published. This project does not host those files, and the authors have not been asked individually.
+
+Plugins that were shared on uploader.jp are saved and hosted here, because that site deletes all of its data on January 20, 2027 and they would no longer be available. Plugins whose authors are known to forbid redistribution are not included. For most of them, the author's permission has not been confirmed. Where permission is known, the plugin's page in the app says so.
+
+**If you are the author of a plugin and do not want it here, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.**
 
 The plugins have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
 

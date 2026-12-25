@@ -80,5 +80,6348 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ctrpf-me",
+  "name": "CTRPF_me",
+  "reading": "けんじい kenjiy ctrpfme",
+  "author": "Kenjiy",
+  "date": "2026-01-25",
+  "description": "Cheats for Animal Crossing: New Leaf, with Japanese kana-to-kanji conversion. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/81",
+  "permission": "The author allows redistribution of the versions other than betas.",
+  "ja": {
+   "description": "とびだせ どうぶつの森のプラグイン。漢字変換もあります。",
+   "permission": "作者(kenjiy)が、beta 以外の配布を許可しています。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00"
+  ],
+  "versions": [
+   {
+    "version": "4.2.2",
+    "date": "2026-01-25",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1163328,
+      "sha256": "6587b1d4ca8fb467e021f0e48317ccc9498410e1f227a85ceca368fd59eddc83",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-6587b1d4ca8fb467.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.2.0",
+    "date": "2025-06-06",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1162384,
+      "sha256": "63092101eaa4ec6cfe633c8f8e29cc77b3c08a6016bac49a47d0e8f1bd11533a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-63092101eaa4ec6c.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.1.0",
+    "date": "2023-10-17",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1161816,
+      "sha256": "2f8e669371d542cebd0d559b6ae6d10cc0df4b8fe7a509bd26296b399f13c63c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-2f8e669371d542ce.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.9",
+    "date": "2023-04-23",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1161000,
+      "sha256": "eb4396cb58ea8d35e6103033f8ac074bad95ca5a608e7e5347b08379bd40566e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-eb4396cb58ea8d35.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.8",
+    "date": "2023-04-16",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1159080,
+      "sha256": "5955e1fe5acd747e4566464687321d72d4581b2f1c99b9b2a4853314abc9ae38",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-5955e1fe5acd747e.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.7",
+    "date": "2022-11-14",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1147556,
+      "sha256": "724f4811db002015b2fba2e5b340659273ef1ca50c986001901d5bb5b20590de",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-724f4811db002015.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.5",
+    "date": "2022-08-06",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1140508,
+      "sha256": "5a2e65f331e7edd1fcc0b1c790c18cd1fa5ee5bdbbbc99937afb3df1ee5c7911",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-5a2e65f331e7edd1.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 13235,
+      "sha256": "27511defbceb99299993d6caa961b50cbf0a3bc5dd1ca4a08aea61180fd3e090",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-27511defbceb9929.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.3",
+    "date": "2022-05-19",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1129140,
+      "sha256": "0f4ef61a190c204bfe56c0d91322aaa6cb35626e73d11760c28da29465d843e6",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-0f4ef61a190c204b.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9549,
+      "sha256": "a9f9db134b3e6106c4a82597978bd464b6fd71c97ae28225bd3514b17e006798",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-a9f9db134b3e6106.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.2",
+    "date": "2022-03-24",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1041988,
+      "sha256": "1a9e2d3638e43ac933931078ff5c2d1e414e4cf88a33b18356594696b98f70a9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-1a9e2d3638e43ac9.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.0",
+    "date": "2022-03-04",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1042772,
+      "sha256": "d35bcfc4ffd3d27939707d58e965ba727cf174b28b70535d4edc68b1de287694",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-d35bcfc4ffd3d279.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.3.6",
+    "date": "2022-01-02",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1029268,
+      "sha256": "9f7313263dd2a67b6d575ba76b7b1725bf5b65c9f908cde12ee993643bcb0259",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-9f7313263dd2a67b.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.3.5",
+    "date": "2021-12-04",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1022284,
+      "sha256": "ef00ad0cc7127e476f42840723f318892745420400f42bd13b9e21cf4da1645f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-ef00ad0cc7127e47.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.3.4",
+    "date": "2021-11-13",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1020828,
+      "sha256": "4c629ad3949b096433d65e3638a6bb11fb56f74363c0df3af6b77a9693086363",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-4c629ad3949b0964.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.3.3",
+    "date": "2021-11-04",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1020276,
+      "sha256": "bcd3fa475b745f140a5d543a2641c42870522315e571fe0a07fc50bc822d746c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-bcd3fa475b745f14.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.3.1",
+    "date": "2020-12-30",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1014076,
+      "sha256": "ba0a0d819df9ea55c540d8705396f544bca03faa5cae7f1ce1fa364cada46ed8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-ba0a0d819df9ea55.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.3.0",
+    "date": "2020-12-11",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1012956,
+      "sha256": "78af5bb0f45627100d6a671575b0ec920bdea536baae018dd875a9b9531c41a3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-78af5bb0f4562710.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.9",
+    "date": "2020-11-09",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1082340,
+      "sha256": "4406d8ce1a23066405ac86fe81cfacdac7a04e00179c6551460532154bfc14c1",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-4406d8ce1a230664.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.8",
+    "date": "2020-10-06",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1077364,
+      "sha256": "7319700a5c1128fbbca28d4edd3a67bcc9ed0a48b92cc6020da51f440e1596a5",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-7319700a5c1128fb.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.7",
+    "date": "2020-09-10",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1073324,
+      "sha256": "737a76660da5aa1b05e5e2209467418f1a85c5e2d73b5af8a06cc843bb4582dc",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-737a76660da5aa1b.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.6",
+    "date": "2020-08-24",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1064820,
+      "sha256": "b1b2747657815a791684432bbd02e9aafb03dee6c59428f30d7c6aa7cc53c35c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-b1b2747657815a79.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.5",
+    "date": "2020-08-08",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1062548,
+      "sha256": "f457af9caf2a487cda9e792401a97ead12569090ff119b914fdae781c5a976c4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-f457af9caf2a487c.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.4",
+    "date": "2020-07-24",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1053732,
+      "sha256": "c139c22ddabeb22d3f85e395022478697b788973bf8580c750f79e88a22cbfab",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-c139c22ddabeb22d.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.3",
+    "date": "2020-07-24",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1056500,
+      "sha256": "9dd63456ca5a4f3621adc219061e0f26263ef6cc88b513d280b9ba4842b621a4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-9dd63456ca5a4f36.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.2",
+    "date": "2020-07-04",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1052012,
+      "sha256": "e9915fbac2d3dc250ea437cfc87aad150afc4dfeb700997863a39d49a9d73e5b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-e9915fbac2d3dc25.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.1",
+    "date": "2020-06-14",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1042804,
+      "sha256": "ad5818de460889a369d72a4cca98d84ce78937906c655f0e204e95bb8627a101",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-ad5818de460889a3.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.2.0",
+    "date": "2020-05-15",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1030300,
+      "sha256": "e9dd649ce8ad042e6fa0740dd1c35c3c426395f25d1381f4bbd306e4b69fef7f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-e9dd649ce8ad042e.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.1.9",
+    "date": "2020-05-07",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1030364,
+      "sha256": "4f4d99868ed02d0b79927be14c8b17e1fbc2a157c0b401093e2a12c1d98aa4a8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-4f4d99868ed02d0b.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.1.8",
+    "date": "2020-04-20",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1019460,
+      "sha256": "08203a48f1a3bacf4bdaa10cf87d9951cb966bd45521a7dce5b790d52a04c883",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-08203a48f1a3bacf.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.1.7",
+    "date": "2020-04-10",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1016996,
+      "sha256": "7783ef580e41dcf03261a9254b720ccc1ce772a42b3e282eb92a97b54c8562ba",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-7783ef580e41dcf0.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9383,
+      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.1.6",
+    "date": "2020-04-10",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1016996,
+      "sha256": "34a86d86482dde0ea5366335bae728d316f7ddea12831f82a0c00c3cbb91e65f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-34a86d86482dde0e.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.1.5",
+    "date": "2020-04-02",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1016548,
+      "sha256": "7cb19bd6c9f9685597f9ab446af3f38177c70ff2ed090b72a4f981d640ba567a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-7cb19bd6c9f96855.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.1.4",
+    "date": "2020-03-22",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1016260,
+      "sha256": "979cc26191d6d24f06b88dd2c17eb1fb34efc9c69b936363227e35673115ae6b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-979cc26191d6d24f.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9363,
+      "sha256": "17a62372bdc7b9c33d717f988443c9e83980978edce806b9fb37e3c0c2a2944e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-17a62372bdc7b9c3.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.1.3",
+    "date": "2020-03-12",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1014004,
+      "sha256": "e53bce4e7eda47a8f08d65885d6e31139f4227c83b2dea4a3ed8ae042bf9a30e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-e53bce4e7eda47a8.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9363,
+      "sha256": "17a62372bdc7b9c33d717f988443c9e83980978edce806b9fb37e3c0c2a2944e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-17a62372bdc7b9c3.txt"
+     }
+    ]
+   },
+   {
+    "version": "3.1.2",
+    "date": "2020-03-07",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1031508,
+      "sha256": "5c1ec304cd8d979be0a633b7b3b30bbd3e46e401406fd461ec08f75d78a2a2f7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-5c1ec304cd8d979b.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.1.1",
+    "date": "2020-02-17",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1026652,
+      "sha256": "df6f16908f13063927d026b0949e6af748ad22d51667a30af387b63e7b64187e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-df6f16908f130639.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.1.0",
+    "date": "2020-02-17",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 1003292,
+      "sha256": "a1549255bf412f2d08e665b97ee64fbe8657cecfb7135b589e2aee0936ef0e4a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-a1549255bf412f2d.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.9",
+    "date": "2020-02-17",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 998988,
+      "sha256": "cd8a2da6e26a15a9d7d5332e81fa204816168eb3e540dec0fca2dec2c41f8d79",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-cd8a2da6e26a15a9.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.8",
+    "date": "2020-02-01",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 978708,
+      "sha256": "99b4ab6e98298779da3aee8d64942afa0ae4256c2c3429c5e11231e7330c9e42",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-99b4ab6e98298779.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.7",
+    "date": "2019-12-15",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 971252,
+      "sha256": "c8adbc88b12658af82f78cd5b5dcd9db7274dc6f078561396bd981433f15719a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-c8adbc88b12658af.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.6",
+    "date": "2019-12-15",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 969212,
+      "sha256": "aa7fa71282e6d691a3375fdf4e7e249e3bb43c0f34ce2e104fe0c6ac2e5dd0ea",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-aa7fa71282e6d691.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.5",
+    "date": "2019-12-15",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 964284,
+      "sha256": "855e951ccf3cc26ecf58735cceb57d5c5321ebcc02c4123de5d9176d43c0b526",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-855e951ccf3cc26e.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.4",
+    "date": "2019-12-15",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 964276,
+      "sha256": "be0f34248f3eb0341d82c6784425c685da0b113865d6c5861ca9e47860fc825d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-be0f34248f3eb034.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.3",
+    "date": "2019-12-15",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 962852,
+      "sha256": "38e631eff15e127834535b087b026332888dbedbf8577a0b4c46022229a2d585",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-38e631eff15e1278.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.2",
+    "date": "2019-10-11",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 986772,
+      "sha256": "c3595fab89f911b454a8de8f396a577d2a329ce78591dbbe7d03ce57f71654ab",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-c3595fab89f911b4.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.1",
+    "date": "2019-10-09",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 986732,
+      "sha256": "f769f9ebeffff305dddd29662201268e6af27191179439145948863a8c6758cb",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-f769f9ebeffff305.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.0",
+    "date": "2019-10-07",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/CTRPF_me.3gx",
+      "size": 987212,
+      "sha256": "588fb70706cb2efce9412453505951ff55271680f9e21a0ed333f80ca71ebd67",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-588fb70706cb2efc.3gx"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 9203,
+      "sha256": "c7f218702f98e2de4bcbdf41ede3fad92545c9dc4858591e3608a619d2ff9135",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-c7f218702f98e2de.txt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "flashxp",
+  "name": "FlashXP",
+  "reading": "キノえもん きのえもん kinoemon flash xp",
+  "author": "Kinoemon",
+  "date": "2022-11-15",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2990",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "キノえもん",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00"
+  ],
+  "versions": [
+   {
+    "version": "4.1.6",
+    "date": "2022-11-15",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1158516,
+      "sha256": "e17e7293e27c815b65e2dc61db0094b59bdd921f837a445797005b57d204f734",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-e17e7293e27c815b.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.1.5",
+    "date": "2022-08-11",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1157020,
+      "sha256": "234be175510a2316b67f63c1be9e80e7360d723f55e648f275f7c19d7b65c227",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-234be175510a2316.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.1.4",
+    "date": "2022-07-01",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1157488,
+      "sha256": "df6db144e444665e4c13cb935b165c66246c51910785ed300f0d9cfbda066cc7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-df6db144e444665e.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.1.3",
+    "date": "2021-10-05",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1159096,
+      "sha256": "7c00987b5ea1b30a58a5f99ea822df9fcc01278c9e2c681550f7715c75af388e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-7c00987b5ea1b30a.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.1.2",
+    "date": "2021-09-29",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1150616,
+      "sha256": "5061f1e0c8d5534cb6aec539857054327064ca3d6b1ed55ab443047e2c94e728",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-5061f1e0c8d5534c.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.1.1",
+    "date": "2021-08-06",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1013964,
+      "sha256": "2c6b36a1850fd9975cf5d84688ba45bae9fec2196b01c19895e6e5a9fdb96765",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-2c6b36a1850fd997.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.9",
+    "date": "2021-07-29",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1003684,
+      "sha256": "2ebf582ce5585509ee76f783e4e381ef7cad1e5fd7ffb32eaa87acf190aec75d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-2ebf582ce5585509.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1707,
+      "sha256": "ba963c840bf9e7884bf2a0b2edc0345b40f7e4d04970bc19f99500bf488f5902",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-ba963c840bf9e788.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.8",
+    "date": "2021-07-24",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1006228,
+      "sha256": "b50329a5d266b53e6a9375d6d3e924c7bef917268981ec3b72853bf47b7b0f53",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-b50329a5d266b53e.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1568,
+      "sha256": "90db6075ee973c6b35e680a1b154a32e4b6d45200127cb496de85c1ed19b6466",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-90db6075ee973c6b.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.7",
+    "date": "2021-07-23",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1004004,
+      "sha256": "81dec0573170fbe255d3ed13a9c3248d6f1a85e7bdd6e991b058d46437116ce2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-81dec0573170fbe2.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1568,
+      "sha256": "90db6075ee973c6b35e680a1b154a32e4b6d45200127cb496de85c1ed19b6466",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-90db6075ee973c6b.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.6",
+    "date": "2021-07-16",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 999724,
+      "sha256": "a2f8488e8bbf8473cba5a1a0ba9e84d14dd02728c2dfcc51dc5a337edb336dbd",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-a2f8488e8bbf8473.3gx"
+     },
+     {
+      "path": "{title}/MenuColor.txt",
+      "size": 1568,
+      "sha256": "90db6075ee973c6b35e680a1b154a32e4b6d45200127cb496de85c1ed19b6466",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-90db6075ee973c6b.txt"
+     }
+    ]
+   },
+   {
+    "version": "4.0.5",
+    "date": "2021-06-20",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 997108,
+      "sha256": "0c064921215ac7e0fed63802f1211018d20bae379a7b59eb1d792011912a557d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-0c064921215ac7e0.3gx"
+     }
+    ]
+   },
+   {
+    "version": "4.0.4",
+    "date": "2021-05-08",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 993452,
+      "sha256": "a029e6f1543b3338a6833b55bf4c9ffd4624d84c361a7d473c2fdbeab2cdd424",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-a029e6f1543b3338.3gx"
+     }
+    ]
+   },
+   {
+    "version": "4.0.2",
+    "date": "2021-03-31",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1052100,
+      "sha256": "48f378ffa93e1d1d6cc0ad1e0e9f6f50607d50e8347e8f7a98707304506656c5",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-48f378ffa93e1d1d.3gx"
+     }
+    ]
+   },
+   {
+    "version": "4.0.1",
+    "date": "2021-03-16",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1026044,
+      "sha256": "0260c519c0fbb63c9791eaef0cfc4457fc1b0c6eaa646daf77736790b901aba9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-0260c519c0fbb63c.3gx"
+     }
+    ]
+   },
+   {
+    "version": "4.0.0",
+    "date": "2021-03-11",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1027092,
+      "sha256": "67d63a813f187a63079ab87e45e68cdc6dad7bae1b8173c176a7b0af78f073f3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-67d63a813f187a63.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.3.7",
+    "date": "2021-02-07",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1022308,
+      "sha256": "968dc04d540902fa600457b3845e877e7cc22a70ff8c59fba637e5ba4bc8b021",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-968dc04d540902fa.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.3.6",
+    "date": "2021-01-31",
+    "format": 2,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 988600,
+      "sha256": "1cb0f5517ec8454eb80981588d382eb2dd13a6440df82f97aae2fd303410374f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-1cb0f5517ec8454e.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.9 (CTRPF 0.6)",
+    "date": "2020-12-06",
+    "format": 2,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1163386,
+      "sha256": "48d20207391e0e11935161e93ac212740f124eb8f14ca5160c16d6a2d74d1fe0",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-48d20207391e0e11.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.9",
+    "date": "2020-12-05",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 991740,
+      "sha256": "2adaca329cd3e307b3dedd8fadcdfbd6efc581c9879ed4dff4a499ba45671d30",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-2adaca329cd3e307.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.8",
+    "date": "2020-11-21",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 991348,
+      "sha256": "8e5eebfc7d8be8a8ce59085db99cf27feff9ae37485d058790106b4ca21ef982",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-8e5eebfc7d8be8a8.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.7",
+    "date": "2020-10-17",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1011988,
+      "sha256": "71abc8f1a3017d5c4a329b129e5b7272e7f5b2233efed51357ef26a5752d0551",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-71abc8f1a3017d5c.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.6",
+    "date": "2020-10-10",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1028588,
+      "sha256": "45ef5c1acb9d6ab1808c5207cc5cfd2b599c72d5f5a95b4840a5c68cfcd24ff9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-45ef5c1acb9d6ab1.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.3",
+    "date": "2020-08-05",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 983180,
+      "sha256": "055652a629ff779e23a18d5f39cf4f1927b6648ecca813cd615a64b8c2ecce5b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-055652a629ff779e.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.2",
+    "date": "2020-08-05",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 982908,
+      "sha256": "b7a48c1bc87c58d3b7b1ed745d50975459fa4ea86996650d2cb55aa3e14c8226",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-b7a48c1bc87c58d3.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.1",
+    "date": "2020-07-24",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 980684,
+      "sha256": "9aeb608ac8dc144e7c4a9fa12bbe55552f3f93c828b1e58bf39f5163b391ae85",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-9aeb608ac8dc144e.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.2.0",
+    "date": "2020-07-13",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 972372,
+      "sha256": "7ee577b5057a54774450ca7667ad0c03873f8f90106bb116c2c5186773900723",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-7ee577b5057a5477.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.1.0",
+    "date": "2020-06-21",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 1014572,
+      "sha256": "f108a699383a0babb502e7ad3feee2a3c9c6459f723d8153972d732e13849a1c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-f108a699383a0bab.3gx"
+     }
+    ]
+   },
+   {
+    "version": "3.0.1",
+    "date": "2020-06-14",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 963884,
+      "sha256": "71be451aa7f711262937f443a0ce75ccdb353cc0e317451266a03b0bddc616d3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-71be451aa7f71126.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.1.3",
+    "date": "2020-03-20",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 872852,
+      "sha256": "19ce3843c44f64a278ad7ec2628cbc4d845778087ffcf21d56a564aea2f63e3d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-19ce3843c44f64a2.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.1.2",
+    "date": "2020-03-19",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 872956,
+      "sha256": "cc725d7cd87e6a4574a52e17c3e1979c461e7ad973aaf96168a53c0de22e01d2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-cc725d7cd87e6a45.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.1.1",
+    "date": "2020-03-18",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 867124,
+      "sha256": "c37e0a79595caa742ee9b5ca11186a6c80994654cd547499454a05fffc5f3b4a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-c37e0a79595caa74.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.1.0",
+    "date": "2020-03-12",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 586404,
+      "sha256": "d75b5a41f7dcbdd809da4f4ce2ce86a0f3d9505f81b6d8163827f01602a87763",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-d75b5a41f7dcbdd8.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.1.0 Beta5",
+    "date": "2020-03-12",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 585284,
+      "sha256": "039d2589a00b7c3fd68d7215f95598571d9d6cdd14a5e0eb3c7059402a4cf8e4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-039d2589a00b7c3f.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.0.9",
+    "date": "2020-03-08",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 598024,
+      "sha256": "6e739d313aa19fe389e7779ec3a3aaa82f0889e97c50f284f880a7bd9d222a59",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-6e739d313aa19fe3.3gx"
+     }
+    ]
+   },
+   {
+    "version": "R2 1.0.8",
+    "date": "2020-03-08",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/FlashXP.3gx",
+      "size": 599716,
+      "sha256": "5467dabc5e9bc119c9eff8da439c72044650e70e1b3b53ed548bdd20922f6def",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/flashxp-5467dabc5e9bc119.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kageshi",
+  "name": "Kageshi_Cheats",
+  "reading": "かげし 影師 影氏 kageshi",
+  "author": "Kageshi",
+  "date": "2020-06-24",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/46",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "影師チート(Kageshi_Cheats)",
+   "author": "影師",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00"
+  ],
+  "versions": [
+   {
+    "version": "2.0.2",
+    "date": "2020-06-24",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 994292,
+      "sha256": "98476eee8eecb973b063394e939721afd6ea4ed667055781610ee4c4df5d3d2c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-98476eee8eecb973.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.8",
+    "date": "2020-04-25",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 977492,
+      "sha256": "363cb8127c1d55d220fda13b4d9ef55577f4f70c8c0dac0702a9071d608d9d0b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-363cb8127c1d55d2.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.7",
+    "date": "2020-04-19",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 983388,
+      "sha256": "25b23bd14dd5d0417f64e7228b1b574f97b865c5ee6fc3db9f55328ad8fa2e80",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-25b23bd14dd5d041.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.6",
+    "date": "2020-04-12",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 982628,
+      "sha256": "20091a9212885db9c7a83830c7094030c62e40b3079405ff1795d42b204e5ecb",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-20091a9212885db9.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.5",
+    "date": "2020-04-10",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 986332,
+      "sha256": "b77af0a602813adfe8d12cbce9f9330dcef50949b743116a65cfde5ad9d7a2a0",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-b77af0a602813adf.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.4",
+    "date": "2020-04-07",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 983244,
+      "sha256": "3e720f122c4038be43aafc4b9445be1c0525464aa5ca91cf750ea85495632cb4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-3e720f122c4038be.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.3",
+    "date": "2020-04-05",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 979316,
+      "sha256": "80bf9cbf5f2029a1dee3a565f6ee3e7803f958a66554efffffde9cb85af1601d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-80bf9cbf5f2029a1.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.2",
+    "date": "2020-04-02",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 971884,
+      "sha256": "e8b081aa62ff94e6242d5b73df11a2b21a2a471aa209704848eef1c1b0991487",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-e8b081aa62ff94e6.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.1",
+    "date": "2020-03-23",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 959988,
+      "sha256": "dc823ff396f85850fd5d28755c3fa41615aa5642c35b6a2a96817fb264d8d9f8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-dc823ff396f85850.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.0",
+    "date": "2020-03-22",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 958812,
+      "sha256": "a6f8b92786ebf1243eed5612fe81f79f96c958f104b5994c066b7aaec83fd0d3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-a6f8b92786ebf124.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.9",
+    "date": "2020-03-22",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 958404,
+      "sha256": "4182d72ad8832cc48b02e6faabe5869ffa68b086e86aa7de6073d192b0075db7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-4182d72ad8832cc4.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.8",
+    "date": "2020-03-18",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 975236,
+      "sha256": "24f1bebab147ca26db674f4b962d05d0122509e2eed1119664f7f89813fae1d2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-24f1bebab147ca26.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.7",
+    "date": "2020-03-18",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 974540,
+      "sha256": "6d924ba306a70377a7be14235852c0946fa89232d995213aa3aa035972aad1ac",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-6d924ba306a70377.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.6",
+    "date": "2020-03-11",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 897708,
+      "sha256": "e2d0b0276acc6269e358834703c5d2035b993340fa2cff9de651e2ace508e8c2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-e2d0b0276acc6269.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.5",
+    "date": "2020-03-10",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 889172,
+      "sha256": "0734a36448b13bb5b0db4e753fce0a3a655e62ffbde5e2f15dc6df83bc67007d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-0734a36448b13bb5.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.4",
+    "date": "2020-03-03",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 884524,
+      "sha256": "f8d28bc6101b7def1eeca9d119882d618370abc5dc85803e8efd145f2756a4c2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-f8d28bc6101b7def.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.3",
+    "date": "2020-03-02",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 876612,
+      "sha256": "651ec604e9cf07c7b1d7f1ce57db326a479b4fd9c8304ce7feb9ae49393a1bdc",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-651ec604e9cf07c7.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.2",
+    "date": "2020-03-01",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 870572,
+      "sha256": "36d606cab269d6117f44007606522fa3c41eb2f96d722f21af11636807ce9dd4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-36d606cab269d611.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.1",
+    "date": "2020-02-20",
+    "format": 1,
+    "titles": [
+     "0004000000086200"
+    ],
+    "files": [
+     {
+      "path": "{title}/ACNL_CTRPF.3gx",
+      "size": 615812,
+      "sha256": "56d81c5b281eea8aaa31bdd168fb60702e0f411701672d8815da0cc378b3e9f3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-56d81c5b281eea8a.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kageshi-zkr",
+  "name": "Kageshi_Unofficial",
+  "reading": "かげし 影師 kageshi unofficial zkr",
+  "author": "Mr.zkR",
+  "date": "2020-03-11",
+  "description": "An unofficial version of Kageshi_Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2407",
+  "permission": "The plugin itself says that it may be redistributed freely.",
+  "ja": {
+   "description": "Kageshi_Cheats の非公式版。とびだせ どうぶつの森のプラグイン。",
+   "permission": "3gx の中に「二次配布は勝手にしてください。」と書かれています。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2020-03-11",
+    "date": "2020-03-11",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Kageshi_Unofficial.3gx",
+      "size": 890508,
+      "sha256": "464cc39e6f19afef1dff4c6705e7f29d09551cb170b889f2d4f4287099713774",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kageshi-zkr-464cc39e6f19afef.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gokiro",
+  "name": "Gokiro_JPN",
+  "reading": "ゴキロ あだろ gokiro adaro",
+  "author": "Gokiro (Adaro)",
+  "date": "2022-11-06",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/79",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2.5.6",
+    "date": "2022-11-06",
+    "format": 1,
+    "archives": [
+     {
+      "size": 867457,
+      "sha256": "46b841b2e39f89c9dc3bdcab588a1500636c4013252b5db1cbe577a440bc09a2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-46b841b2e39f89c9.zip"
+     }
+    ],
+    "files": [
+     {
+      "path": "{title}/Gokiro_JPN.3gx",
+      "size": 847452,
+      "sha256": "f48f210752ff5947bd6f8ee97a29ddd00c830b8a52d31d6f3d104a131be255b0",
+      "archive": 0,
+      "member": "0"
+     },
+     {
+      "path": "{title}/Gokiro/Data/AcreMap.bmp",
+      "size": 204054,
+      "sha256": "ed4bc61b9a91a256023e35f3f5dd8c3d17a0c46efdfd46db555e8f1251418b9d",
+      "archive": 0,
+      "member": "1"
+     },
+     {
+      "path": "{title}/Gokiro/Data/EyeColorMap.bmp",
+      "size": 204054,
+      "sha256": "60718f85c0d3c79dd2b1f9a32e0f39dfe5949f3d4dce28163fb655f4b6b3960b",
+      "archive": 0,
+      "member": "2"
+     },
+     {
+      "path": "{title}/Gokiro/Data/FaceMap.bmp",
+      "size": 204054,
+      "sha256": "1d9547ee9212fc590c77314001e04b4798e3c7b9caed4b789622d443b1959671",
+      "archive": 0,
+      "member": "3"
+     },
+     {
+      "path": "{title}/Gokiro/Data/HairColorMap.bmp",
+      "size": 204054,
+      "sha256": "4c82ab0befc51e11c67b9bf76beb74b1ae848c0a0475326396ace69e5dbf2e56",
+      "archive": 0,
+      "member": "4"
+     },
+     {
+      "path": "{title}/Gokiro/Data/HairMap.bmp",
+      "size": 204054,
+      "sha256": "5274d9074188378c756ed729d06e4ae32d9cd0de7cb6cf3202c93c8776f19528",
+      "archive": 0,
+      "member": "5"
+     },
+     {
+      "path": "{title}/Gokiro/Data/kanji_lst.txt",
+      "size": 14961,
+      "sha256": "755a177bc8202042abce22abe7f38c9558baf54e472393189024cfa98f64fc21",
+      "archive": 0,
+      "member": "6"
+     },
+     {
+      "path": "{title}/Guide/アニメーションID.txt",
+      "size": 3840,
+      "sha256": "f9bbca7b0f98dbb462af540efd8627ebdbcce6c5a6c82baf4aadcc80ac12ae4d",
+      "archive": 0,
+      "member": "7"
+     },
+     {
+      "path": "{title}/Guide/エモートID.txt",
+      "size": 979,
+      "sha256": "839d2997cd2c5046cc15abd1350d45d5562dade76933bf4118605519faa68875",
+      "archive": 0,
+      "member": "8"
+     },
+     {
+      "path": "{title}/Guide/サウンドID.txt",
+      "size": 11709,
+      "sha256": "ce10fbff84b6eba3001966c396cfa2df3de0b35cd9aee1bf4ba35c872b76a481",
+      "archive": 0,
+      "member": "9"
+     },
+     {
+      "path": "{title}/Guide/スネークID.txt",
+      "size": 10968,
+      "sha256": "a1c75f95b20cfabf9d2d9a9870f696b258de781184983c83fd754714560cea1b",
+      "archive": 0,
+      "member": "10"
+     },
+     {
+      "path": "{title}/Guide/パーティクルID.txt",
+      "size": 580,
+      "sha256": "e465367978ab130f61fba6c107f3b5e5994b01945363b2ba8e29f6db7d546ee5",
+      "archive": 0,
+      "member": "11"
+     },
+     {
+      "path": "{title}/Guide/リージョンID.txt",
+      "size": 2399,
+      "sha256": "fce8280b1646359ad86c9c9217b958315a657aed445b06dfa96ec0bb4bccbfae",
+      "archive": 0,
+      "member": "12"
+     }
+    ]
+   },
+   {
+    "version": "2.4.1",
+    "date": "2022-03-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Gokiro_JPN.3gx",
+      "size": 799652,
+      "sha256": "364c81bedd90050c462e99e0fd95df77cb93819d42f821e2fa642507aa0dcfbb",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-364c81bedd90050c.3gx"
+     },
+     {
+      "path": "{title}/Guide/Animation_IDs.txt",
+      "size": 4071,
+      "sha256": "7c6eb071d238ba5028b5c9692028bf1868ec8c88b47998e0657aa0d1ea4cf57f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-7c6eb071d238ba50.txt"
+     },
+     {
+      "path": "{title}/Guide/Emotion_IDs.txt",
+      "size": 1052,
+      "sha256": "470de7f21f287c55328c537140f3676a6d7b1b4130599e94af09016d6e435f99",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-470de7f21f287c55.txt"
+     },
+     {
+      "path": "{title}/Guide/Particle_IDs.txt",
+      "size": 2312,
+      "sha256": "f806e65733cd27423c36e2904ad8a6db2e5c35b13d9f67193efa483b7a4e8b5f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-f806e65733cd2742.txt"
+     },
+     {
+      "path": "{title}/Guide/Region_IDs.txt",
+      "size": 2694,
+      "sha256": "17674d83f03c1557b647fcc39385f994ebd455f905c087d254b1f5e688280c85",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-17674d83f03c1557.txt"
+     },
+     {
+      "path": "{title}/Guide/Snake_IDs.txt",
+      "size": 1683,
+      "sha256": "cb756c36bad38e4d8a7819bc2efb965ccfd8903061329805207d3850d7ffe342",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-cb756c36bad38e4d.txt"
+     },
+     {
+      "path": "{title}/Guide/Sound_IDs.txt",
+      "size": 19713,
+      "sha256": "c0c6c996b7e7b18678ccd8fbec25fd760c4c76a9676bc3ee4662f05e3c0b336b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-c0c6c996b7e7b186.txt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gokiro-amiibo",
+  "name": "Gokiro_JPN (amiibo+)",
+  "reading": "ゴキロ あだろ gokiro adaro",
+  "author": "Gokiro (Adaro)",
+  "date": "2022-11-06",
+  "description": "Cheats for Animal Crossing: New Leaf amiibo+. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/79",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森 amiibo+のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000198D00"
+  ],
+  "versions": [
+   {
+    "version": "2.5.6",
+    "date": "2022-11-06",
+    "format": 1,
+    "archives": [
+     {
+      "size": 867440,
+      "sha256": "d0a321f8a4e011aaf8255998a5d16f62b0677e99ff1b5390e821b0d2fa6325c8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-d0a321f8a4e011aa.zip"
+     }
+    ],
+    "files": [
+     {
+      "path": "{title}/Gokiro_JPN.3gx",
+      "size": 847468,
+      "sha256": "0fb439cb17f71f3c6fffcc02f82e975f786949fa783ecf978a9d990f7822b44d",
+      "archive": 0,
+      "member": "0"
+     },
+     {
+      "path": "{title}/Gokiro/Data/AcreMap.bmp",
+      "size": 204054,
+      "sha256": "ed4bc61b9a91a256023e35f3f5dd8c3d17a0c46efdfd46db555e8f1251418b9d",
+      "archive": 0,
+      "member": "1"
+     },
+     {
+      "path": "{title}/Gokiro/Data/EyeColorMap.bmp",
+      "size": 204054,
+      "sha256": "60718f85c0d3c79dd2b1f9a32e0f39dfe5949f3d4dce28163fb655f4b6b3960b",
+      "archive": 0,
+      "member": "2"
+     },
+     {
+      "path": "{title}/Gokiro/Data/FaceMap.bmp",
+      "size": 204054,
+      "sha256": "1d9547ee9212fc590c77314001e04b4798e3c7b9caed4b789622d443b1959671",
+      "archive": 0,
+      "member": "3"
+     },
+     {
+      "path": "{title}/Gokiro/Data/HairColorMap.bmp",
+      "size": 204054,
+      "sha256": "4c82ab0befc51e11c67b9bf76beb74b1ae848c0a0475326396ace69e5dbf2e56",
+      "archive": 0,
+      "member": "4"
+     },
+     {
+      "path": "{title}/Gokiro/Data/HairMap.bmp",
+      "size": 204054,
+      "sha256": "5274d9074188378c756ed729d06e4ae32d9cd0de7cb6cf3202c93c8776f19528",
+      "archive": 0,
+      "member": "5"
+     },
+     {
+      "path": "{title}/Gokiro/Data/kanji_lst.txt",
+      "size": 14961,
+      "sha256": "755a177bc8202042abce22abe7f38c9558baf54e472393189024cfa98f64fc21",
+      "archive": 0,
+      "member": "6"
+     },
+     {
+      "path": "{title}/Guide/アニメーションID.txt",
+      "size": 3840,
+      "sha256": "f9bbca7b0f98dbb462af540efd8627ebdbcce6c5a6c82baf4aadcc80ac12ae4d",
+      "archive": 0,
+      "member": "7"
+     },
+     {
+      "path": "{title}/Guide/エモートID.txt",
+      "size": 979,
+      "sha256": "839d2997cd2c5046cc15abd1350d45d5562dade76933bf4118605519faa68875",
+      "archive": 0,
+      "member": "8"
+     },
+     {
+      "path": "{title}/Guide/サウンドID.txt",
+      "size": 11709,
+      "sha256": "ce10fbff84b6eba3001966c396cfa2df3de0b35cd9aee1bf4ba35c872b76a481",
+      "archive": 0,
+      "member": "9"
+     },
+     {
+      "path": "{title}/Guide/スネークID.txt",
+      "size": 10968,
+      "sha256": "a1c75f95b20cfabf9d2d9a9870f696b258de781184983c83fd754714560cea1b",
+      "archive": 0,
+      "member": "10"
+     },
+     {
+      "path": "{title}/Guide/パーティクルID.txt",
+      "size": 580,
+      "sha256": "e465367978ab130f61fba6c107f3b5e5994b01945363b2ba8e29f6db7d546ee5",
+      "archive": 0,
+      "member": "11"
+     },
+     {
+      "path": "{title}/Guide/リージョンID.txt",
+      "size": 2399,
+      "sha256": "fce8280b1646359ad86c9c9217b958315a657aed445b06dfa96ec0bb4bccbfae",
+      "archive": 0,
+      "member": "12"
+     }
+    ]
+   },
+   {
+    "version": "2.4.1",
+    "date": "2022-03-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Gokiro_JPN.3gx",
+      "size": 799652,
+      "sha256": "32999e221e78e0ad2afd3df6289ea102d0d6bcaa6ad94c766673ee96df0400c0",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-32999e221e78e0ad.3gx"
+     },
+     {
+      "path": "{title}/Guide/Animation_IDs.txt",
+      "size": 4071,
+      "sha256": "7c6eb071d238ba5028b5c9692028bf1868ec8c88b47998e0657aa0d1ea4cf57f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-7c6eb071d238ba50.txt"
+     },
+     {
+      "path": "{title}/Guide/Emotion_IDs.txt",
+      "size": 1052,
+      "sha256": "470de7f21f287c55328c537140f3676a6d7b1b4130599e94af09016d6e435f99",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-470de7f21f287c55.txt"
+     },
+     {
+      "path": "{title}/Guide/Particle_IDs.txt",
+      "size": 2312,
+      "sha256": "f806e65733cd27423c36e2904ad8a6db2e5c35b13d9f67193efa483b7a4e8b5f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-f806e65733cd2742.txt"
+     },
+     {
+      "path": "{title}/Guide/Region_IDs.txt",
+      "size": 2694,
+      "sha256": "17674d83f03c1557b647fcc39385f994ebd455f905c087d254b1f5e688280c85",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-17674d83f03c1557.txt"
+     },
+     {
+      "path": "{title}/Guide/Snake_IDs.txt",
+      "size": 1683,
+      "sha256": "cb756c36bad38e4d8a7819bc2efb965ccfd8903061329805207d3850d7ffe342",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-cb756c36bad38e4d.txt"
+     },
+     {
+      "path": "{title}/Guide/Sound_IDs.txt",
+      "size": 19713,
+      "sha256": "c0c6c996b7e7b18678ccd8fbec25fd760c4c76a9676bc3ee4662f05e3c0b336b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gokiro-amiibo-c0c6c996b7e7b186.txt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "acnl-plusplus",
+  "name": "ACNL++",
+  "reading": "ギンギンギラ gingingila acnl plus",
+  "author": "gingingila",
+  "date": "2024-05-29",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/3061",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "1.2.1 beta2",
+    "date": "2024-05-29",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/ACNL++.3gx",
+      "size": 600664,
+      "sha256": "44e6a16c9baa75fc190ac22aabca8e08cc502128bce662e96464ee82764e4a36",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/acnl-plusplus-44e6a16c9baa75fc.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.1.6",
+    "date": "2024-04-29",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/ACNL++.3gx",
+      "size": 582360,
+      "sha256": "02251903a3bd553cce9161892948f4366aeec3a251ffe1cf0053dcd054f26401",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/acnl-plusplus-02251903a3bd553c.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gilaion",
+  "name": "Gilaion",
+  "reading": "ギンギンギラ ぎらいおん gingingila gilaion",
+  "author": "gingingila",
+  "date": "2024-03-15",
+  "description": "Cheats for Animal Crossing: New Leaf that can be used without pausing the game. L + Right opens the menu.",
+  "source": "https://ux.getuploader.com/242372913700/download/3046",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "ゲームを止めずに使える、とびだせ どうぶつの森のプラグイン。L + 十字キー右でメニューを開きます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "1.3.2 beta",
+    "date": "2024-03-15",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/Gilaion.3gx",
+      "size": 762798,
+      "sha256": "5b8b6ce1af942ef340f5c87e19241a82aa941cffa2fecd09d65f09a498fa212d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gilaion-5b8b6ce1af942ef3.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yuta-window",
+  "name": "window (Yuta)",
+  "reading": "ゆうた うぃんどう yuta window",
+  "author": "Yuta",
+  "date": "2024-03-26",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/76",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "Includes a feature that sends messages to a Discord server.",
+  "ja": {
+   "name": "window(ゆうた)",
+   "author": "ゆうた",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "caution": "Discord にメッセージを送る機能が入っています。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2024-03-26",
+    "date": "2024-03-26",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/window.3gx",
+      "size": 841223,
+      "sha256": "b2b6a3026f9e8986182adf7af40a93eea90feb33964722ba44f3c0efb0214014",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/yuta-window-b2b6a3026f9e8986.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2024-03-23",
+    "date": "2024-03-23",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/window.3gx",
+      "size": 801773,
+      "sha256": "877e32108aaa3c9f8f13f3b2729c4fc5525150cfe624982473fb2fd9bcfa5a35",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/yuta-window-877e32108aaa3c9f.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "airulu",
+  "name": "ACNL Airulu",
+  "reading": "ゆうた あいるぅ アイルー yuta airulu",
+  "author": "Yuta",
+  "date": "2024-04-29",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/3055",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "Can send messages to Discord, show the Wi-Fi password, and replace itself with a file from an outside website.",
+  "ja": {
+   "name": "ACNLアイルぅ",
+   "author": "ゆうた",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "caution": "Discord への送信、Wi-Fi のパスワードの表示、外部のサイトから 3gx をダウンロードして入れ替える機能が入っています。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2024-04-29",
+    "date": "2024-04-29",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/ACNLAirulu.3gx",
+      "size": 1776088,
+      "sha256": "90859fd15d59159b5d3f7d7398724c6f8a49a59d9160581ac9c09856800a1c04",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/airulu-90859fd15d59159b.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2024-04-27",
+    "date": "2024-04-27",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/ACNLAirulu.3gx",
+      "size": 1773840,
+      "sha256": "beae59dea0561d3f2db4b0efc68a22f366c9068c0fed226e67c461e21fd42261",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/airulu-beae59dea0561d3f.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2024-04-05",
+    "date": "2024-04-05",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/ACNLAirulu.3gx",
+      "size": 655692,
+      "sha256": "c451a66184ca7accfff148fe291fd7646002a239233ef9d56b6567a6a98f6f03",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/airulu-c451a66184ca7acc.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kitune-animalpad",
+  "name": "AnimalPad (KitunePlugin)",
+  "reading": "きつね アニマルパッド kitsune kitune animalpad",
+  "author": "Yuta",
+  "date": "2024-05-17",
+  "description": "Cheats for Animal Crossing: New Leaf. START opens AnimalPad, and R + Y opens the OSD menu.",
+  "source": "https://ux.getuploader.com/242372913700/download/3058",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "ゆうた",
+   "description": "とびだせ どうぶつの森のプラグイン。START で AnimalPad、R + Y で OSD メニューを開きます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2024-05-17",
+    "date": "2024-05-17",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/AnimalPad.3gx",
+      "size": 1296092,
+      "sha256": "591007cb12b7263f952b1d3e5e5babe4668a75988ca49028b929091fc633d871",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/kitune-animalpad-591007cb12b7263f.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shiyyu",
+  "name": "Shiyyu",
+  "reading": "しゆう 時憂 shiyyu",
+  "author": "Shiyyu",
+  "date": "2023-01-01",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2999",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "時 憂",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00"
+  ],
+  "versions": [
+   {
+    "version": "1.2.8",
+    "date": "2023-01-01",
+    "format": 1,
+    "archives": [
+     {
+      "size": 878909,
+      "sha256": "89f0d139f83ef2604937b4d098f9f70d06f4f743808a31583165416ad59f33e9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shiyyu-89f0d139f83ef260.zip"
+     }
+    ],
+    "files": [
+     {
+      "path": "{title}/Shiyyu.3gx",
+      "size": 873408,
+      "sha256": "4052777ec81e0338b31292cfe299df8b8d5301e61bfc5a1d6a653453bb6c4b93",
+      "archive": 0,
+      "member": "0"
+     },
+     {
+      "path": "{title}/Guide/AnimID.txt",
+      "size": 4071,
+      "sha256": "7c6eb071d238ba5028b5c9692028bf1868ec8c88b47998e0657aa0d1ea4cf57f",
+      "archive": 0,
+      "member": "1"
+     },
+     {
+      "path": "{title}/Guide/EffectID.txt",
+      "size": 2312,
+      "sha256": "f806e65733cd27423c36e2904ad8a6db2e5c35b13d9f67193efa483b7a4e8b5f",
+      "archive": 0,
+      "member": "2"
+     },
+     {
+      "path": "{title}/Guide/Emotion.txt",
+      "size": 1052,
+      "sha256": "470de7f21f287c55328c537140f3676a6d7b1b4130599e94af09016d6e435f99",
+      "archive": 0,
+      "member": "3"
+     },
+     {
+      "path": "{title}/Guide/RegionID.txt",
+      "size": 12806,
+      "sha256": "b0b9b2cd57bbaa73618d0e02c8365298aecdd35cb6497b748e0982480403f3b3",
+      "archive": 0,
+      "member": "4"
+     },
+     {
+      "path": "{title}/Guide/SnakeID.txt",
+      "size": 1683,
+      "sha256": "cb756c36bad38e4d8a7819bc2efb965ccfd8903061329805207d3850d7ffe342",
+      "archive": 0,
+      "member": "5"
+     },
+     {
+      "path": "{title}/Guide/SoundID.txt",
+      "size": 19713,
+      "sha256": "c0c6c996b7e7b18678ccd8fbec25fd760c4c76a9676bc3ee4662f05e3c0b336b",
+      "archive": 0,
+      "member": "6"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/Color.txt",
+      "size": 1049,
+      "sha256": "828e93093564ab095dc3e826fa0daffa9f0ba4eaef650402cb47ace570f6c624",
+      "archive": 0,
+      "member": "7"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player0.bin",
+      "size": 540,
+      "sha256": "12dbb2f79909b16129c8a14a390f276a28a70d82e9ff402b8830ba174b0a74eb",
+      "archive": 0,
+      "member": "8"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player1.bin",
+      "size": 540,
+      "sha256": "39b934068d1e76ac45e5d852057b1b98c71d1076da3bbf1c36c1761888a7bd00",
+      "archive": 0,
+      "member": "9"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player2.bin",
+      "size": 540,
+      "sha256": "8923a5ce6845c84fdb252ce42b80fd99224080990d9c4e7abbe0aad4f3067516",
+      "archive": 0,
+      "member": "10"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player3.bin",
+      "size": 540,
+      "sha256": "fa71c7ffc816796904a99975ac32048287ad401fbe963321499beecaaa8f5ff1",
+      "archive": 0,
+      "member": "11"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/AcreMap.bmp",
+      "size": 204054,
+      "sha256": "ed4bc61b9a91a256023e35f3f5dd8c3d17a0c46efdfd46db555e8f1251418b9d",
+      "archive": 0,
+      "member": "12"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/EyeColorMap.bmp",
+      "size": 204054,
+      "sha256": "60718f85c0d3c79dd2b1f9a32e0f39dfe5949f3d4dce28163fb655f4b6b3960b",
+      "archive": 0,
+      "member": "13"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/FaceMap.bmp",
+      "size": 204054,
+      "sha256": "1d9547ee9212fc590c77314001e04b4798e3c7b9caed4b789622d443b1959671",
+      "archive": 0,
+      "member": "14"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/HairColorMap.bmp",
+      "size": 204054,
+      "sha256": "4c82ab0befc51e11c67b9bf76beb74b1ae848c0a0475326396ace69e5dbf2e56",
+      "archive": 0,
+      "member": "15"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/HairMap.bmp",
+      "size": 204054,
+      "sha256": "5274d9074188378c756ed729d06e4ae32d9cd0de7cb6cf3202c93c8776f19528",
+      "archive": 0,
+      "member": "16"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 15670,
+      "sha256": "66ce83af40fe2e3df2c7f9dad52180b3ca88ecfd06c1ed14b692f7c8d060df28",
+      "archive": 0,
+      "member": "17"
+     }
+    ]
+   },
+   {
+    "version": "1.2.7",
+    "date": "2022-12-28",
+    "format": 1,
+    "archives": [
+     {
+      "size": 1111503,
+      "sha256": "111882b39c43cb0752bfdbd7e213bfc905c60f8672d182b1e98d23167004bada",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/shiyyu-111882b39c43cb07.zip"
+     }
+    ],
+    "files": [
+     {
+      "path": "{title}/Shiyyu.3gx",
+      "size": 895816,
+      "sha256": "499680f2fe1a249838f0a8f615f4480afa41a7f8f98caf05f573f5cf8f2b426c",
+      "archive": 0,
+      "member": "0"
+     },
+     {
+      "path": "{title}/Guide/AnimID.txt",
+      "size": 4071,
+      "sha256": "7c6eb071d238ba5028b5c9692028bf1868ec8c88b47998e0657aa0d1ea4cf57f",
+      "archive": 0,
+      "member": "1"
+     },
+     {
+      "path": "{title}/Guide/EffectID.txt",
+      "size": 2312,
+      "sha256": "f806e65733cd27423c36e2904ad8a6db2e5c35b13d9f67193efa483b7a4e8b5f",
+      "archive": 0,
+      "member": "2"
+     },
+     {
+      "path": "{title}/Guide/Emotion.txt",
+      "size": 1052,
+      "sha256": "470de7f21f287c55328c537140f3676a6d7b1b4130599e94af09016d6e435f99",
+      "archive": 0,
+      "member": "3"
+     },
+     {
+      "path": "{title}/Guide/RegionID.txt",
+      "size": 13442,
+      "sha256": "6221454b88c2a21b7b842589335c85d8f57530a8e86dbc47aa78ed667248025a",
+      "archive": 0,
+      "member": "4"
+     },
+     {
+      "path": "{title}/Guide/SnakeID.txt",
+      "size": 1683,
+      "sha256": "cb756c36bad38e4d8a7819bc2efb965ccfd8903061329805207d3850d7ffe342",
+      "archive": 0,
+      "member": "5"
+     },
+     {
+      "path": "{title}/Guide/SoundID.txt",
+      "size": 19713,
+      "sha256": "c0c6c996b7e7b18678ccd8fbec25fd760c4c76a9676bc3ee4662f05e3c0b336b",
+      "archive": 0,
+      "member": "6"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre0.bin",
+      "size": 16384,
+      "sha256": "3fb7150e5b8dbbcbcc78307b241759f25eadf85f149952786a3d8b505a680e92",
+      "archive": 0,
+      "member": "7"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1.bin",
+      "size": 16384,
+      "sha256": "3fb7150e5b8dbbcbcc78307b241759f25eadf85f149952786a3d8b505a680e92",
+      "archive": 0,
+      "member": "8"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre10.bin",
+      "size": 16384,
+      "sha256": "bfc17ea1e405707043b335e1896df976b9feb030d76f22c05c63f174d4970244",
+      "archive": 0,
+      "member": "9"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre11.bin",
+      "size": 16384,
+      "sha256": "69736b89c38b70938a477355d092dae1c80e10d623cdd4da08459c7c6ff1c3fb",
+      "archive": 0,
+      "member": "10"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre12.bin",
+      "size": 16384,
+      "sha256": "099e3bbcb058a3c0e27ac41603d5174a69c4fceb65364fa13212dc1ca190c1bb",
+      "archive": 0,
+      "member": "11"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre13.bin",
+      "size": 16384,
+      "sha256": "56373ef5a28587caad39d89c5cee2a6703d234e9678ac70c75c50616394bfefd",
+      "archive": 0,
+      "member": "12"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre14.bin",
+      "size": 16384,
+      "sha256": "2e38d0fcb5a1108a570ad998a187b16470d6b859b5da17fd7f08eb7050d12086",
+      "archive": 0,
+      "member": "13"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre15.bin",
+      "size": 16384,
+      "sha256": "b7e2ff26de6aa8cf447ed1483e564bbe8e18120731cb86d4f34d7359e3732832",
+      "archive": 0,
+      "member": "14"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre16.bin",
+      "size": 16384,
+      "sha256": "e6fc091de3fd05fc567c87e9ef901bc192e2dfdfce59172c937f890eb8651b66",
+      "archive": 0,
+      "member": "15"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre17.bin",
+      "size": 16384,
+      "sha256": "00224bf507338181e1f306b0f6177931cb45c1bb338de313afe779ce8ee3ff86",
+      "archive": 0,
+      "member": "16"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre18.bin",
+      "size": 16384,
+      "sha256": "549c8159b9305dad3d4aaf4053a32f2f0f7efeec7b76dee4f81075d13a580097",
+      "archive": 0,
+      "member": "17"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre19.bin",
+      "size": 16384,
+      "sha256": "cbe4e4364019ca99a81701cd655b88f2aa426312c82fdca5843e081f102af976",
+      "archive": 0,
+      "member": "18"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1A.bin",
+      "size": 16384,
+      "sha256": "0a4d294b5514c115cfcfdb2630e2bcf4009a1aed3af384f6dd0a42d230fae062",
+      "archive": 0,
+      "member": "19"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1B.bin",
+      "size": 16384,
+      "sha256": "943d783cde08a2649c3d1a948c050db248cc282c0f10e0b4efe4615f657cf98c",
+      "archive": 0,
+      "member": "20"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1C.bin",
+      "size": 16384,
+      "sha256": "97ca8369cd417f9fff2288796430da2b081342a69fea94c8cad224028954489d",
+      "archive": 0,
+      "member": "21"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1D.bin",
+      "size": 16384,
+      "sha256": "adfaec2cbbfc120103f33d47ba39a3c5505c89568a1a2d2b29a3705e16db4966",
+      "archive": 0,
+      "member": "22"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1E.bin",
+      "size": 16384,
+      "sha256": "7ef2af4677c02420ec9847a6cf288876a8fbcf26804c1a3882f9f455b74a03ee",
+      "archive": 0,
+      "member": "23"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre1F.bin",
+      "size": 16384,
+      "sha256": "49d54b31ebac837a2dc12b1578e2236524077c88237d8ff6c33f449e86ba3ab1",
+      "archive": 0,
+      "member": "24"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2.bin",
+      "size": 16384,
+      "sha256": "3fb7150e5b8dbbcbcc78307b241759f25eadf85f149952786a3d8b505a680e92",
+      "archive": 0,
+      "member": "25"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre20.bin",
+      "size": 16384,
+      "sha256": "75f62bb3ee313a21470733d94bd36c0c21014a89c0b9e41236367a55d7ed3e41",
+      "archive": 0,
+      "member": "26"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre21.bin",
+      "size": 16384,
+      "sha256": "9d0b6a543732e04b2eb611e4f029796e4e3b72e15ec5cb4ff104dcade69d3186",
+      "archive": 0,
+      "member": "27"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre22.bin",
+      "size": 16384,
+      "sha256": "24c65fbf0abe7231be75afbb3f614149e6e4fcaf42e9cd11e29b2094835f17b3",
+      "archive": 0,
+      "member": "28"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre23.bin",
+      "size": 16384,
+      "sha256": "6e4dcec1768cc031039ba6fdc3e29da42d8ddb49d135812406622250b662c563",
+      "archive": 0,
+      "member": "29"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre24.bin",
+      "size": 16384,
+      "sha256": "fe72ab9f1734e2bd05603efeeff83f090ac738e878384068900c308944f3c203",
+      "archive": 0,
+      "member": "30"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre25.bin",
+      "size": 16384,
+      "sha256": "9633b5eef173370d54f7451970fa978c241d57628e5d0e83df6474bc114c2309",
+      "archive": 0,
+      "member": "31"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre26.bin",
+      "size": 16384,
+      "sha256": "73b831a2ca2240392fc0c9e410761eef65fcdf622768c1db0744865b3e91b299",
+      "archive": 0,
+      "member": "32"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre27.bin",
+      "size": 16384,
+      "sha256": "30a82aa0337ed013ecd4bae7508c3bfc1c668420d010edc9109a45e93183cc29",
+      "archive": 0,
+      "member": "33"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre28.bin",
+      "size": 16384,
+      "sha256": "8029e06f7c116b149f0e4bae14aa30ec804d5aae74f5f58220cb37826dee956c",
+      "archive": 0,
+      "member": "34"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre29.bin",
+      "size": 16384,
+      "sha256": "40af1bb80b008cf2150103d9192334bf1a63c46b2ea7cad20284ca7d4d4be483",
+      "archive": 0,
+      "member": "35"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2A.bin",
+      "size": 16384,
+      "sha256": "a9f67f354c90e3e16778e71838e4d10dbf846af62e44e701e66e52f39aee8dcd",
+      "archive": 0,
+      "member": "36"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2B.bin",
+      "size": 16384,
+      "sha256": "a2707c4537a708eb78a7a1aed32f138824926f17dc1c9f2c3d95c519d62b85b8",
+      "archive": 0,
+      "member": "37"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2C.bin",
+      "size": 16384,
+      "sha256": "1384535a097298b952e6468dd49aa0a44edf9072610b600443776eb66877e3d6",
+      "archive": 0,
+      "member": "38"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2D.bin",
+      "size": 16384,
+      "sha256": "9c725542a9d73de85d4014e6ceb5156d36d2a61cbd55fc16ba378844e37e7de3",
+      "archive": 0,
+      "member": "39"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2E.bin",
+      "size": 16384,
+      "sha256": "092db2bf85ea96b50961d97681aaf0399677351cc3d6ac3aa0b5db6ff282537f",
+      "archive": 0,
+      "member": "40"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre2F.bin",
+      "size": 16384,
+      "sha256": "3cf434b7bf80864d8a17d7de54518167453e59d3aed2f4695e0b4a2d2550128a",
+      "archive": 0,
+      "member": "41"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3.bin",
+      "size": 16384,
+      "sha256": "3eceadd8469d322216e9da62a3f02528e505f6d86a95197a364ef86aa17f78d5",
+      "archive": 0,
+      "member": "42"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre30.bin",
+      "size": 16384,
+      "sha256": "c9e1a28a424fb6c81e1986251744a0f73ba18e37d59aaf36c0055aeb6176e770",
+      "archive": 0,
+      "member": "43"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre31.bin",
+      "size": 16384,
+      "sha256": "188ede35d61c3fc65a7f8ff9f2971fdc07d907e79f022172a57eae242ae6f52b",
+      "archive": 0,
+      "member": "44"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre32.bin",
+      "size": 16384,
+      "sha256": "7f2d148d71b0f1eaec2de5a8291d06c29f5cafaafbb0205ba2572634836fc904",
+      "archive": 0,
+      "member": "45"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre33.bin",
+      "size": 16384,
+      "sha256": "e4e6766873e41c583c2cfe69506ae1ad21b954e30dfbc2e08739e21ee26100f9",
+      "archive": 0,
+      "member": "46"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre34.bin",
+      "size": 16384,
+      "sha256": "91938ed3f0d1b75cf333ba4ef2a52db65e5392466cb2cbd9280774bbe5094013",
+      "archive": 0,
+      "member": "47"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre35.bin",
+      "size": 16384,
+      "sha256": "011ab4b27c4df7af65a24f1c9dd3f6430e3d5b1c5a5866ade96bf25597981c6a",
+      "archive": 0,
+      "member": "48"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre36.bin",
+      "size": 16384,
+      "sha256": "67ddf7884aae44010767802fecd57cc9420f6c4ad1dfe32a94ff83673bc67fdc",
+      "archive": 0,
+      "member": "49"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre37.bin",
+      "size": 16384,
+      "sha256": "efb9b269499badfc61e49e8b827255fc37482f30ea72303182dc30984096f102",
+      "archive": 0,
+      "member": "50"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre38.bin",
+      "size": 16384,
+      "sha256": "3c31e3277f6f0bf9a57f8540526a3b2b54bc81453371c362fa013a15e1d9d0d9",
+      "archive": 0,
+      "member": "51"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre39.bin",
+      "size": 16384,
+      "sha256": "e237268b5b727f120cb1b3f30e85c31277fd8b2cef94f68888a43137c7d24a3e",
+      "archive": 0,
+      "member": "52"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3A.bin",
+      "size": 16384,
+      "sha256": "73bf2dac72a5bfc0cc0f38972489fdcaa0d037b3d72e12177e511d30003fb36b",
+      "archive": 0,
+      "member": "53"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3B.bin",
+      "size": 16384,
+      "sha256": "168700cb7c422dcbc82a0d4740b3e506a8d5adb695db2fca197f1d2859d7c29b",
+      "archive": 0,
+      "member": "54"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3C.bin",
+      "size": 16384,
+      "sha256": "68bd9104a25232004801968fc73bf8d4668dc9dbb83fbd0d99b113c1b80b5e29",
+      "archive": 0,
+      "member": "55"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3D.bin",
+      "size": 16384,
+      "sha256": "b8631ee52ee1d495f5d88c98d918adab00d76c03393342499a2f28ba6b548279",
+      "archive": 0,
+      "member": "56"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3E.bin",
+      "size": 16384,
+      "sha256": "13da3e87cadf004f80a7d0cff52eeedbf0c583783981ab51c908efb13f493b15",
+      "archive": 0,
+      "member": "57"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre3F.bin",
+      "size": 16384,
+      "sha256": "a435096d24e00c08f5e94fc5e17903241c3d8222b79be3d6c537ba96148d1a0b",
+      "archive": 0,
+      "member": "58"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4.bin",
+      "size": 16384,
+      "sha256": "54648f7d34c8c77d5416b5ca799f8c5892bc6a0e791672b7ce7ed749b5293720",
+      "archive": 0,
+      "member": "59"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre40.bin",
+      "size": 16384,
+      "sha256": "20021d1a8a3d04f74606d2e64ab667bafcce738852cacd980f08effa2621837c",
+      "archive": 0,
+      "member": "60"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre41.bin",
+      "size": 16384,
+      "sha256": "d6d09671f291d4b704daed598582d2023d9b3b4c7c3f67f4ac7cabb91e463ae6",
+      "archive": 0,
+      "member": "61"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre42.bin",
+      "size": 16384,
+      "sha256": "0a54b44f49b3242316c60a6c5f9c2252ff3cf2155475b08be13551f4a5111820",
+      "archive": 0,
+      "member": "62"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre43.bin",
+      "size": 16384,
+      "sha256": "9e840a596090f28c4656ff0aef9731907be488740897d6519af2ce4169a68bb0",
+      "archive": 0,
+      "member": "63"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre44.bin",
+      "size": 16384,
+      "sha256": "1c65d13d8840e5482b47489e2ee464421a961b2a37428531150280010b92b730",
+      "archive": 0,
+      "member": "64"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre45.bin",
+      "size": 16384,
+      "sha256": "6fd9df5bee1a0307cf596aa51f15294e4b1d56ef5d3d91b7a7ccac6cc6fdbe4a",
+      "archive": 0,
+      "member": "65"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre46.bin",
+      "size": 16384,
+      "sha256": "c79acada72640c224c8c311d73622c3b639138d2bbde7d260fb519ccb1a577b2",
+      "archive": 0,
+      "member": "66"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre47.bin",
+      "size": 16384,
+      "sha256": "1fe7e68f0d5af5e0a6f714a4bbde02c282170da4d9f30fa801f223588e03aae5",
+      "archive": 0,
+      "member": "67"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre48.bin",
+      "size": 16384,
+      "sha256": "bfd8e6f8221ecd4724ea7f61462d328cbdf1f8b04c92d69fdd17622f5b94e06f",
+      "archive": 0,
+      "member": "68"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre49.bin",
+      "size": 16384,
+      "sha256": "41efe0b3e7ca91b423bc3b55f2222ac456942af5cd3fb88d86b8a8f09e17179e",
+      "archive": 0,
+      "member": "69"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4A.bin",
+      "size": 16384,
+      "sha256": "bbd0444a75b4e9ccff4005937aadc83e41659b9bbd0085750007dc74dc838a4a",
+      "archive": 0,
+      "member": "70"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4B.bin",
+      "size": 16384,
+      "sha256": "37d7ba6da90ae15916a3431925237f0f80c84a5c0054fa8921aa20eca2688197",
+      "archive": 0,
+      "member": "71"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4C.bin",
+      "size": 16384,
+      "sha256": "659f5a8d7bdf3080948c0cf2a24b40486d8385b8bd09ff9f18abdec2c5df7172",
+      "archive": 0,
+      "member": "72"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4D.bin",
+      "size": 16384,
+      "sha256": "ccc458a23a8d01f58e7c8504cb58ea5edf797a57508778fb4bceb4d00e62981a",
+      "archive": 0,
+      "member": "73"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4E.bin",
+      "size": 16384,
+      "sha256": "7ea526bbdee0f47b0d0c2beb441887728dc80fd53b8f16caacba2c3ed47c8a04",
+      "archive": 0,
+      "member": "74"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre4F.bin",
+      "size": 16384,
+      "sha256": "bd5b95dae608591505e46a86dae6459cda056711a2628e51caa99468a564e8e9",
+      "archive": 0,
+      "member": "75"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5.bin",
+      "size": 16384,
+      "sha256": "05042f8fece61de5b83a7c554e238a5db02eeede08a87c6741f4a94bf17a9997",
+      "archive": 0,
+      "member": "76"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre50.bin",
+      "size": 16384,
+      "sha256": "16c22777661abca61fccd696dab900ebae3282383b006243f97e90bfd000946b",
+      "archive": 0,
+      "member": "77"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre51.bin",
+      "size": 16384,
+      "sha256": "e38044a83924c0f490b3069d606f684d6b6dfae382a0452d590fe199a9b222d3",
+      "archive": 0,
+      "member": "78"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre52.bin",
+      "size": 16384,
+      "sha256": "fe1c087273a572d48d0b362df5936ca60a842b1b05088d10a2ad87b5b59347b6",
+      "archive": 0,
+      "member": "79"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre53.bin",
+      "size": 16384,
+      "sha256": "26e646360fcda6d52c05488f1fd436b2f8823fa7d2b2b8da98940e92531d1da9",
+      "archive": 0,
+      "member": "80"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre54.bin",
+      "size": 16384,
+      "sha256": "f8e2b4cd11866e511b5dfd89145dad846ddaccb0b46203505b5efd9efe9dfc19",
+      "archive": 0,
+      "member": "81"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre55.bin",
+      "size": 16384,
+      "sha256": "6e352704190a5bf8eded9dc10c165e687ce7fa30e509795aa4e8e98cec3e69e0",
+      "archive": 0,
+      "member": "82"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre56.bin",
+      "size": 16384,
+      "sha256": "68f6629682968b865d041f5b01077f00f8d320ca5512f76bfbe5ed23f6a391e9",
+      "archive": 0,
+      "member": "83"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre57.bin",
+      "size": 16384,
+      "sha256": "86e276e5aea4884890199f4d02eea754d52ec114af76a98a7f5d574430a4e533",
+      "archive": 0,
+      "member": "84"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre58.bin",
+      "size": 16384,
+      "sha256": "43b5afec13eb5b8e9c8462d60bb65f9db6df1ff25118f4a7395def0ce235efd1",
+      "archive": 0,
+      "member": "85"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre59.bin",
+      "size": 16384,
+      "sha256": "208afe326d889565329bfe63442fa2e393edbb1a13f7d6c05446a6d6efcbebea",
+      "archive": 0,
+      "member": "86"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5A.bin",
+      "size": 16384,
+      "sha256": "edd2b9385ed38cc9926af2f041c0e5d6a1f568368542d5e264bc44acaec02a7a",
+      "archive": 0,
+      "member": "87"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5B.bin",
+      "size": 16384,
+      "sha256": "c534384d07185119be4f1a49b907d30003aa15b467db0ad2ef1f067ccbef3287",
+      "archive": 0,
+      "member": "88"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5C.bin",
+      "size": 16384,
+      "sha256": "85ab5e926ecbf0ac6fcf546a18502e0be420d1caf501d5eb71a219dad9470155",
+      "archive": 0,
+      "member": "89"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5D.bin",
+      "size": 16384,
+      "sha256": "43425195f94e5554767d9c7e6f2b27d984e059584316ff91b10d44077c6adb80",
+      "archive": 0,
+      "member": "90"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5E.bin",
+      "size": 16384,
+      "sha256": "384cebdefe888437d8ef3705c7eca9bf5cce5ca20c76ed22f1fd4fceb62b3e18",
+      "archive": 0,
+      "member": "91"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre5F.bin",
+      "size": 16384,
+      "sha256": "77a78e776150e70dc1e1649c45d9e3fb6f9f6391b4a26d99f07f4d05860911d4",
+      "archive": 0,
+      "member": "92"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6.bin",
+      "size": 16384,
+      "sha256": "3fb7150e5b8dbbcbcc78307b241759f25eadf85f149952786a3d8b505a680e92",
+      "archive": 0,
+      "member": "93"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre60.bin",
+      "size": 16384,
+      "sha256": "fa2bd29fa6bd37d5a905ed3297474a22182663ffab5b92d5556e5907c3571448",
+      "archive": 0,
+      "member": "94"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre61.bin",
+      "size": 16384,
+      "sha256": "fd78e55518ea2b73e9b76fdd99cebf0236b8680909005e6e4060adb2da460554",
+      "archive": 0,
+      "member": "95"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre62.bin",
+      "size": 16384,
+      "sha256": "35ce9a6237cbab8f7ac2e7f5dced57f48012bce95cb4fc4dc4f6284ec4dffcce",
+      "archive": 0,
+      "member": "96"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre63.bin",
+      "size": 16384,
+      "sha256": "41b88e4c1e4d76b3a56c63ae2dd8024720a6d54007796ee0d6b22d0f772dc736",
+      "archive": 0,
+      "member": "97"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre64.bin",
+      "size": 16384,
+      "sha256": "84ad56eb7515d71547dcd4ef7232093e4bd865baf953d8908a55e26637d8bd13",
+      "archive": 0,
+      "member": "98"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre65.bin",
+      "size": 16384,
+      "sha256": "c4b7f6b2fb857c3aeddb401ac0a93f865e8169b837d393fdee4f56655f76fd42",
+      "archive": 0,
+      "member": "99"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre66.bin",
+      "size": 16384,
+      "sha256": "70ef3a91e7a30b6513235e04a07909910b3384089d7b74ae2ab52084f28748a2",
+      "archive": 0,
+      "member": "100"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre67.bin",
+      "size": 16384,
+      "sha256": "ac2f7c42522fc3364cdff1410afe8e9e3288b6bfadda9123479e2d9e1944ba3c",
+      "archive": 0,
+      "member": "101"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre68.bin",
+      "size": 16384,
+      "sha256": "b35793eba122a7671e0feb4324a4ff6e58037dbde6a3584797dc2e9da7ed7e7c",
+      "archive": 0,
+      "member": "102"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre69.bin",
+      "size": 16384,
+      "sha256": "07c853f4d2c298dce77d0fadd9b156783098f5f5929acd53e9c47cf38516692d",
+      "archive": 0,
+      "member": "103"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6A.bin",
+      "size": 16384,
+      "sha256": "da88c98a7488ad5fa82c0e18e947bbd16ccae2eab87df29b11c93d8d70c5ef04",
+      "archive": 0,
+      "member": "104"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6B.bin",
+      "size": 16384,
+      "sha256": "6c1eacba2951d9a64569853bff6c1c3fe7237ad4185425c9f0cdc8b423a41c72",
+      "archive": 0,
+      "member": "105"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6C.bin",
+      "size": 16384,
+      "sha256": "1056d00c50d36208bf1b9f31b5d5a609f0a0de373878c4773a68dc98280da5a1",
+      "archive": 0,
+      "member": "106"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6D.bin",
+      "size": 16384,
+      "sha256": "5c6b9f3ffe871ae2e7d9959bd5c06542b58f8a81e82c6669dcf965f1cfe94b57",
+      "archive": 0,
+      "member": "107"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6E.bin",
+      "size": 16384,
+      "sha256": "b42bb87b87ab87c28442b2d7a47bd6227711aa55b698b0a00d2b8774539a5961",
+      "archive": 0,
+      "member": "108"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre6F.bin",
+      "size": 16384,
+      "sha256": "05ade783cb2bdf4aabe96de4f70f1777fc80bfab5c2fc47aea0f66d8556b52e3",
+      "archive": 0,
+      "member": "109"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7.bin",
+      "size": 16384,
+      "sha256": "f2ed5c0e6470c322ba0809ec0d1db32771642c51424da81e14afdb1942feed5e",
+      "archive": 0,
+      "member": "110"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre70.bin",
+      "size": 16384,
+      "sha256": "a88b0c33a521efca1477e9b97a06a6c9a66c702d62298ea7f27dea55694f0abf",
+      "archive": 0,
+      "member": "111"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre71.bin",
+      "size": 16384,
+      "sha256": "be32592a1cb4ef24ddba80cbdb2862aa537e8a7a46a3da0e89ea469f18379ec3",
+      "archive": 0,
+      "member": "112"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre72.bin",
+      "size": 16384,
+      "sha256": "b4c4188487f6ff80a54ead1857010023e3412bf26ba71b290115be38114f0155",
+      "archive": 0,
+      "member": "113"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre73.bin",
+      "size": 16384,
+      "sha256": "9dbf5a33ca7d75b969fac0f2bc7e9da1aa34c313b3401edef44757c4c23bb39b",
+      "archive": 0,
+      "member": "114"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre74.bin",
+      "size": 16384,
+      "sha256": "75e38623ccd47e4d7f70bc57d242107caf902117b1fd5db64cda8959c9efb3ee",
+      "archive": 0,
+      "member": "115"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre75.bin",
+      "size": 16384,
+      "sha256": "0f3e462220b06cda6ccb7fc221ad89b4d326aeb5ebddfc0aefc24ff5893251f9",
+      "archive": 0,
+      "member": "116"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre76.bin",
+      "size": 16384,
+      "sha256": "3e1c7de671df792a908aa008f963d42b718081ab0ba2f7d2b2632420393cc69b",
+      "archive": 0,
+      "member": "117"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre77.bin",
+      "size": 16384,
+      "sha256": "08dd9752dab20083d38d43c568b56ee255e02b2d53b14d118c764ec7178af663",
+      "archive": 0,
+      "member": "118"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre78.bin",
+      "size": 16384,
+      "sha256": "25346f61afd1ac42f6f4d2bed454fcef07821b7aec0379de431764e68e9e9ac7",
+      "archive": 0,
+      "member": "119"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre79.bin",
+      "size": 16384,
+      "sha256": "ed35941664ae7e6e9b546e1dc5a5b725d508ebd45e2e3e57e4d5111a734c3637",
+      "archive": 0,
+      "member": "120"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7A.bin",
+      "size": 16384,
+      "sha256": "47f25e85afa814ea37b2b60a9f905c67503b084530d9064c59ef8e1ccc09ab6d",
+      "archive": 0,
+      "member": "121"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7B.bin",
+      "size": 16384,
+      "sha256": "79db4ccc2f25c77c20ba1e1e109b1b4560883562b8e81f5f2d52337beb005b3e",
+      "archive": 0,
+      "member": "122"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7C.bin",
+      "size": 16384,
+      "sha256": "05a8a6d66350bb0d38a91f43d266bfbcd6f814638fb4074627ce150a489dccad",
+      "archive": 0,
+      "member": "123"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7D.bin",
+      "size": 16384,
+      "sha256": "0a3f2836f2b4f9e2e6f18edb684a36c3a0c8a42a621e0ab7071c9f8221a7c123",
+      "archive": 0,
+      "member": "124"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7E.bin",
+      "size": 16384,
+      "sha256": "23dbeaae482dca38d3af33ab648064e022cb350421dafdc58d2d168998505df2",
+      "archive": 0,
+      "member": "125"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre7F.bin",
+      "size": 16384,
+      "sha256": "324be1b8978c31d5aa84e60a11069a2cc246af9d01b4a8c05837aaa58a2638dc",
+      "archive": 0,
+      "member": "126"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8.bin",
+      "size": 16384,
+      "sha256": "17f3a20434e720b81686f27728adc6f73c512eadc8c4b4d1630b6c9b25b89f94",
+      "archive": 0,
+      "member": "127"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre80.bin",
+      "size": 16384,
+      "sha256": "a4de41bff57bbcaea9d1d8e691883be239c54d2d12c2072c163142cca18feb91",
+      "archive": 0,
+      "member": "128"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre81.bin",
+      "size": 16384,
+      "sha256": "9dcac29d8d4e305c3e82fd911a0b14fccb5b420195aabbb6efa8e58c3f8fe5b3",
+      "archive": 0,
+      "member": "129"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre82.bin",
+      "size": 16384,
+      "sha256": "579e5e8a05c86e501c8b75b223e04bb85703c92d6c6504451183f42cbb1fe4d3",
+      "archive": 0,
+      "member": "130"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre83.bin",
+      "size": 16384,
+      "sha256": "edc2186dce855998a553a6c5d9ecb414a18313be619b81a066d199228302a54d",
+      "archive": 0,
+      "member": "131"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre84.bin",
+      "size": 16384,
+      "sha256": "5d6536ea4533767d0252c775948c913dc64f927a93d695ae9318f8e3445e06cc",
+      "archive": 0,
+      "member": "132"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre85.bin",
+      "size": 16384,
+      "sha256": "c1f9543b2a7f4c69a96d45f875621db2d0d696fefc189af33397bafce6e34b5f",
+      "archive": 0,
+      "member": "133"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre86.bin",
+      "size": 16384,
+      "sha256": "fae753aef1f484a9bd276aa6efe73ab6ac99d0e4cbce049e2197c68db8eda386",
+      "archive": 0,
+      "member": "134"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre87.bin",
+      "size": 16384,
+      "sha256": "97919fb855beeddd96573c8d7599ed59f4946fd54166671e04c88da048434d94",
+      "archive": 0,
+      "member": "135"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre88.bin",
+      "size": 16384,
+      "sha256": "866c1b9a3abd9c4b0dd4d7db7787b16d902f6b2e29180635198e952bbc92f102",
+      "archive": 0,
+      "member": "136"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre89.bin",
+      "size": 16384,
+      "sha256": "803256d0cbf34cee4a387b9a4ede09964da679678fd4d91ae770b10b8a13fa36",
+      "archive": 0,
+      "member": "137"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8A.bin",
+      "size": 16384,
+      "sha256": "ffab9ccac87520bae55532d9063f2570348cde2828d141c46453f2e40bd05c28",
+      "archive": 0,
+      "member": "138"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8B.bin",
+      "size": 16384,
+      "sha256": "ab2471bc00483cf23ff38205eb46afff31ff079383bea3797b27e2e7b936abd1",
+      "archive": 0,
+      "member": "139"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8C.bin",
+      "size": 16384,
+      "sha256": "07540fc0bfc7c15479ac65f024e9c34d92112f13afbc119d5007f98a50908e52",
+      "archive": 0,
+      "member": "140"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8D.bin",
+      "size": 16384,
+      "sha256": "690f0312a40e7a01d145032cbb4064a876c04f80cbb9ab8d7eb202d1dcc14c48",
+      "archive": 0,
+      "member": "141"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8E.bin",
+      "size": 16384,
+      "sha256": "90d5fd587b7c095643f04df401efaa09e5d16bd234a5e04b4ce40ffb6791f968",
+      "archive": 0,
+      "member": "142"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre8F.bin",
+      "size": 16384,
+      "sha256": "24607f4e9d43ecb0cf05b754be6f775e886cf026f6b7a96d3244161a1fc080a4",
+      "archive": 0,
+      "member": "143"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9.bin",
+      "size": 16384,
+      "sha256": "1b27f35da6c921691de2a0bb40374516261e920ccb4ecb97d3302716cd7c0c02",
+      "archive": 0,
+      "member": "144"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre90.bin",
+      "size": 16384,
+      "sha256": "4f8e013138aaf7ec79d1baa8c449946b888972ec7026d13b6e6f5a19bb0b5c5a",
+      "archive": 0,
+      "member": "145"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre91.bin",
+      "size": 16384,
+      "sha256": "a09db73761fc0525f1ec20007136432024052c69247e58bef1d8613d65d45d5f",
+      "archive": 0,
+      "member": "146"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre92.bin",
+      "size": 16384,
+      "sha256": "ebba2b6ecf972d7e2e8f6c74176c15451122a74d9639065e112f8682ec3433d0",
+      "archive": 0,
+      "member": "147"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre93.bin",
+      "size": 16384,
+      "sha256": "96c6053e0d29a3875dc8140854511111d2368fe8250a41aadc4cf6dc69e231cb",
+      "archive": 0,
+      "member": "148"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre94.bin",
+      "size": 16384,
+      "sha256": "3ee91b390953bc4f63c2ea44bcbf4945813fb92d8f181baba1d812c173c0fc79",
+      "archive": 0,
+      "member": "149"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre95.bin",
+      "size": 16384,
+      "sha256": "dd9fa79be99b278a551e25c1bc0ce73899e945d40a7d88793a520968c3794ac0",
+      "archive": 0,
+      "member": "150"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre96.bin",
+      "size": 16384,
+      "sha256": "52521ad58f78240009d5b3dee92a1f313e1b96c2453cd7c53870fce0378f6494",
+      "archive": 0,
+      "member": "151"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre97.bin",
+      "size": 16384,
+      "sha256": "ca00c47c12b5970d765ee1b34e67698eb6cd202c5cca4436fa5657d03d554406",
+      "archive": 0,
+      "member": "152"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre98.bin",
+      "size": 16384,
+      "sha256": "f6d73c4c5fbd6e5a3700544820bc82406d8a2aec85abae7d27918c4a3bc80474",
+      "archive": 0,
+      "member": "153"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre99.bin",
+      "size": 16384,
+      "sha256": "3eab8a4dfb1ca10f12cc0980c8b1bdd9ffb10b93ff0db2e141340604b07c928e",
+      "archive": 0,
+      "member": "154"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9A.bin",
+      "size": 16384,
+      "sha256": "18eae8ef8ad183e5f3cdaa6aaa56679a38628df6ea47b0ecaf4f9d0001b026a7",
+      "archive": 0,
+      "member": "155"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9B.bin",
+      "size": 16384,
+      "sha256": "fd617228cd161368ce0a23fcefe2c6735be406edd0364afb444afd867b05f248",
+      "archive": 0,
+      "member": "156"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9C.bin",
+      "size": 16384,
+      "sha256": "078aa49fc4e21f734ed3d3bdabcdb0bcc772d39b8428caa4b10a9f7e6c7d7523",
+      "archive": 0,
+      "member": "157"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9D.bin",
+      "size": 16384,
+      "sha256": "6464c45d482a088094caa96083f9ec24f532816b5aee804b444c4541f12d53d0",
+      "archive": 0,
+      "member": "158"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9E.bin",
+      "size": 10240,
+      "sha256": "d52a731a050c5c5c80de545959cbfbc75a869a6ea14bc223e9cccfd15f25bf7e",
+      "archive": 0,
+      "member": "159"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acre9F.bin",
+      "size": 10240,
+      "sha256": "a76d9331c14a361b11b3c113bc34e3297967ef301a68abfbd7a297f14b0f3b5e",
+      "archive": 0,
+      "member": "160"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA.bin",
+      "size": 16384,
+      "sha256": "247163a5b46899641014a1b464e221f02fdc621924aaab2a889f8650bee7c0de",
+      "archive": 0,
+      "member": "161"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA0.bin",
+      "size": 10240,
+      "sha256": "f79003bb2fd47af1045fd2a7518b96a35b735d945f8934e4e8c8e44d7ad95485",
+      "archive": 0,
+      "member": "162"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA1.bin",
+      "size": 10240,
+      "sha256": "07ff4b73abb3f64c8ace77c696ec9cae3d8e03b9e370fa3acd074ecb47139839",
+      "archive": 0,
+      "member": "163"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA2.bin",
+      "size": 10240,
+      "sha256": "a82d5648194d92ed929ac9944c7c1965378f6dcbf64835fc0d4bb76a2c8fa1c0",
+      "archive": 0,
+      "member": "164"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA3.bin",
+      "size": 10240,
+      "sha256": "9d4bf9ef03250f3b07991d7eba11630eff475a2282e9a79c98a95bf2a8466530",
+      "archive": 0,
+      "member": "165"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA4.bin",
+      "size": 16384,
+      "sha256": "e3feada7698722e591a7126ce1b3ea7b306e424442b2ca586d41a8f13030e28a",
+      "archive": 0,
+      "member": "166"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA5.bin",
+      "size": 16384,
+      "sha256": "237ac20d9568cbb60e4e7ff383f8efccc6ed2d4fd684f161a0909aa23b7ed497",
+      "archive": 0,
+      "member": "167"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA6.bin",
+      "size": 16384,
+      "sha256": "0b6441aa73cda788495b29bb55c49c2fbdea0044705fc00ccf2fbeb2e1055856",
+      "archive": 0,
+      "member": "168"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA7.bin",
+      "size": 16384,
+      "sha256": "898caeee59a83912a3fd2c62351290a73cd6a3d63d8932fe6bd2a1996a545ee7",
+      "archive": 0,
+      "member": "169"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA8.bin",
+      "size": 10240,
+      "sha256": "a98879da180c6588ff9d3ae2adbab4d76cb39aac02e494df33875ec00f7e3898",
+      "archive": 0,
+      "member": "170"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreA9.bin",
+      "size": 16384,
+      "sha256": "985ea9de063f5b16a2be6371643ad1e9c40a6780b9a261ed1f9bc327319f2e1d",
+      "archive": 0,
+      "member": "171"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreAA.bin",
+      "size": 16384,
+      "sha256": "aef3975ebf10d8ba7aa4682f3e40f92e30408bd496847c82747dea04bd0a0458",
+      "archive": 0,
+      "member": "172"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreAB.bin",
+      "size": 16384,
+      "sha256": "8c2893a54219f1983616fea4e05ab70e7259f65c6853b9aa5e65ec4a3a498014",
+      "archive": 0,
+      "member": "173"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreAC.bin",
+      "size": 16384,
+      "sha256": "70a1ff3afe43a7908b68702d1ef4d24bba3659bae26fc7c1124ef11c8e4f8b7c",
+      "archive": 0,
+      "member": "174"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreAD.bin",
+      "size": 16384,
+      "sha256": "32da54ba55525cab642f06fb2bc0a13617219e8ab1b29f30d561a419b927f23c",
+      "archive": 0,
+      "member": "175"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreAE.bin",
+      "size": 16384,
+      "sha256": "859bf7d019aaf128b5035b83381109951b4bf38a4fb873314b0a2e2ac296d2c0",
+      "archive": 0,
+      "member": "176"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreAF.bin",
+      "size": 16384,
+      "sha256": "3fe28d6adfe99bad914e2c77482961059cba357faf8f301a19315a1b3aa0ff07",
+      "archive": 0,
+      "member": "177"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB.bin",
+      "size": 16384,
+      "sha256": "17b9e6090221552625db3aae204f2e277f1f6c0198251653cc4a353aa4d17d95",
+      "archive": 0,
+      "member": "178"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB0.bin",
+      "size": 16384,
+      "sha256": "962637f78f77bb9900687eaa234c70eef4d3ec1cf8e04fc107f8a463471d1e64",
+      "archive": 0,
+      "member": "179"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB1.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "180"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB2.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "181"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB3.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "182"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB4.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "183"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB5.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "184"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB6.bin",
+      "size": 16384,
+      "sha256": "7b27c5933d0db9a8d3a12dd0bbf7a1184c8a00eb5ff66703a8220b17e3ad368e",
+      "archive": 0,
+      "member": "185"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB7.bin",
+      "size": 16384,
+      "sha256": "5d29dffc8694fbc2d49c4ce89bed2e9f809d336de0d8339e9fc23d2fb8bedb0f",
+      "archive": 0,
+      "member": "186"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB8.bin",
+      "size": 16384,
+      "sha256": "a1a4e6b650884692512d790bc0b13168efecf20e2ce7ad64f9cc6bfbbbb6270a",
+      "archive": 0,
+      "member": "187"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreB9.bin",
+      "size": 16384,
+      "sha256": "09e389c3d791e7dceac80da46f606ec6696765a990b0e0cd6ce96d14d1eee9b1",
+      "archive": 0,
+      "member": "188"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreBA.bin",
+      "size": 16384,
+      "sha256": "a52d52de33a65f36859a66cd4bb52ebb332d99824cf279d121b3763e4a903dba",
+      "archive": 0,
+      "member": "189"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreBB.bin",
+      "size": 16384,
+      "sha256": "dadaa5218c25593d2fdb24b6b3371701088024e399c2c6e15c713161f13920e2",
+      "archive": 0,
+      "member": "190"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreBC.bin",
+      "size": 16384,
+      "sha256": "1f738c2ffb3681b385765b14d9dbdac9003782d400deb7b8a2f76cc9e2ebae82",
+      "archive": 0,
+      "member": "191"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreBD.bin",
+      "size": 16384,
+      "sha256": "0c29bb3b00cc30ca74fb04f39bfe869ce6271b3b25ad70bb64061dc047bac722",
+      "archive": 0,
+      "member": "192"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreBE.bin",
+      "size": 16384,
+      "sha256": "1a23beeabc68df00745e12c85530e726d85464220c7fe01a99037523cce882cf",
+      "archive": 0,
+      "member": "193"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreBF.bin",
+      "size": 16384,
+      "sha256": "61bd8476e48d2c54a99e740c811d04ed90bb607ca7654baac3da6ae1281f0ab9",
+      "archive": 0,
+      "member": "194"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC.bin",
+      "size": 16384,
+      "sha256": "ceba1bbd262dd3429c81eab3c858f873f7c8711e4919da08d28493d1cee549f2",
+      "archive": 0,
+      "member": "195"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC0.bin",
+      "size": 16384,
+      "sha256": "bb3fa5935d159a492d2aabbe707f30f24e4bdeb8e06c4b4cf403a0f9536b6d49",
+      "archive": 0,
+      "member": "196"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC1.bin",
+      "size": 16384,
+      "sha256": "56b6238fc4ccf87bb50ab842e404ae3a345a31c5d31654eec814acb8dbf65261",
+      "archive": 0,
+      "member": "197"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC2.bin",
+      "size": 16384,
+      "sha256": "211958ed6bc43cf78a9f99abddf84b484e8a6f731e6372d55e3ba244296c0b67",
+      "archive": 0,
+      "member": "198"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC3.bin",
+      "size": 16384,
+      "sha256": "c3e565fe58d845e08553eabc3e1c9188139472fb9e8a35d86bbcbd39c455890a",
+      "archive": 0,
+      "member": "199"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC4.bin",
+      "size": 16384,
+      "sha256": "167b49e90ba76069d1a9e5454f6d8294addf601f5d28ba2dccf0fcefe63ce575",
+      "archive": 0,
+      "member": "200"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC5.bin",
+      "size": 16384,
+      "sha256": "628fc94ce91c072fe509baae7b214154fe850780e3e59d3b3466e8091acf2be7",
+      "archive": 0,
+      "member": "201"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC6.bin",
+      "size": 16384,
+      "sha256": "0c4716d488fae17511a8cd7602299f7c9b7a7922594676fb8bd4062c07d12172",
+      "archive": 0,
+      "member": "202"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC7.bin",
+      "size": 16384,
+      "sha256": "fe8361675314bab0eaacef515a1029ba97c1fe8a17fcebaf126ad6eb9ea70411",
+      "archive": 0,
+      "member": "203"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC8.bin",
+      "size": 16384,
+      "sha256": "94176e02db9f71844516298996c34aae132a0bf394aca682d90ebab80e4f404f",
+      "archive": 0,
+      "member": "204"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreC9.bin",
+      "size": 16384,
+      "sha256": "433dd9d13e13960a2f6c2c077061162a4021e292bc1f365c3f270cbbc9bec193",
+      "archive": 0,
+      "member": "205"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreCA.bin",
+      "size": 16384,
+      "sha256": "df8b3749d02dbf5228a56f1cf318d9e01da844788350d679151fcaea486be7c5",
+      "archive": 0,
+      "member": "206"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreCB.bin",
+      "size": 16384,
+      "sha256": "a3c66e91d08038bdb776ebd47cde61c165d65ef2bf4c0ce990139458c968210f",
+      "archive": 0,
+      "member": "207"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreCC.bin",
+      "size": 16384,
+      "sha256": "aeb13709945650c00546dde3c9e8a47adb4c0cff29d88f3be6d4ae5641cb36dc",
+      "archive": 0,
+      "member": "208"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreCD.bin",
+      "size": 16384,
+      "sha256": "236a759f61ae68759d8a39b4b904fc06f735c64aa14539d9e226598f8d1a4494",
+      "archive": 0,
+      "member": "209"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreCE.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "210"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreCF.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "211"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD.bin",
+      "size": 16384,
+      "sha256": "a4a0f9197e7e6572481615e9bc09404ded44c66f6879fc669b2e4a3ac2e3e037",
+      "archive": 0,
+      "member": "212"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD0.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "213"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD1.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "214"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD2.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "215"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD3.bin",
+      "size": 16384,
+      "sha256": "1e061f642b1a37121321561767e3d8ba2f174636d99f2dff306a3fc3d365c713",
+      "archive": 0,
+      "member": "216"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD4.bin",
+      "size": 16384,
+      "sha256": "f9795bd94524a0b9ba6d9caaec4f6c197aa0cc8ee3b8f27770dcdde6c9a42094",
+      "archive": 0,
+      "member": "217"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD5.bin",
+      "size": 16384,
+      "sha256": "c5c24f43b944a1af641c6ea597e958f4421b8e5d6a4467e8ba9c9e54b4572e30",
+      "archive": 0,
+      "member": "218"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreD6.bin",
+      "size": 16384,
+      "sha256": "fc644910f5ec39bbc57ceeef87029a06de2dc414c164b7df5289c7650da6887b",
+      "archive": 0,
+      "member": "219"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreE.bin",
+      "size": 16384,
+      "sha256": "2d11904369adf691ed7826e36deaa81bc5e06c7399e679841935a29f0878973b",
+      "archive": 0,
+      "member": "220"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/AcreImages/acreF.bin",
+      "size": 16384,
+      "sha256": "6707da3749e13078da6b970e39b7560a5af80c1dbebfff9b5188bebba1573fe9",
+      "archive": 0,
+      "member": "221"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/Color.txt",
+      "size": 1049,
+      "sha256": "3fb3c32a951ef8e0618a6bbeab2a18baee574bb17b7d28a023c7af00d5bf44af",
+      "archive": 0,
+      "member": "222"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player0.bin",
+      "size": 540,
+      "sha256": "12dbb2f79909b16129c8a14a390f276a28a70d82e9ff402b8830ba174b0a74eb",
+      "archive": 0,
+      "member": "223"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player1.bin",
+      "size": 540,
+      "sha256": "39b934068d1e76ac45e5d852057b1b98c71d1076da3bbf1c36c1761888a7bd00",
+      "archive": 0,
+      "member": "224"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player2.bin",
+      "size": 540,
+      "sha256": "8923a5ce6845c84fdb252ce42b80fd99224080990d9c4e7abbe0aad4f3067516",
+      "archive": 0,
+      "member": "225"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/PlayerIcons/Player3.bin",
+      "size": 540,
+      "sha256": "fa71c7ffc816796904a99975ac32048287ad401fbe963321499beecaaa8f5ff1",
+      "archive": 0,
+      "member": "226"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/AcreMap.bmp",
+      "size": 204054,
+      "sha256": "ed4bc61b9a91a256023e35f3f5dd8c3d17a0c46efdfd46db555e8f1251418b9d",
+      "archive": 0,
+      "member": "227"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/EyeColorMap.bmp",
+      "size": 204054,
+      "sha256": "60718f85c0d3c79dd2b1f9a32e0f39dfe5949f3d4dce28163fb655f4b6b3960b",
+      "archive": 0,
+      "member": "228"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/FaceMap.bmp",
+      "size": 204054,
+      "sha256": "1d9547ee9212fc590c77314001e04b4798e3c7b9caed4b789622d443b1959671",
+      "archive": 0,
+      "member": "229"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/HairColorMap.bmp",
+      "size": 204054,
+      "sha256": "4c82ab0befc51e11c67b9bf76beb74b1ae848c0a0475326396ace69e5dbf2e56",
+      "archive": 0,
+      "member": "230"
+     },
+     {
+      "path": "{title}/Shiyyu/Plugin/bmps/HairMap.bmp",
+      "size": 204054,
+      "sha256": "5274d9074188378c756ed729d06e4ae32d9cd0de7cb6cf3202c93c8776f19528",
+      "archive": 0,
+      "member": "231"
+     },
+     {
+      "path": "{title}/kanji_lst.txt",
+      "size": 15670,
+      "sha256": "66ce83af40fe2e3df2c7f9dad52180b3ca88ecfd06c1ed14b692f7c8d060df28",
+      "archive": 0,
+      "member": "232"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aoifirst",
+  "name": "AoiFirst",
+  "reading": "あおい あおいふぁーすと aoi first",
+  "author": "Aoi",
+  "date": "2022-12-11",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2992",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "あおい村長",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "1.7.6",
+    "date": "2022-12-11",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/AoiFirst.3gx",
+      "size": 697012,
+      "sha256": "d15d95f48f469f744dfbd75d3cdaf6772b1edd001c93a9d51dc1703cdffd7a58",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/aoifirst-d15d95f48f469f74.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.7.0",
+    "date": "2022-12-11",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/AoiFirst.3gx",
+      "size": 661828,
+      "sha256": "0e5b6e77ab118a8d1918cd61d334f8a7b71af1f5ae7c4c49c38c494e5cbf05d4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/aoifirst-0e5b6e77ab118a8d.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "crowned",
+  "name": "CROWNED",
+  "reading": "くらうんど かぼえもん kaboemon crowned",
+  "author": "Kaboemon",
+  "date": "2022-04-10",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2932",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "1.3.0",
+    "date": "2022-04-10",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CROWNED.3gx",
+      "size": 1162936,
+      "sha256": "2958ea3a91c0e28f3a602c8e5eb15bd1d3aefe5e0f5022814d6c8e7dca29903d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/crowned-2958ea3a91c0e28f.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aisy-rtx",
+  "name": "AISY RTX (Aion)",
+  "reading": "アイオン ねこたん aion aisy rtx",
+  "author": "Nekotan",
+  "date": "2024-03-28",
+  "description": "Cheats for Animal Crossing: New Leaf with its own menu. ZL opens it on New 3DS, and L + Right on Old 3DS.",
+  "source": "https://ux.getuploader.com/242372913700/download/3050",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "ねこたん",
+   "description": "独自のメニューが付いた、とびだせ どうぶつの森のプラグイン。New 3DS は ZL、Old 3DS は L + 十字キー右でメニューを開きます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2.2.7",
+    "date": "2024-03-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/AISYRTX.3gx",
+      "size": 2046976,
+      "sha256": "b4cd2266f8b08e93d0a6e114455b3b27038823193c7f2e45e766bd44ed612122",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/aisy-rtx-b4cd2266f8b08e93.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2.2.5 Plus",
+    "date": "2022-01-19",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/AISYRTX.3gx",
+      "size": 2048176,
+      "sha256": "12e7bdc36690de5cdaff2ecdf3863cb43f2e3840816162a7610c2e022798a214",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/aisy-rtx-12e7bdc36690de5c.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "aisy-air",
+  "name": "AISY AIR (Aion)",
+  "reading": "アイオン ねこたん aion aisy air",
+  "author": "Nekotan, gingingila",
+  "date": "2024-10-28",
+  "description": "A lighter version of Aion for Animal Crossing: New Leaf. ZL opens the menu on New 3DS, and L + Right on Old 3DS.",
+  "source": "https://ux.getuploader.com/242372913700/download/3063",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "ねこたん、gingingila",
+   "description": "軽くした Aion。とびだせ どうぶつの森のプラグイン。New 3DS は ZL、Old 3DS は L + 十字キー右でメニューを開きます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2.2.6",
+    "date": "2024-10-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/AISY-AIR.3gx",
+      "size": 1061940,
+      "sha256": "7387dcab714b9e22c1bb69d2e44bfc5c1fc1516e81a7f88ea7df2cd4f94ee337",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/aisy-air-7387dcab714b9e22.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "joker-acnl",
+  "name": "JOKER",
+  "reading": "ジョーカー じょーかー joker",
+  "author": "Unknown",
+  "date": "2020-03-26",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/12",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "不明",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "4.00",
+    "date": "2020-03-26",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/JOKER.3gx",
+      "size": 889100,
+      "sha256": "fd56735bf9f8d2036e65616fe0a954810bb8984360831784fa1b283e2bc4eb18",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/joker-acnl-fd56735bf9f8d203.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "adios",
+  "name": "Adios",
+  "reading": "アディオス あでぃおす adios",
+  "author": "Unknown",
+  "date": "2020-06-07",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700Douga/download/203",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "不明",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2020-06-07",
+    "date": "2020-06-07",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Adios.3gx",
+      "size": 1150748,
+      "sha256": "bb5aa697109dfffe017726f0245411d233b6a7ea3d87cd6a7625868786798095",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/adios-bb5aa697109dfffe.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nhelv",
+  "name": "Nhelv",
+  "reading": "ねるゔ nhelv",
+  "author": "Unknown",
+  "date": "2020-03-26",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/9",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "不明",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2020-03-26",
+    "date": "2020-03-26",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Nhelv.3gx",
+      "size": 1204452,
+      "sha256": "448cc2cbf4c3a1834a945ba68c106bec3eef4cb15348398a7ec41211e6728fd8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/nhelv-448cc2cbf4c3a183.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "coffee",
+  "name": "Coffee",
+  "reading": "コーヒー こーひー coffee zkr",
+  "author": "Mr.zkR",
+  "date": "2020-03-26",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/10",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "2020-03-26",
+    "date": "2020-03-26",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Coffee.3gx",
+      "size": 545404,
+      "sha256": "d8bded70e1158806e294fc7e51222e988900f55a7b6efc4b83049be258ab62fd",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/coffee-d8bded70e1158806.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2020-03-07",
+    "date": "2020-03-07",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Coffee.3gx",
+      "size": 545828,
+      "sha256": "f3f72774e4deabb8a31aa9d3014e449081734eaf93f06fcee5222d0fe1c8d096",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/coffee-f3f72774e4deabb8.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "datacan",
+  "name": "DataCan",
+  "reading": "データカン でーたかん datacan",
+  "author": "Unknown",
+  "date": "2020-01-09",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2410",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "不明",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00"
+  ],
+  "versions": [
+   {
+    "version": "2020-01-09",
+    "date": "2020-01-09",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/DataCan.3gx",
+      "size": 1055880,
+      "sha256": "d36841c4765be2d6829a86b66dfd250bc427e29c73643ffbf2ee86b2359a4281",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/datacan-d36841c4765be2d6.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hater245",
+  "name": "Hater245",
+  "reading": "へいたー hater",
+  "author": "Hater245",
+  "date": "2020-01-09",
+  "description": "Cheats for Animal Crossing: New Leaf, Monster Hunter XX and Ice Station Z. In Japanese.",
+  "source": "https://ux.getuploader.com/242372913700/download/2410",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森・モンスターハンターダブルクロス・Ice Station Z のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200",
+   "0004000000198D00",
+   "0004000000197100",
+   "00040000001BEA00"
+  ],
+  "versions": [
+   {
+    "version": "2020-01-09",
+    "date": "2020-01-09",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Hater245.3gx",
+      "size": 695876,
+      "sha256": "1677994ce9a69946ce7e798cd472f0c0d97bc502bda2c81bd7584c5daa3a3708",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/hater245-1677994ce9a69946.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "foxxy",
+  "name": "Foxxy",
+  "reading": "フォクシー ふぉくしー foxxy jay beep",
+  "author": "Jay (Beep)",
+  "date": "2020-03-26",
+  "description": "Cheats for Animal Crossing: New Leaf (US). Contains crude language.",
+  "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/8",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森(北米版)のプラグイン。英語で、下品な言葉が出ます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086300"
+  ],
+  "versions": [
+   {
+    "version": "2020-03-26",
+    "date": "2020-03-26",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Foxxy.3gx",
+      "size": 713668,
+      "sha256": "523f157d67b753c29d64dc724c2e8f376adb8ba80deca7e872d8e4d5cd51f698",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/foxxy-523f157d67b753c2.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "foxxy-slim",
+  "name": "Foxxy Slim (Old 3DS)",
+  "reading": "フォクシー ふぉくしー foxxy jay beep slim",
+  "author": "Jay (Beep)",
+  "date": "2020-03-26",
+  "description": "A smaller version of Foxxy for Old 3DS and 2DS, for Animal Crossing: New Leaf (US). Contains crude language.",
+  "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/7",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "Old 3DS・2DS 向けの小さい Foxxy。とびだせ どうぶつの森(北米版)のプラグイン。英語で、下品な言葉が出ます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086300"
+  ],
+  "versions": [
+   {
+    "version": "2020-03-26",
+    "date": "2020-03-26",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Foxxy_Slim.3gx",
+      "size": 713260,
+      "sha256": "4c337af69cf3a6bc585df7447640e227553a245395a493682b9ddbb2e184edc8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/foxxy-slim-4c337af69cf3a6bc.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "foxxy-ja",
+  "name": "Foxxy (Japanese text)",
+  "reading": "フォクシー ふぉくしー foxxy kenjiy けんじい",
+  "author": "Jay (Beep), Kenjiy",
+  "date": "2020-02-18",
+  "description": "Foxxy translated into Japanese. For the US version of Animal Crossing: New Leaf.",
+  "source": "https://ux.getuploader.com/242372913700/download/2404",
+  "permission": "The plugin says that the original authors allowed this version. The translator allows redistribution of versions other than betas.",
+  "ja": {
+   "name": "Foxxy(日本語訳)",
+   "description": "Foxxy を日本語に訳したもの。ゲームは、とびだせ どうぶつの森の北米版です。",
+   "permission": "元の作者(Jay / Beep)の許可を得て移植したと、3gx の中に書かれています。訳した kenjiy は、beta 以外の配布を許可しています。"
+  },
+  "titles": [
+   "0004000000086300"
+  ],
+  "versions": [
+   {
+    "version": "2020-02-18",
+    "date": "2020-02-18",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Foxxy_ja.3gx",
+      "size": 646708,
+      "sha256": "c29421e13eab4836788d147d7c3dc880555891d3a7a30777d236de9d3044405c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/foxxy-ja-c29421e13eab4836.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "thib-acnl",
+  "name": "ACNL Private Cheat (Thib Games)",
+  "reading": "thib games acnl private cheat",
+  "author": "Thib Games",
+  "date": "2019-11-07",
+  "description": "Cheats for Animal Crossing: New Leaf. In French. The supported region was worked out from its contents.",
+  "source": "https://ux.getuploader.com/242372913700/download/2410",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "とびだせ どうぶつの森のプラグイン。フランス語です。対応は北米版とみられます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086300"
+  ],
+  "versions": [
+   {
+    "version": "1.1.8",
+    "date": "2019-11-07",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/ThibGames.3gx",
+      "size": 576468,
+      "sha256": "0981bb55164d5934601c483a39493c4ca11fb5ca4040a6d26c8ff97a2a9f6662",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/thib-acnl-0981bb55164d5934.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tekito-yw1",
+  "name": "YokaiWatch1 Plugin (Tekito_256)",
+  "reading": "てきとう 適当会社 tekito yokai watch 1",
+  "author": "Tekito_256",
+  "date": "2021-07-30",
+  "description": "Cheats for Yo-kai Watch (JP). In Japanese.",
+  "source": "https://ux.getuploader.com/tekito_22/download/88",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "妖怪ウォッチ1 Plugin(適当会社)",
+   "author": "適当会社(Tekito_256)",
+   "description": "妖怪ウォッチのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000000CF400"
+  ],
+  "versions": [
+   {
+    "version": "CTRPF 0.7.0",
+    "date": "2021-07-30",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/YokaiWatch1.3gx",
+      "size": 834682,
+      "sha256": "6c4a8bc5c90b20360d04e3e8b4a8cc0f9130aeab220c01371fbe9aa7638e5386",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/tekito-yw1-6c4a8bc5c90b2036.3gx"
+     }
+    ]
+   },
+   {
+    "version": "CTRPF 0.5.1",
+    "date": "2021-07-30",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YokaiWatch1.3gx",
+      "size": 549692,
+      "sha256": "6d4e765cfe805d315edef932d164dd4979ab7befc3bdc6d11e34d444e66a2bb6",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/tekito-yw1-6d4e765cfe805d31.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tekito-shinuchi",
+  "name": "YokaiWatch2 Shinuchi Plugin (Tekito_256)",
+  "reading": "てきとう 適当会社 tekito yokai watch 2 shinuchi",
+  "author": "Tekito_256",
+  "date": "2021-08-18",
+  "description": "Cheats for Yo-kai Watch 2: Shinuchi (JP). In Japanese.",
+  "source": "https://ux.getuploader.com/tekito_22/download/91",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "妖怪ウォッチ2 真打 Plugin(適当会社)",
+   "author": "適当会社(Tekito_256)",
+   "description": "妖怪ウォッチ2 真打のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000155100"
+  ],
+  "versions": [
+   {
+    "version": "CTRPF 0.7.0",
+    "date": "2021-08-18",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/YokaiWatch2-Shinuchi.3gx",
+      "size": 909001,
+      "sha256": "fd4adb3fac002aec5d1ed73e400009a80ba01f45ba2e714d9c38c1201e0980b5",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/tekito-shinuchi-fd4adb3fac002aec.3gx"
+     }
+    ]
+   },
+   {
+    "version": "CTRPF 0.5.1",
+    "date": "2021-08-18",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YokaiWatch2-Shinuchi.3gx",
+      "size": 616732,
+      "sha256": "50066ecd0a55c6183d64a77947d4fdb253588a778577fc2f731d92217e5cf78a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/tekito-shinuchi-50066ecd0a55c618.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sukiyaki-re2",
+  "name": "Sukiyaki_Re2",
+  "reading": "すきやき えふ sukiyaki re2 fzxay",
+  "author": "fzxay",
+  "date": "2022-01-23",
+  "description": "Cheats for Yo-kai Watch 3: Sukiyaki. Boss saving is always on. In Japanese.",
+  "source": "https://ux.getuploader.com/youkaiplugin/download/54",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "えふ",
+   "description": "妖怪ウォッチ3 スキヤキのプラグイン。ボスの保存がいつもオンになっています。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000001AF400"
+  ],
+  "versions": [
+   {
+    "version": "2022-01-23",
+    "date": "2022-01-23",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Sukiyaki_Re2.3gx",
+      "size": 661412,
+      "sha256": "146245277220de85220746adf75fe10702a8a21fb31627eca2dd15558d8640d9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/sukiyaki-re2-146245277220de85.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "taimanin-new",
+  "name": "taimanin (New 3DS)",
+  "reading": "たいまにん すきやき taimanin sukiyaki",
+  "author": "Unknown",
+  "date": "2025-06-09",
+  "description": "For Yo-kai Watch 3: Sukiyaki on New 3DS. Map warp, model and stat changes, and debugging tools. In Japanese.",
+  "source": "https://ux.getuploader.com/3dscodeswiki/download/14",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "taimanin(New 3DS用)",
+   "author": "不明",
+   "description": "New 3DS 用の、妖怪ウォッチ3 スキヤキのプラグイン。マップワープ・モデル変更・ステータス変更・解析の機能があります。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000001AF400"
+  ],
+  "versions": [
+   {
+    "version": "2025-06-09 (2)",
+    "date": "2025-06-09",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 756295,
+      "sha256": "cd89d5eceb41f55c59a54a6ab980009178803407ed393926b337eef074507b92",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-new-cd89d5eceb41f55c.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2025-06-09",
+    "date": "2025-06-09",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 756295,
+      "sha256": "64d66c295d4e964809a5ac9c1d32025b36adb525eeb5b7e1ebc59c28ad4227bd",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-new-64d66c295d4e9648.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2025-06-02",
+    "date": "2025-06-02",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 747229,
+      "sha256": "0b2db5aedd779edd4e070b00d3ab3b5e4917e4ccfe5470a7c259a5d0b1bfde5c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-new-0b2db5aedd779edd.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "taimanin-old",
+  "name": "taimanin (Old 3DS)",
+  "reading": "たいまにん すきやき taimanin sukiyaki",
+  "author": "Unknown",
+  "date": "2025-06-09",
+  "description": "For Yo-kai Watch 3: Sukiyaki on Old 3DS. Map warp, model and stat changes, and debugging tools. In Japanese.",
+  "source": "https://ux.getuploader.com/3dscodeswiki/download/14",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "taimanin(Old 3DS用)",
+   "author": "不明",
+   "description": "Old 3DS 用の、妖怪ウォッチ3 スキヤキのプラグイン。マップワープ・モデル変更・ステータス変更・解析の機能があります。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000001AF400"
+  ],
+  "versions": [
+   {
+    "version": "2025-06-09 (2)",
+    "date": "2025-06-09",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 756295,
+      "sha256": "d19c360f6fe39a194b596dd0b2c43cbe2f2e53c67f5b5f3d77ef352ddcdc4d8b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-old-d19c360f6fe39a19.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2025-06-09",
+    "date": "2025-06-09",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 756295,
+      "sha256": "ffed6fcdc572e76af9e83894da41da5effb59312c4c85bcc53fd60618c09b6a5",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-old-ffed6fcdc572e76a.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2025-06-02",
+    "date": "2025-06-02",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 747229,
+      "sha256": "e82ece193879b5e1d51336f60f54f29e22eebf10fd5fb5cfa29edee629226b1e",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-old-e82ece193879b5e1.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2025-06-01",
+    "date": "2025-06-01",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/taimanin.3gx",
+      "size": 746973,
+      "sha256": "aefe6db426fbba9a6a0b19326814c7fd9e60f150a08024311d431ec6420be8ec",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/taimanin-old-aefe6db426fbba9a.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sunoak",
+  "name": "SUNOAK (Moon Rabbit Crew CTRPF)",
+  "reading": "まは マハ 月兎組 げっとぐみ maha sunoak",
+  "author": "Maha",
+  "date": "2019-05-05",
+  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/2",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "SUNOAK(月兎組 CTRPF)",
+   "author": "マハ",
+   "description": "妖怪ウォッチバスターズ 月兎組のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "1.6",
+    "date": "2019-05-05",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/SUNOAK.3gx",
+      "size": 587940,
+      "sha256": "0e86eef9a89b88e585b9a3ffaa2a5d82ee85843a0da8d1b27a0d765a4d7ff632",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/sunoak-0e86eef9a89b88e5.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "8moji",
+  "name": "8moji",
+  "reading": "はちもじ まは マハ maha 8moji",
+  "author": "Maha",
+  "date": "2020-05-28",
+  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/60",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "マハ",
+   "description": "妖怪ウォッチバスターズ 月兎組のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2.3",
+    "date": "2020-05-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/8moji.3gx",
+      "size": 593812,
+      "sha256": "a475b14f501833d3d445e0c6e43fcaa5a2124d91a4d58f3cf8610fbbc5046a0c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/8moji-a475b14f501833d3.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "keito-new",
+  "name": "Keito (New 3DS)",
+  "reading": "けいと keito",
+  "author": "Keito",
+  "date": "2020-06-13",
+  "description": "Cheats for Yo-kai Watch Busters on New 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/9",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "Keito(New 3DS 用)",
+   "author": "けいと村長",
+   "description": "New 3DS 用の、妖怪ウォッチバスターズのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "1.5.0",
+    "date": "2020-06-13",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Keito.3gx",
+      "size": 548356,
+      "sha256": "00f8aea0b4807a678f3d55bee4b347077cb488a80928b15ac7c5415c1df024fc",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/keito-new-00f8aea0b4807a67.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.3.0",
+    "date": "2020-04-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Keito.3gx",
+      "size": 543188,
+      "sha256": "f6ed3df626cb8cf44564288dcf9e0fa2546b01c5c508c522ba0cf88988d87ca7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/keito-new-f6ed3df626cb8cf4.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "keito-old",
+  "name": "Keito (Old 3DS)",
+  "reading": "けいと keito",
+  "author": "Keito",
+  "date": "2020-05-05",
+  "description": "Cheats for Yo-kai Watch Busters on Old 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/8",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "Keito(Old 3DS 用)",
+   "author": "けいと村長",
+   "description": "Old 3DS 用の、妖怪ウォッチバスターズのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "1.5.0",
+    "date": "2020-05-05",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Keito.3gx",
+      "size": 548356,
+      "sha256": "1f60f8ba1f50ea04887f5f57bcfe8a4bdb3b015b8bad6d9ac9b7d3ee767ca113",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/keito-old-1f60f8ba1f50ea04.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "degu-new",
+  "name": "DEGU (New 3DS)",
+  "reading": "でぐ degu",
+  "author": "Degu",
+  "date": "2021-02-27",
+  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew on New 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/youkaiplugin/download/7",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "でぐ(New 3DS 用)",
+   "author": "でぐ",
+   "description": "New 3DS 用の、妖怪ウォッチバスターズ 月兎組のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "0.1.2",
+    "date": "2021-02-27",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/New3GX.3gx",
+      "size": 720692,
+      "sha256": "289e925a636d60f84cd0375b663377231dc7864b71081d2203016a73f43bf644",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/degu-new-289e925a636d60f8.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "degu-old",
+  "name": "DEGU (Old 3DS)",
+  "reading": "でぐ degu",
+  "author": "Degu",
+  "date": "2021-02-27",
+  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew on Old 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/youkaiplugin/download/7",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "でぐ(Old 3DS 用)",
+   "author": "でぐ",
+   "description": "Old 3DS 用の、妖怪ウォッチバスターズ 月兎組のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "0.1.2",
+    "date": "2021-02-27",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Old3GX.3gx",
+      "size": 720692,
+      "sha256": "1ae2fa213ca464b103bf6ac2d238e7bdd969a66f975c4ac78aef49d250da0d9c",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/degu-old-1ae2fa213ca464b1.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "assassin-red",
+  "name": "Assassin (Red Cat Team)",
+  "reading": "アサシン あさしん 六道輪廻 りくどうりんね assassin",
+  "author": "Assassin",
+  "date": "2020-08-31",
+  "description": "Cheats for Yo-kai Watch Busters: Red Cat Team on New 3DS. Boss saving starts automatically. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/58",
+  "permission": "The uploader says that the author allowed redistribution.",
+  "ja": {
+   "name": "Assassin / 六道輪廻(赤猫団)",
+   "author": "アサシン",
+   "description": "New 3DS 用の、妖怪ウォッチバスターズ 赤猫団のプラグイン。起動すると、ボスの保存が自動でオンになります。",
+   "permission": "投稿した人が、作者の許可をもらった二次配布だと書いています。"
+  },
+  "titles": [
+   "000400000016C700"
+  ],
+  "versions": [
+   {
+    "version": "1.0.5",
+    "date": "2020-08-31",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Assassin.3gx",
+      "size": 583940,
+      "sha256": "1740d541929f16ca397bd166fb1250e3594eadf15aa16b5d68c3b218ec950dbf",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/assassin-red-1740d541929f16ca.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.1",
+    "date": "2020-08-29",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Assassin.3gx",
+      "size": 577476,
+      "sha256": "d74d6c2dffb47834890b59f3896c765fdd6c5f065c0fa49371483860aff75c4f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/assassin-red-d74d6c2dffb47834.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2020-08-28",
+    "date": "2020-08-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Assassin.3gx",
+      "size": 577420,
+      "sha256": "978c6a46406078b9da89146cb89bf515f3f6d8c054eb14b9c1c6f0668d654445",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/assassin-red-978c6a46406078b9.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "assassin-white",
+  "name": "Assassin (White Dog Squad)",
+  "reading": "アサシン あさしん 六道輪廻 りくどうりんね assassin",
+  "author": "Assassin",
+  "date": "2020-08-31",
+  "description": "Cheats for Yo-kai Watch Busters: White Dog Squad on New 3DS. Boss saving starts automatically. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/58",
+  "permission": "The uploader says that the author allowed redistribution.",
+  "ja": {
+   "name": "Assassin / 六道輪廻(白犬隊)",
+   "author": "アサシン",
+   "description": "New 3DS 用の、妖怪ウォッチバスターズ 白犬隊のプラグイン。起動すると、ボスの保存が自動でオンになります。",
+   "permission": "投稿した人が、作者の許可をもらった二次配布だと書いています。"
+  },
+  "titles": [
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "1.0.5",
+    "date": "2020-08-31",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Assassin.3gx",
+      "size": 583940,
+      "sha256": "8d72e21d9d67a23c7ab296a85185a5a250e9181566b2a32873dc6ae9ac44562d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/assassin-white-8d72e21d9d67a23c.3gx"
+     }
+    ]
+   },
+   {
+    "version": "1.0.1",
+    "date": "2020-08-29",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Assassin.3gx",
+      "size": 577476,
+      "sha256": "872107d5d0fce3df00a45200282f5a4921d89e75686bafbc128eecb36ea75419",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/assassin-white-872107d5d0fce3df.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2020-08-28",
+    "date": "2020-08-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Assassin.3gx",
+      "size": 577420,
+      "sha256": "ef77f17643409ab2982c4d4eb9411bb29c1cc4fc5e3bef6133a5634b70fc320f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/assassin-white-ef77f17643409ab2.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "rento",
+  "name": "Rento",
+  "reading": "れんと rento",
+  "author": "Rento",
+  "date": "2021-05-22",
+  "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew on New 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/66",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "れんと",
+   "description": "New 3DS 用の、妖怪ウォッチバスターズ 月兎組のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2021-05-22",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Rento.3gx",
+      "size": 579700,
+      "sha256": "316bf83604e871f19f5333d6179a8288b010cefbd77fb99be4933cb97afa84e3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/rento-316bf83604e871f1.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sizu",
+  "name": "sizu",
+  "reading": "しず 鬼猫 sizu hime",
+  "author": "hime",
+  "date": "2021-05-22",
+  "description": "Cheats for Yo-kai Watch Busters. In Japanese.",
+  "source": "https://ux.getuploader.com/B1usagi/download/67",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "鬼猫♪(hime)",
+   "description": "妖怪ウォッチバスターズのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "1",
+    "date": "2021-05-22",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/sizu.3gx",
+      "size": 580884,
+      "sha256": "8e72299298943bbfd76edd2bafbfa8e1fb7192a40e3ef184cf54d22888408a62",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/sizu-8e72299298943bbf.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ybs",
+  "name": "YBS",
+  "reading": "ぴぺっと pipette ybs",
+  "author": "pipette",
+  "date": "2022-07-20",
+  "description": "Cheats for Yo-kai Watch Busters. In Japanese.",
+  "source": "https://ux.getuploader.com/pipe/download/44",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "妖怪ウォッチバスターズのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2022-07-20",
+    "date": "2022-07-20",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YBS.3gx",
+      "size": 641004,
+      "sha256": "f2ea0c3bc9c2d6429baab3ac7e7cc75b71ed3e75fda811e18cfb72d620c03aa1",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ybs-f2ea0c3bc9c2d642.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-04-15",
+    "date": "2022-04-15",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YBS.3gx",
+      "size": 640940,
+      "sha256": "77c6a74fd2365194916d2a77968cc6836d23f21c9cc6749432019cb8ee1b78f5",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ybs-77c6a74fd2365194.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ybp",
+  "name": "YBP",
+  "reading": "ぴぺっと pipette ybp",
+  "author": "pipette",
+  "date": "2022-03-13",
+  "description": "Cheats for Yo-kai Watch Busters: White Dog Squad. In Japanese.",
+  "source": "https://ux.getuploader.com/pipe/download/21",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "妖怪ウォッチバスターズ 白犬隊のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2022-03-13",
+    "date": "2022-03-13",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YBP.3gx",
+      "size": 635844,
+      "sha256": "a44aaf5f15fc58ff86594fae15c977fb46b80f0cd5992e03bc80b121386687d7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ybp-a44aaf5f15fc58ff.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yb-as",
+  "name": "YB-AS (Old 3DS)",
+  "reading": "ぴぺっと pipette ybas",
+  "author": "pipette",
+  "date": "2022-03-13",
+  "description": "Cheats for Yo-kai Watch Busters: White Dog Squad on Old 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/pipe/download/20",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "YB-AS(Old 3DS 用)",
+   "description": "Old 3DS 用の、妖怪ウォッチバスターズ 白犬隊のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2022-03-13",
+    "date": "2022-03-13",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YB-AS.3gx",
+      "size": 635532,
+      "sha256": "fe433da6059c70f91080bd51b632be1f65f1a780a9572efd658689434b4e58b3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/yb-as-fe433da6059c70f9.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ncs-busters",
+  "name": "ACNL.3gx (Busters)",
+  "reading": "ばすたーず ncs",
+  "author": "Unknown",
+  "date": "2019-06-21",
+  "description": "Cheats for Yo-kai Watch Busters. The original file name was ACNL.3gx. In Japanese.",
+  "source": "https://ux.getuploader.com/NCS/download/40",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "ACNL.3gx(バスターズ用)",
+   "author": "不明",
+   "description": "妖怪ウォッチバスターズのプラグイン。元のファイル名は ACNL.3gx でした。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2019-06-21",
+    "date": "2019-06-21",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/NCS-Busters.3gx",
+      "size": 551932,
+      "sha256": "e48ac39b7eeeefb67281ec6770a197c353628becd871cd65aac32673d266d1cd",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ncs-busters-e48ac39b7eeeefb6.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yaju-new",
+  "name": "Yaju CTRPF (New 3DS)",
+  "reading": "やじゅう 野獣 yaju 適当会社 tekito",
+  "author": "Tekito_256",
+  "date": "2020-08-10",
+  "description": "A joke plugin for Yo-kai Watch Busters on New 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/tekito_22/download/60",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "A joke plugin. The author recommends removing it right after trying it.",
+  "ja": {
+   "name": "野獣CTRPF(New 3DS 用)",
+   "author": "適当会社(Tekito_256)",
+   "description": "New 3DS 用の、妖怪ウォッチバスターズのネタ用プラグイン。",
+   "caution": "ネタ用。作者は、入れたらすぐに元の 3gx に戻すことをすすめています。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2020-08-10",
+    "date": "2020-08-10",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YajuCTRPF.3gx",
+      "size": 546228,
+      "sha256": "9f435c3e3d7dc9cf6f2daa473878b75a8449d4d0864e816984715f02dfd1186a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/yaju-new-9f435c3e3d7dc9cf.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yaju-old",
+  "name": "Yaju CTRPF (Old 3DS)",
+  "reading": "やじゅう 野獣 yaju 適当会社 tekito",
+  "author": "Tekito_256",
+  "date": "2020-08-10",
+  "description": "A joke plugin for Yo-kai Watch Busters on Old 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/tekito_22/download/60",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "A joke plugin. The author recommends removing it right after trying it.",
+  "ja": {
+   "name": "野獣CTRPF(Old 3DS 用)",
+   "author": "適当会社(Tekito_256)",
+   "description": "Old 3DS 用の、妖怪ウォッチバスターズのネタ用プラグイン。",
+   "caution": "ネタ用。作者は、入れたらすぐに元の 3gx に戻すことをすすめています。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000016C700",
+   "000400000016C600"
+  ],
+  "versions": [
+   {
+    "version": "2020-08-10",
+    "date": "2020-08-10",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/YajuCTRPF.3gx",
+      "size": 546228,
+      "sha256": "de7dd1f839a94c8e758661130023759a3285c0bef9a22aa6100273531a1c4e5d",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/yaju-old-de7dd1f839a94c8e.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "b2serorin",
+  "name": "B2Serorin",
+  "reading": "せろりん serorin busters2",
+  "author": "Serorin",
+  "date": "2024-12-16",
+  "description": "Cheats for Yo-kai Watch Busters 2. In Japanese.",
+  "source": "https://ux.getuploader.com/nkzt5029/download/21",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "妖怪ウォッチバスターズ2 のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000001C9400",
+   "00040000001C9C00"
+  ],
+  "versions": [
+   {
+    "version": "2024-12-16",
+    "date": "2024-12-16",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/B2Serorin.3gx",
+      "size": 545964,
+      "sha256": "f744470894d732e821383ebe7ff85db820271d2b2ce187984f96f1b1f1746407",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/b2serorin-f744470894d732e8.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mk7-lq",
+  "name": "Mario Kart 7 3gx (Lq)",
+  "reading": "まりかー マリオカート mk7 lq",
+  "author": "Lq",
+  "date": "2022-03-24",
+  "description": "Cheats for Mario Kart 7 (JP). In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/41",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "マリカー7 3gx(Lq)",
+   "description": "マリオカート7 のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000030600"
+  ],
+  "versions": [
+   {
+    "version": "2.0.0",
+    "date": "2022-03-24",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/MK7-Lq.3gx",
+      "size": 579788,
+      "sha256": "b068ecb837b26d489d1d66d014150e029d150c00ed7030945aa6a79aaf677748",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/mk7-lq-b068ecb837b26d48.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mk7-donald",
+  "name": "Mario Kart 7 3gx (Donald)",
+  "reading": "まりかー マリオカート mk7 どなるど donald",
+  "author": "Donald village mayor",
+  "date": "2020-07-11",
+  "description": "Cheats for Mario Kart 7 (JP). Contains slightly inappropriate words. In Japanese.",
+  "source": "https://ux.getuploader.com/onineko/download/11",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "マリカー7 3gx(ドナルド村)",
+   "author": "ドナルド村村長",
+   "description": "マリオカート7 のプラグイン。少し下品な言葉が出ます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000030600"
+  ],
+  "versions": [
+   {
+    "version": "2019-11-21",
+    "date": "2020-07-11",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/MK7-Donald.3gx",
+      "size": 876068,
+      "sha256": "39b4925bdc19994067480eec69e044355989960c7e87c470d9032d8faad6cf28",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/mk7-donald-39b4925bdc199940.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mk7-jpn",
+  "name": "DarkFlare's MK7 Plugin (Japanese)",
+  "reading": "まりかー マリオカート mk7 darkflare tekito",
+  "author": "DarkFlare, Tekito_256 (translation)",
+  "date": "2022-07-16",
+  "description": "DarkFlare's Mario Kart 7 plugin translated into Japanese.",
+  "source": "https://ux.getuploader.com/39_maitti/download/10",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "MK7-JPN",
+   "author": "DarkFlare、Tekito_256(翻訳)",
+   "description": "DarkFlare の マリオカート7 用プラグインを日本語に訳したもの。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000030600"
+  ],
+  "versions": [
+   {
+    "version": "2022-07-16",
+    "date": "2022-07-16",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/MK7-JPN.3gx",
+      "size": 733443,
+      "sha256": "8aa6e522376bff1fde8d50c7c144f3dc82c7a0673faba8f04a9aeea9b6772e22",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/mk7-jpn-8aa6e522376bff1f.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mk7-darkflare-old",
+  "name": "DarkFlare's MK7 Plugin (old)",
+  "reading": "まりかー マリオカート mk7 darkflare",
+  "author": "DarkFlare",
+  "date": "2019-06-21",
+  "description": "An old plugin with cheats for Mario Kart 7. The supported regions are not stated.",
+  "source": "https://ux.getuploader.com/NCS/download/34",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "DarkFlare's MK7 Plugin(旧版)",
+   "description": "昔の マリオカート7 用プラグイン。英語です。どの地域版に対応しているかは書かれていません。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000030600",
+   "0004000000030700",
+   "0004000000030800"
+  ],
+  "versions": [
+   {
+    "version": "2019-06-21",
+    "date": "2019-06-21",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/MK7-DarkFlare.3gx",
+      "size": 551068,
+      "sha256": "6011145617769f54644a82152274e8978122ddd8d3653367a486ac1d8fcbd8fb",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/mk7-darkflare-old-6011145617769f54.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pipette-mhxx",
+  "name": "MHXX (pipette)",
+  "reading": "ぴぺっと もんはん pipette mhxx",
+  "author": "pipette",
+  "date": "2022-04-06",
+  "description": "Cheats for Monster Hunter XX. In Japanese.",
+  "source": "https://ux.getuploader.com/pipette/download/63",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "Includes a feature that shows other players' IP addresses online. Do not use it to bother others.",
+  "ja": {
+   "description": "モンスターハンターダブルクロスのプラグイン。",
+   "caution": "オンラインで、ほかの人の IP アドレスを表示する機能が入っています。迷惑になる使い方はしないでください。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000197100"
+  ],
+  "versions": [
+   {
+    "version": "2022-04-06 (733 KB)",
+    "date": "2022-04-06",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/MHXX.3gx",
+      "size": 733392,
+      "sha256": "ddb2aa946b768a8043cec053b4eebd0ad6956e37a11f9fbf4aa989d94708475b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/pipette-mhxx-ddb2aa946b768a80.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-04-06 (724 KB)",
+    "date": "2022-04-06",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/MHXX.3gx",
+      "size": 723672,
+      "sha256": "a76a5c7ebf0762c312853591c45ae07777be3735ccbaf837b339e123ff432712",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/pipette-mhxx-a76a5c7ebf0762c3.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-03-28",
+    "date": "2022-03-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/MHXX.3gx",
+      "size": 591484,
+      "sha256": "60bae5fde0ad2a12394b7c3a8196a9ca9a289e873cd4a4ca3aea89d5ca40ef6f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/pipette-mhxx-60bae5fde0ad2a12.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "pipette-mhxx-free",
+  "name": "FreePlugin (pipette, MHXX)",
+  "reading": "ぴぺっと もんはん pipette mhxx free",
+  "author": "pipette",
+  "date": "2022-04-06",
+  "description": "Cheats for Monster Hunter XX. In Japanese.",
+  "source": "https://ux.getuploader.com/pipe/download/39",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "Includes a feature that shows other players' IP addresses online. Do not use it to bother others.",
+  "ja": {
+   "name": "FreePlugin(pipette・MHXX)",
+   "description": "モンスターハンターダブルクロスのプラグイン。",
+   "caution": "オンラインで、ほかの人の IP アドレスを表示する機能が入っています。迷惑になる使い方はしないでください。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000197100"
+  ],
+  "versions": [
+   {
+    "version": "2022-04-06",
+    "date": "2022-04-06",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/FreePlugin.3gx",
+      "size": 591380,
+      "sha256": "8e4217e7fe6a8650e6d3de1126fd4eddcb4e7a417d1161b10158ac2b90a00472",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/pipette-mhxx-free-8e4217e7fe6a8650.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "neko-battlecats",
+  "name": "Neko",
+  "reading": "ねこ にゃんこ まろ neko maro",
+  "author": "Maro",
+  "date": "2022-04-30",
+  "description": "Cheats for The Battle Cats POP! (JP). Back up your save data first. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/53",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "まろ",
+   "description": "とびだす!にゃんこ大戦争のプラグイン。先にセーブデータのバックアップを取ってください。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000015DA00"
+  ],
+  "versions": [
+   {
+    "version": "2022-04-30",
+    "date": "2022-04-30",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Neko.3gx",
+      "size": 557380,
+      "sha256": "70f0f3261503f7b5e9562727878ab3fbd70605decef3c97818f42e579ae8a5b9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/neko-battlecats-70f0f3261503f7b5.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "denpa-free",
+  "name": "DENPA FREE!",
+  "reading": "でんぱ 電波人間 denpa free",
+  "author": "Unknown",
+  "date": "2021-07-19",
+  "description": "Cheats for The Denpa Men RPG FREE! 1.16.0. In Japanese.",
+  "source": "https://ux.getuploader.com/NTR_CFW0000/download/38",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "不明",
+   "description": "電波人間のRPG FREE!(1.16.0)のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000125D00"
+  ],
+  "versions": [
+   {
+    "version": "CTRPF 0.7.0",
+    "date": "2021-07-19",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/DENPA-FREE.3gx",
+      "size": 889780,
+      "sha256": "3d9c9db9d02929f9cdb25edc781b812b09242b009b2318e0b43641e8d14b4695",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/denpa-free-3d9c9db9d02929f9.3gx"
+     }
+    ]
+   },
+   {
+    "version": "CTRPF 0.5.1",
+    "date": "2021-07-19",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/DENPA-FREE.3gx",
+      "size": 596940,
+      "sha256": "bcda7133f78402514befa9984314639acc0634c8bb82ea20fefc5a429519bbd7",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/denpa-free-bcda7133f7840251.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "denpa-kinneru",
+  "name": "denpa (Kinneru)",
+  "reading": "でんぱ 電波人間 きんねる denpa kinneru taiyaki",
+  "author": "Kinneru, Taiyaki",
+  "date": "2021-06-13",
+  "description": "Cheats for The Denpa Men RPG FREE! In Japanese.",
+  "source": "https://ux.getuploader.com/youkaiplugin/download/35",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "denpa(きんねる)",
+   "author": "きんねる、たいやき",
+   "description": "電波人間のRPG FREE! のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000125D00"
+  ],
+  "versions": [
+   {
+    "version": "2021-06-13",
+    "date": "2021-06-13",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/denpa.3gx",
+      "size": 546524,
+      "sha256": "4a7466bffc6b5c4c68a4f9f2f23842f55deff6091bb4162f8a2e92800438f8e9",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/denpa-kinneru-4a7466bffc6b5c4c.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "gumia-isz",
+  "name": "GUMIA",
+  "reading": "ぐみあ アイステ gumia ice station z",
+  "author": "GUMIAlice",
+  "date": "2020-11-05",
+  "description": "Cheats for Ice Station Z (JP). In Japanese.",
+  "source": "https://ux.getuploader.com/Pro_3ds/download/94",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "Ice Station Z のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000001BEA00"
+  ],
+  "versions": [
+   {
+    "version": "2020-05-16",
+    "date": "2020-11-05",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/GUMIA.3gx",
+      "size": 561964,
+      "sha256": "5cdd843651fffbe7551fdcb2daa280373453fedc680e3c98fb71a9c5faf748f6",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/gumia-isz-5cdd843651fffbe7.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jetpack-isz",
+  "name": "JET PACK ISZ",
+  "reading": "じぇっとぱっく アイステ jetpack ice station z noxii",
+  "author": "Noxii",
+  "date": "2020-12-06",
+  "description": "Adds a jet pack to Ice Station Z. In French. The supported regions are not stated.",
+  "source": "https://ux.getuploader.com/Pro_3ds/download/94",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "description": "Ice Station Z でジェットパックを使えるようにします。フランス語です。どの地域版に対応しているかは書かれていません。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "00040000001BEA00",
+   "0004000000190300",
+   "0004000000199700"
+  ],
+  "versions": [
+   {
+    "version": "2020-12-06",
+    "date": "2020-12-06",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/JETPACK-ISZ.3gx",
+      "size": 566540,
+      "sha256": "15e5bb85e6b799862ebc074132c5c51b4f01205d5f47aa88e26690b38cab77ca",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/jetpack-isz-15e5bb85e6b79986.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "monst-3ds",
+  "name": "monst",
+  "reading": "もんすと モンスト monst",
+  "author": "Unknown",
+  "date": "2025-05-05",
+  "description": "Cheats for Monster Strike 1.1.0 only. In Japanese.",
+  "source": "https://ux.getuploader.com/3dscodeswiki/download/7",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "不明",
+   "description": "モンスターストライクのプラグイン。ゲームの Ver.1.1.0 専用です。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "000400000017B300"
+  ],
+  "versions": [
+   {
+    "version": "2025-05-05",
+    "date": "2025-05-05",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/monst.3gx",
+      "size": 751721,
+      "sha256": "1764e44bacd0f073b0c7c5e4a3c2d3bda6fa2ee6983b2318f25ad8645cd3d4cb",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/monst-3ds-1764e44bacd0f073.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nocheats",
+  "name": "nocheats (free cheat)",
+  "reading": "フリチ ふりーちーと nocheats freecheat",
+  "author": "Unknown",
+  "date": "2020-06-07",
+  "description": "No cheats. For using your own codes, with a screen that shows and records addresses. In Japanese.",
+  "source": "https://ux.getuploader.com/Pro_3ds/download/94",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "nocheats(フリーチート用)",
+   "author": "不明",
+   "description": "チートは入っていません。自分のコードを使うためのもので、アドレスの表示や記録もできます。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "2020-06-07",
+    "date": "2020-06-07",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/nocheats.3gx",
+      "size": 539740,
+      "sha256": "a66ade3abd959f6bc9e5604bc8d5ef2cc486719c4e7721229f01be072c88762a",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/nocheats-a66ade3abd959f6b.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ecga",
+  "name": "ECGA",
+  "reading": "てきとう 適当会社 解析 tekito ecga",
+  "author": "Tekito_256",
+  "date": "2024-05-12",
+  "description": "Tools for analyzing games, such as breakpoints and a hex editor.",
+  "source": "https://ux.getuploader.com/tekito_22/download/99",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "Its update feature downloads from an old website. Updating is not recommended.",
+  "ja": {
+   "author": "適当会社(Tekito_256)",
+   "description": "ゲームの解析用。ブレークポイントなどの機能があります。",
+   "caution": "更新の機能は、古いサイトからダウンロードします。更新はおすすめしません。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "1.4.7",
+    "date": "2024-05-12",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/ECGA.3gx",
+      "size": 650720,
+      "sha256": "1d135ff1f39886d66a73ab982b6fffee294c15475cb9f3bd8f881701863cbea2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ecga-1d135ff1f39886d6.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ctrpf-debug-0745",
+  "name": "CTRPF 0.7.4.5 (debug tools)",
+  "reading": "解析 かいせき デバッグ ctrpf debug",
+  "author": "Unknown",
+  "date": "2026-10-10",
+  "description": "Tools for analyzing games, such as address and pointer search. Some features work only on a real 3DS.",
+  "source": "https://ux.getuploader.com/3dscodeswiki/download/40",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "name": "CTRPF 0.7.4.5(解析用)",
+   "author": "不明",
+   "description": "ゲームの解析用。アドレスやポインタの検索などの機能があります。ウォッチポイントとブレークポイントは、実機でしか使えません。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "0.7.4.5",
+    "date": "2026-10-10",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/CTRPF-0.7.4.5.3gx",
+      "size": 1400005,
+      "sha256": "fef3b0c2ead36a9edeaa9a91362a6bfe4d68d46d074a10ec65b7b00e70b0376f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-debug-0745-fef3b0c2ead36a9e.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "panzer-blank",
+  "name": "Panzer 074",
+  "reading": "ぱんつぁー からの3gx panzer",
+  "author": "Panzer",
+  "date": "2023-01-21",
+  "description": "A blank plugin without cheats.",
+  "source": "https://ux.getuploader.com/youkaiplugin/download/120",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "A blank template with no features.",
+  "ja": {
+   "description": "チートの入っていない、空のプラグイン。",
+   "caution": "中身のないひな形。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "0.7.4",
+    "date": "2023-01-21",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/Panzer_074.3gx",
+      "size": 735865,
+      "sha256": "7dd46dad364abedabd0ca4822b771b37b0ff18b1958d8f381f9dc4ad94ce5be0",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/panzer-blank-7dd46dad364abeda.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "negi-blank",
+  "name": "negi",
+  "reading": "ねぎ しすてぃんぐ negi systing",
+  "author": "Systing",
+  "date": "2022-02-25",
+  "description": "A blank plugin without cheats.",
+  "source": "https://ux.getuploader.com/ZetoP/download/2",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "A blank template with no features.",
+  "ja": {
+   "description": "チートの入っていない、空のプラグイン。",
+   "caution": "中身のないひな形。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "2022-02-25",
+    "date": "2022-02-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/negi.3gx",
+      "size": 544908,
+      "sha256": "33b2b40184fcbcf7b3e678462c0c45c3dd7e56f5048b89155a3936a5d45662c2",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/negi-blank-33b2b40184fcbcf7.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ctrpf-060-blank",
+  "name": "CTRPF 0.6.0",
+  "reading": "からの3gx ctrpf blank",
+  "author": "Unknown",
+  "date": "2020-05-28",
+  "description": "A blank plugin without cheats.",
+  "source": "https://ux.getuploader.com/iM3DS/download/1",
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "caution": "A blank template with no features.",
+  "ja": {
+   "author": "不明",
+   "description": "チートの入っていない、空のプラグイン。",
+   "caution": "中身のないひな形。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "0.6.0",
+    "date": "2020-05-28",
+    "format": 2,
+    "files": [
+     {
+      "path": "{title}/CTRPF-0.6.0.3gx",
+      "size": 668004,
+      "sha256": "b81d4ef64e75f83e50b48e02e8a04454c3d4f0d95a30ba1e349b5f11173a9fc4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-060-blank-b81d4ef64e75f83e.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "acnl-blank-2019",
+  "name": "ACNL (blank)",
+  "reading": "からの3gx acnl blank",
+  "author": "Unknown",
+  "date": "2019-03-27",
+  "description": "A blank plugin without cheats.",
+  "source": "https://ux.getuploader.com/242372913700/download/2410",
+  "permission": "The included Readme allows free redistribution.",
+  "caution": "A blank template with no features.",
+  "ja": {
+   "name": "ACNL(空の3gx)",
+   "author": "不明",
+   "description": "チートの入っていない、空のプラグイン。",
+   "caution": "中身のないひな形。",
+   "permission": "同梱の Readme に「二次配布など自由にどうぞ。」と書かれています。"
+  },
+  "titles": [
+   "0000000000000000"
+  ],
+  "versions": [
+   {
+    "version": "2019-03-27",
+    "date": "2019-03-27",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/ACNL-blank.3gx",
+      "size": 505748,
+      "sha256": "9772741ea0c6db1c97d07562a11428f85b3b533e5e950b13236a24d32dae65f6",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/acnl-blank-2019-9772741ea0c6db1c.3gx"
+     }
+    ]
+   }
+  ]
  }
 ]

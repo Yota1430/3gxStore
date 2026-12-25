@@ -92,6 +92,7 @@
   "00040000001BEA00": {"name": "Ice Station Z (JP)", "reading": "Ice Station Z あいすすてーしょん ice station z isz", "icon": {"text": "Z", "color": "#3f86b8"}, "ja": {"name": "Ice Station Z"}},
   "0004000000190300": {"name": "Ice Station Z (US)", "reading": "Ice Station Z (北米版) あいすすてーしょん ice station z isz", "icon": {"text": "Z", "color": "#3f86b8"}, "ja": {"name": "Ice Station Z (北米版)"}},
   "0004000000199700": {"name": "Ice Station Z (EU)", "reading": "Ice Station Z (欧州版) あいすすてーしょん ice station z isz", "icon": {"text": "Z", "color": "#3f86b8"}, "ja": {"name": "Ice Station Z (欧州版)"}},
+  "000400000017B300": {"name": "Monster Strike (JP)", "reading": "モンスターストライク もんすたーすとらいく モンスト もんすと monster strike monst", "icon": {"text": "M", "color": "#c0603a"}, "ja": {"name": "モンスターストライク"}},
   "00040000001C1800": {"name": "Snack World: Trejarers (JP)", "reading": "スナックワールド トレジャラーズ すなっくわーるど とれじゃらーず", "icon": {"text": "S", "color": "#b0567f"}, "ja": {"name": "スナックワールド トレジャラーズ"}},
   "000400000F701700": {"name": "The Binding of Isaac: Rebirth (JP)", "reading": "The Binding of Isaac: Rebirth (JP) isaac あいざっく", "icon": {"text": "I", "color": "#7a5a8a"}, "ja": {"name": "アイザックの伝説 リバース"}},
   "0000000000000000": {"name": "Any game", "reading": "any all どのゲームでも どのげーむでも ぜんぶ すべて", "icon": {"text": "*", "color": "#6d7a77"}, "ja": {"name": "どのゲームでも"}}

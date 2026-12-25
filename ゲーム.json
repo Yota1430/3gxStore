@@ -51,6 +51,7 @@
   "000400000012F800": {"name": "Yo-kai Watch 2: Honke (JP)", "reading": "妖怪ウォッチ2 本家 ようかいうぉっち yokai watch 2 ほんけ", "icon": {"text": "H", "color": "#4a6fb5"}, "ja": {"name": "妖怪ウォッチ2 本家"}},
   "0004000000155100": {"name": "Yo-kai Watch 2: Shinuchi (JP)", "reading": "妖怪ウォッチ2 真打 ようかいうぉっち yokai watch 2 しんうち", "icon": {"text": "S", "color": "#7d5fb0"}, "ja": {"name": "妖怪ウォッチ2 真打"}},
   "00040000001B2A00": {"name": "Yo-kai Watch 2: Shinuchi (KR)", "reading": "妖怪ウォッチ2 真打 (韓国版) ようかいうぉっち yokai watch 2 しんうち", "icon": {"text": "S", "color": "#7d5fb0"}, "ja": {"name": "妖怪ウォッチ2 真打 (韓国版)"}},
+  "0004000000191000": {"name": "Yo-kai Watch 3: Sushi (JP)", "reading": "妖怪ウォッチ3 スシ ようかいうぉっち yokai watch 3 すし", "icon": {"text": "3", "color": "#b5402c"}, "ja": {"name": "妖怪ウォッチ3 スシ"}},
   "00040000001AF400": {"name": "Yo-kai Watch 3: Sukiyaki (JP)", "reading": "妖怪ウォッチ3 スキヤキ ようかいうぉっち yokai watch 3 すきやき", "icon": {"text": "3", "color": "#b5702c"}, "ja": {"name": "妖怪ウォッチ3 スキヤキ"}},
   "000400000016C700": {"name": "Yo-kai Watch Busters: Red Cat Team (JP)", "reading": "妖怪ウォッチバスターズ 赤猫団 ようかいうぉっちばすたーず あかねこだん yokai watch", "icon": {"text": "R", "color": "#c9543f"}, "ja": {"name": "妖怪ウォッチバスターズ 赤猫団"}},
   "000400000016C600": {"name": "Yo-kai Watch Busters: White Dog Squad (JP)", "reading": "妖怪ウォッチバスターズ 白犬隊 ようかいうぉっちばすたーず しろいぬたい yokai watch", "icon": {"text": "W", "color": "#4a6fb5"}, "ja": {"name": "妖怪ウォッチバスターズ 白犬隊"}},

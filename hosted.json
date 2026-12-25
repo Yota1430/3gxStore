@@ -89,6 +89,7 @@
   "date": "2026-01-25",
   "description": "Cheats for Animal Crossing: New Leaf, with Japanese kana-to-kanji conversion. In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/81",
+  "downloads": 31251,
   "permission": "The author allows redistribution of the versions other than betas.",
   "ja": {
    "description": "とびだせ どうぶつの森のプラグイン。漢字変換もあります。",
@@ -548,28 +549,6 @@
     ]
    },
    {
-    "version": "3.2.3",
-    "date": "2020-07-24",
-    "format": 1,
-    "titles": [
-     "0004000000086200"
-    ],
-    "files": [
-     {
-      "path": "{title}/CTRPF_me.3gx",
-      "size": 1056500,
-      "sha256": "9dd63456ca5a4f3621adc219061e0f26263ef6cc88b513d280b9ba4842b621a4",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-9dd63456ca5a4f36.3gx"
-     },
-     {
-      "path": "{title}/kanji_lst.txt",
-      "size": 9383,
-      "sha256": "72f661f40f312bd5627c8aa16bab55ca50e00cf944b6e3f1af7c774b5618eec7",
-      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/ctrpf-me-72f661f40f312bd5.txt"
-     }
-    ]
-   },
-   {
     "version": "3.2.2",
     "date": "2020-07-04",
     "format": 1,
@@ -1001,6 +980,7 @@
   "date": "2022-11-15",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700/download/2990",
+  "downloads": 4104,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "キノえもん",
@@ -1597,6 +1577,7 @@
   "date": "2020-06-24",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/46",
+  "downloads": 74,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "影師チート(Kageshi_Cheats)",
@@ -1952,6 +1933,7 @@
   "date": "2022-11-06",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/79",
+  "downloads": 239,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "とびだせ どうぶつの森のプラグイン。",
@@ -2125,6 +2107,7 @@
   "date": "2022-11-06",
   "description": "Cheats for Animal Crossing: New Leaf amiibo+. In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/79",
+  "downloads": 239,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "とびだせ どうぶつの森 amiibo+のプラグイン。",
@@ -2298,6 +2281,7 @@
   "date": "2024-05-29",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700/download/3061",
+  "downloads": 351,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "とびだせ どうぶつの森のプラグイン。",
@@ -2343,6 +2327,7 @@
   "date": "2024-03-15",
   "description": "Cheats for Animal Crossing: New Leaf that can be used without pausing the game. L + Right opens the menu.",
   "source": "https://ux.getuploader.com/242372913700/download/3046",
+  "downloads": 250,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "ゲームを止めずに使える、とびだせ どうぶつの森のプラグイン。L + 十字キー右でメニューを開きます。",
@@ -2375,6 +2360,7 @@
   "date": "2024-03-26",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/76",
+  "downloads": 139,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "Includes a feature that sends messages to a Discord server.",
   "ja": {
@@ -2424,6 +2410,7 @@
   "date": "2024-04-29",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700/download/3055",
+  "downloads": 351,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "Can send messages to Discord, show the Wi-Fi password, and replace itself with a file from an outside website.",
   "ja": {
@@ -2486,6 +2473,7 @@
   "date": "2024-05-17",
   "description": "Cheats for Animal Crossing: New Leaf. START opens AnimalPad, and R + Y opens the OSD menu.",
   "source": "https://ux.getuploader.com/242372913700/download/3058",
+  "downloads": 68,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "ゆうた",
@@ -2519,6 +2507,7 @@
   "date": "2023-01-01",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700/download/2999",
+  "downloads": 273,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "時 憂",
@@ -4325,6 +4314,7 @@
   "date": "2022-12-11",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700/download/2992",
+  "downloads": 255,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "あおい村長",
@@ -4371,6 +4361,7 @@
   "date": "2022-04-10",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700/download/2932",
+  "downloads": 124,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "とびだせ どうぶつの森のプラグイン。",
@@ -4403,6 +4394,7 @@
   "date": "2024-03-28",
   "description": "Cheats for Animal Crossing: New Leaf with its own menu. ZL opens it on New 3DS, and L + Right on Old 3DS.",
   "source": "https://ux.getuploader.com/242372913700/download/3050",
+  "downloads": 581,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "ねこたん",
@@ -4449,6 +4441,7 @@
   "date": "2024-10-28",
   "description": "A lighter version of Aion for Animal Crossing: New Leaf. ZL opens the menu on New 3DS, and L + Right on Old 3DS.",
   "source": "https://ux.getuploader.com/242372913700/download/3063",
+  "downloads": 111,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "ねこたん、gingingila",
@@ -4482,6 +4475,7 @@
   "date": "2020-03-26",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/12",
+  "downloads": 180,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "不明",
@@ -4515,6 +4509,7 @@
   "date": "2020-06-07",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/242372913700Douga/download/203",
+  "downloads": 1358,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "不明",
@@ -4548,6 +4543,7 @@
   "date": "2020-03-26",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/9",
+  "downloads": 45,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "不明",
@@ -4581,6 +4577,7 @@
   "date": "2020-03-26",
   "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
   "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/10",
+  "downloads": 185,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "とびだせ どうぶつの森のプラグイン。",
@@ -4695,6 +4692,7 @@
   "date": "2020-03-26",
   "description": "Cheats for Animal Crossing: New Leaf (US). Contains crude language.",
   "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/8",
+  "downloads": 317,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "とびだせ どうぶつの森(北米版)のプラグイン。英語で、下品な言葉が出ます。",
@@ -4727,6 +4725,7 @@
   "date": "2020-03-26",
   "description": "A smaller version of Foxxy for Old 3DS and 2DS, for Animal Crossing: New Leaf (US). Contains crude language.",
   "source": "https://ux.getuploader.com/plgplgplg3gx3gx3gx/download/7",
+  "downloads": 78,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "Old 3DS・2DS 向けの小さい Foxxy。とびだせ どうぶつの森(北米版)のプラグイン。英語で、下品な言葉が出ます。",
@@ -4824,6 +4823,7 @@
   "date": "2021-07-30",
   "description": "Cheats for Yo-kai Watch (JP). In Japanese.",
   "source": "https://ux.getuploader.com/tekito_22/download/88",
+  "downloads": 2582,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "妖怪ウォッチ1 Plugin(適当会社)",
@@ -4871,6 +4871,7 @@
   "date": "2021-08-18",
   "description": "Cheats for Yo-kai Watch 2: Shinuchi (JP). In Japanese.",
   "source": "https://ux.getuploader.com/tekito_22/download/91",
+  "downloads": 17859,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "妖怪ウォッチ2 真打 Plugin(適当会社)",
@@ -4918,6 +4919,7 @@
   "date": "2022-01-23",
   "description": "Cheats for Yo-kai Watch 3: Sukiyaki. Boss saving is always on. In Japanese.",
   "source": "https://ux.getuploader.com/youkaiplugin/download/54",
+  "downloads": 13182,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "えふ",
@@ -4944,6 +4946,249 @@
   ]
  },
  {
+  "id": "captainjf-sukiyaki-new",
+  "name": "CaptainJF Sukiyaki (New 3DS)",
+  "reading": "すきやき じゅあん たいちょう captainjf juan sukiyaki",
+  "author": "CaptainJF (Juan)",
+  "date": "2023-08-25",
+  "description": "Cheats for Yo-kai Watch 3: Sukiyaki on New 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/CaptainJF824/download/16",
+  "downloads": 3999,
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "CaptainJF(Juan村長)",
+   "description": "New 3DS 用の、妖怪ウォッチ3 スキヤキのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。",
+   "name": "CaptainJF スキヤキ(New 3DS用)"
+  },
+  "titles": [
+   "00040000001AF400"
+  ],
+  "versions": [
+   {
+    "version": "2023-08-25",
+    "date": "2023-08-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 735208,
+      "sha256": "c5ab8c642c0c2413404dcff1ed3a2671140faa73da5504dd3f2168cf533f56d8",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-c5ab8c642c0c2413.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-11-16",
+    "date": "2022-11-16",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 1060600,
+      "sha256": "283324283072d75bfc426288d377defd428d2c11192f97b265c81a0ea2d065e4",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-283324283072d75b.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-10-29",
+    "date": "2022-10-29",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 698276,
+      "sha256": "e4f13d2ceda8b6033a87d29f35366cdd93b75a5363ca6b58de73366c9ca83445",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-e4f13d2ceda8b603.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-10-19",
+    "date": "2022-10-19",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 595564,
+      "sha256": "57552137bd339dc71147dd3c91101bb74a3be6e03ee107224e73a8a06920a7f3",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-57552137bd339dc7.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-09-27",
+    "date": "2022-09-27",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 593036,
+      "sha256": "bb6b76d91b4a0550c201eee0a08fc8cd340e06e7f4cc0cc8dddcd28b79feca59",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-bb6b76d91b4a0550.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-09-25 (2)",
+    "date": "2022-09-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 591044,
+      "sha256": "1b42076e68b7c7bcf558482d68e7486cae3cc5f423e36e218b24fe987f33a3bf",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-1b42076e68b7c7bc.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-09-25",
+    "date": "2022-09-25",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 588940,
+      "sha256": "31f6b27fdcd021694771068d6f4b9c36717419cfcdb4f3b5f83fe53f8c3bfe3f",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-31f6b27fdcd02169.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-09-20 beta",
+    "date": "2022-09-20",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 587108,
+      "sha256": "caff5ee33b72fc21b6629cef7a82123d6360c74b1d756ee12c05c8ac23c46d13",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-caff5ee33b72fc21.3gx"
+     }
+    ]
+   },
+   {
+    "version": "2022-09-19 beta",
+    "date": "2022-09-19",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUKIYAKI.3gx",
+      "size": 585436,
+      "sha256": "c32d67675348dd31963e1984ee869ddb63123f443bb2b8e0850d9997930e7922",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-new-c32d67675348dd31.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "captainjf-sukiyaki-old",
+  "name": "CaptainJF Sukiyaki (Old 3DS)",
+  "reading": "すきやき じゅあん たいちょう captainjf juan sukiyaki",
+  "author": "CaptainJF (Juan)",
+  "date": "2022-09-27",
+  "description": "Cheats for Yo-kai Watch 3: Sukiyaki on Old 3DS. In Japanese.",
+  "source": "https://ux.getuploader.com/CaptainJF824/download/7",
+  "downloads": 342,
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "CaptainJF(Juan村長)",
+   "description": "Old 3DS 用の、妖怪ウォッチ3 スキヤキのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。",
+   "name": "CaptainJF スキヤキ(Old 3DS用)"
+  },
+  "titles": [
+   "00040000001AF400"
+  ],
+  "versions": [
+   {
+    "version": "2022-09-27",
+    "date": "2022-09-27",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_old_SUKIYAKI.3gx",
+      "size": 592996,
+      "sha256": "d4b66101dc26bde141601471bef4340c1c89d18ddac4b7f1d829a25314262ca5",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sukiyaki-old-d4b66101dc26bde1.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "captainjf-sushi",
+  "name": "CaptainJF Sushi",
+  "reading": "すし じゅあん たいちょう captainjf juan sushi",
+  "author": "CaptainJF (Juan)",
+  "date": "2022-09-28",
+  "description": "Cheats for Yo-kai Watch 3: Sushi. In Japanese.",
+  "source": "https://ux.getuploader.com/CaptainJF824/download/8",
+  "downloads": 10612,
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "CaptainJF(Juan村長)",
+   "description": "妖怪ウォッチ3 スシのプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。",
+   "name": "CaptainJF スシ"
+  },
+  "titles": [
+   "0004000000191000"
+  ],
+  "versions": [
+   {
+    "version": "2022-09-28",
+    "date": "2022-09-28",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/CaptainJF_New_SUSHI.3gx",
+      "size": 593420,
+      "sha256": "827e2d755b68cbbf2a76e988c7cc90619b449684da626fe3c9f3aa3760f92322",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/captainjf-sushi-827e2d755b68cbbf.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "juan3gx",
+  "name": "Juan3GX",
+  "reading": "じゅあん たいちょう とびもり captainjf juan",
+  "author": "CaptainJF (Juan)",
+  "date": "2022-07-03",
+  "description": "Cheats for Animal Crossing: New Leaf. In Japanese.",
+  "source": "https://ux.getuploader.com/CaptainJF824/download/1",
+  "downloads": 45,
+  "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
+  "ja": {
+   "author": "CaptainJF(Juan村長)",
+   "description": "とびだせ どうぶつの森のプラグイン。",
+   "permission": "uploader.jp の閉鎖(2027年1月)にそなえて保存したものです。作者の許可は確認できていません。"
+  },
+  "titles": [
+   "0004000000086200"
+  ],
+  "versions": [
+   {
+    "version": "1.5.0",
+    "date": "2022-07-03",
+    "format": 1,
+    "files": [
+     {
+      "path": "{title}/Juan.3gx",
+      "size": 854484,
+      "sha256": "f37370089c8f818cb6fc80b740d91b1bb829adff51cd8d630ad797b556673c9b",
+      "url": "https://github.com/Yota1430/3gxStore/releases/download/catalog/juan3gx-f37370089c8f818c.3gx"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "taimanin-new",
   "name": "taimanin (New 3DS)",
   "reading": "たいまにん すきやき taimanin sukiyaki",
@@ -4951,6 +5196,7 @@
   "date": "2025-06-09",
   "description": "For Yo-kai Watch 3: Sukiyaki on New 3DS. Map warp, model and stat changes, and debugging tools. In Japanese.",
   "source": "https://ux.getuploader.com/3dscodeswiki/download/14",
+  "downloads": 720,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "taimanin(New 3DS用)",
@@ -5011,6 +5257,7 @@
   "date": "2025-06-09",
   "description": "For Yo-kai Watch 3: Sukiyaki on Old 3DS. Map warp, model and stat changes, and debugging tools. In Japanese.",
   "source": "https://ux.getuploader.com/3dscodeswiki/download/14",
+  "downloads": 769,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "taimanin(Old 3DS用)",
@@ -5084,6 +5331,7 @@
   "date": "2020-06-13",
   "description": "Cheats for Yo-kai Watch Busters on New 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/B1usagi/download/9",
+  "downloads": 1615,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "Keito(New 3DS 用)",
@@ -5132,6 +5380,7 @@
   "date": "2020-05-05",
   "description": "Cheats for Yo-kai Watch Busters on Old 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/B1usagi/download/8",
+  "downloads": 442,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "Keito(Old 3DS 用)",
@@ -5167,6 +5416,7 @@
   "date": "2021-02-27",
   "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew on New 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/youkaiplugin/download/7",
+  "downloads": 5652,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "でぐ(New 3DS 用)",
@@ -5202,6 +5452,7 @@
   "date": "2021-02-27",
   "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew on Old 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/youkaiplugin/download/7",
+  "downloads": 5652,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "でぐ(Old 3DS 用)",
@@ -5237,6 +5488,7 @@
   "date": "2020-08-31",
   "description": "Cheats for Yo-kai Watch Busters: Red Cat Team on New 3DS. Boss saving starts automatically. In Japanese.",
   "source": "https://ux.getuploader.com/B1usagi/download/58",
+  "downloads": 687,
   "permission": "The uploader says that the author allowed redistribution.",
   "ja": {
    "name": "Assassin / 六道輪廻(赤猫団)",
@@ -5297,6 +5549,7 @@
   "date": "2020-08-31",
   "description": "Cheats for Yo-kai Watch Busters: White Dog Squad on New 3DS. Boss saving starts automatically. In Japanese.",
   "source": "https://ux.getuploader.com/B1usagi/download/58",
+  "downloads": 687,
   "permission": "The uploader says that the author allowed redistribution.",
   "ja": {
    "name": "Assassin / 六道輪廻(白犬隊)",
@@ -5357,6 +5610,7 @@
   "date": "2021-05-22",
   "description": "Cheats for Yo-kai Watch Busters: Moon Rabbit Crew on New 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/B1usagi/download/66",
+  "downloads": 682,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "れんと",
@@ -5425,6 +5679,7 @@
   "date": "2022-07-20",
   "description": "Cheats for Yo-kai Watch Busters. In Japanese.",
   "source": "https://ux.getuploader.com/pipe/download/44",
+  "downloads": 1453,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "妖怪ウォッチバスターズのプラグイン。",
@@ -5471,6 +5726,7 @@
   "date": "2022-03-13",
   "description": "Cheats for Yo-kai Watch Busters: White Dog Squad. In Japanese.",
   "source": "https://ux.getuploader.com/pipe/download/21",
+  "downloads": 13,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "妖怪ウォッチバスターズ 白犬隊のプラグイン。",
@@ -5503,6 +5759,7 @@
   "date": "2022-03-13",
   "description": "Cheats for Yo-kai Watch Busters: White Dog Squad on Old 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/pipe/download/20",
+  "downloads": 18,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "YB-AS(Old 3DS 用)",
@@ -5536,6 +5793,7 @@
   "date": "2019-06-21",
   "description": "Cheats for Yo-kai Watch Busters. The original file name was ACNL.3gx. In Japanese.",
   "source": "https://ux.getuploader.com/NCS/download/40",
+  "downloads": 59,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "ACNL.3gx(バスターズ用)",
@@ -5571,6 +5829,7 @@
   "date": "2020-08-10",
   "description": "A joke plugin for Yo-kai Watch Busters on New 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/tekito_22/download/60",
+  "downloads": 93,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "A joke plugin. The author recommends removing it right after trying it.",
   "ja": {
@@ -5608,6 +5867,7 @@
   "date": "2020-08-10",
   "description": "A joke plugin for Yo-kai Watch Busters on Old 3DS. In Japanese.",
   "source": "https://ux.getuploader.com/tekito_22/download/60",
+  "downloads": 93,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "A joke plugin. The author recommends removing it right after trying it.",
   "ja": {
@@ -5645,6 +5905,7 @@
   "date": "2024-12-16",
   "description": "Cheats for Yo-kai Watch Busters 2. In Japanese.",
   "source": "https://ux.getuploader.com/nkzt5029/download/21",
+  "downloads": 88,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "description": "妖怪ウォッチバスターズ2 のプラグイン。",
@@ -5678,6 +5939,7 @@
   "date": "2022-03-24",
   "description": "Cheats for Mario Kart 7 (JP). In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/41",
+  "downloads": 2120,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "マリカー7 3gx(Lq)",
@@ -5711,6 +5973,7 @@
   "date": "2020-07-11",
   "description": "Cheats for Mario Kart 7 (JP). Contains slightly inappropriate words. In Japanese.",
   "source": "https://ux.getuploader.com/onineko/download/11",
+  "downloads": 191,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "マリカー7 3gx(ドナルド村)",
@@ -5745,6 +6008,7 @@
   "date": "2022-07-16",
   "description": "DarkFlare's Mario Kart 7 plugin translated into Japanese.",
   "source": "https://ux.getuploader.com/39_maitti/download/10",
+  "downloads": 272,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "MK7-JPN",
@@ -5779,6 +6043,7 @@
   "date": "2019-06-21",
   "description": "An old plugin with cheats for Mario Kart 7. The supported regions are not stated.",
   "source": "https://ux.getuploader.com/NCS/download/34",
+  "downloads": 105,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "DarkFlare's MK7 Plugin(旧版)",
@@ -5814,6 +6079,7 @@
   "date": "2022-04-06",
   "description": "Cheats for Monster Hunter XX. In Japanese.",
   "source": "https://ux.getuploader.com/pipette/download/63",
+  "downloads": 4802,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "Includes a feature that shows other players' IP addresses online. Do not use it to bother others.",
   "ja": {
@@ -5874,6 +6140,7 @@
   "date": "2022-04-06",
   "description": "Cheats for Monster Hunter XX. In Japanese.",
   "source": "https://ux.getuploader.com/pipe/download/39",
+  "downloads": 22,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "Includes a feature that shows other players' IP addresses online. Do not use it to bother others.",
   "ja": {
@@ -5909,6 +6176,7 @@
   "date": "2022-04-30",
   "description": "Cheats for The Battle Cats POP! (JP). Back up your save data first. In Japanese.",
   "source": "https://ux.getuploader.com/NTR_CFW0000/download/53",
+  "downloads": 626,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "まろ",
@@ -5942,6 +6210,7 @@
   "date": "2022-06-10",
   "description": "Cheats for The Denpa Men RPG FREE! In Japanese.",
   "source": "https://ux.getuploader.com/marochan/download/12",
+  "downloads": 3960,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "まろ",
@@ -6119,6 +6388,7 @@
   "date": "2025-05-05",
   "description": "Cheats for Monster Strike 1.1.0 only. In Japanese.",
   "source": "https://ux.getuploader.com/3dscodeswiki/download/7",
+  "downloads": 550,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "author": "不明",
@@ -6186,6 +6456,7 @@
   "date": "2024-05-12",
   "description": "Tools for analyzing games, such as breakpoints and a hex editor.",
   "source": "https://ux.getuploader.com/tekito_22/download/99",
+  "downloads": 1406,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "Its update feature downloads from an old website. Updating is not recommended.",
   "ja": {
@@ -6221,6 +6492,7 @@
   "date": "2026-10-10",
   "description": "Tools for analyzing games, such as address and pointer search. Some features work only on a real 3DS.",
   "source": "https://ux.getuploader.com/3dscodeswiki/download/40",
+  "downloads": 68,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "ja": {
    "name": "CTRPF 0.7.4.5(解析用)",
@@ -6255,6 +6527,7 @@
   "date": "2023-01-21",
   "description": "A blank plugin without cheats.",
   "source": "https://ux.getuploader.com/youkaiplugin/download/120",
+  "downloads": 649,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "A blank template with no features.",
   "ja": {
@@ -6289,6 +6562,7 @@
   "date": "2022-02-25",
   "description": "A blank plugin without cheats.",
   "source": "https://ux.getuploader.com/ZetoP/download/2",
+  "downloads": 34,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "A blank template with no features.",
   "ja": {
@@ -6323,6 +6597,7 @@
   "date": "2020-05-28",
   "description": "A blank plugin without cheats.",
   "source": "https://ux.getuploader.com/iM3DS/download/1",
+  "downloads": 368,
   "permission": "Saved from uploader.jp, which closes in January 2027. The author's permission has not been confirmed.",
   "caution": "A blank template with no features.",
   "ja": {

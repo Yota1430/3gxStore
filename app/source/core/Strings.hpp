@@ -53,6 +53,12 @@ namespace core
         SkipLuma, More, WhatsNew, NotesLoading, NotesNone, NotesWait, NotesFailed,
         SourceQr, RequestPlugin, RequestNote, BatchNoSpace,
         Popular, Downloads, DownloadsShort, Stars, OrderNew, OrderPopular, TabPopular, RecentFooter,
+        SdCheck, SdChecking, SdCheckCount, SdCheckFound, SdCheckNone, SdCheckUnread, SdCheckLimit, SdCheckAction,
+        RiskPin, RiskLumaConfig, RiskBoot, RiskNand, RiskWipe, RiskHidden, CautionBadge, CautionNext, CautionAgain, CautionSure,
+        ChoosePlugin, ChooseOff, ChooseNone, PluginsChooseFooter,
+        Diagnose, DiagnoseFound, DiagnoseNone, DiagnoseVersion, DiagnoseMore, LoaderOff, LoaderMissing,
+        TroubleDisabled, TroubleExtension, TroubleShortName, TroubleLetters, TroubleUnreadable, TroubleNotPlugin, TroubleDamaged, TroubleNewFormat,
+        TroubleEmulator, TroubleWrongGame, TroubleNoGame, TroubleSeveral, TroubleTooLarge,
         Count,
     };
 

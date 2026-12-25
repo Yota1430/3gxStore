@@ -14,6 +14,9 @@ import urllib.request
 import zipfile
 from pathlib import Path, PurePosixPath
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from risk3gx import risks
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA_EXT = {".bmp", ".txt", ".bin", ".png", ".cwav", ".bcwav", ".inv", ".json", ".lang", ".dat", ".cfg", ".ini"}
 MAX_ASSET = 64 * 1024 * 1024
@@ -22,14 +25,8 @@ MAX_MEMBERS_TOTAL = 1024 * 1024 * 1024
 MAX_VERSIONS = 30
 MAX_COMMITS = 10
 MAX_PAGES = 10
-SCAN = 1
-RISKS = {
-    "pin": rb"(?i)luma[/\\]pin|(?<![a-z0-9_])pin\.bin|PINF\x01\x00",
-    "luma-config": rb"(?i)luma[/\\]config\.bin",
-    "luma-ini": rb"(?i)luma[/\\]config\.ini",
-    "boot": rb"(?i)boot\.firm|boot9strap|arm9loaderhax|luma[/\\]payloads",
-    "nand": rb"(?i)nand:/|ctrnand|twln:/",
-}
+SCAN = 2
+
 
 def gh(path):
     for _ in range(4):
@@ -77,11 +74,6 @@ def download(url, path, size):
             error = e
         time.sleep(2 * (i + 1))
     raise RuntimeError(f"取れない: {url}: {error}")
-
-
-def risks(data):
-    views = (data, data[0::2], data[1::2])
-    return sorted(name for name, pattern in RISKS.items() if any(re.search(pattern, view) for view in views))
 
 
 def parse_3gx(data):

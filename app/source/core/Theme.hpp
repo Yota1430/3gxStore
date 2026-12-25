@@ -23,6 +23,9 @@ namespace core
         Input,
         Badge,
         OnBadge,
+        Caution,
+        CautionBadge,
+        OnCautionBadge,
         Count,
     };
 
@@ -49,5 +52,6 @@ namespace core
         { Color::Ink, Color::Input },
         { Color::OnAccent, Color::Accent }, { Color::OnAccentDim, Color::Accent }, { Color::OnAccentOk, Color::Accent },
         { Color::OnBadge, Color::Badge },
+        { Color::OnCautionBadge, Color::CautionBadge },
     };
 }

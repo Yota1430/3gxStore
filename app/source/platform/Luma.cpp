@@ -9,6 +9,7 @@
 namespace platform
 {
     using core::ForkState;
+    using core::LoaderState;
 
     static constexpr u32    kLumaInfo = 0x10000;
     static constexpr s32    kInfoVersion = 0, kInfoSdMode = 0x203, kInfoPath = 0x400;
@@ -23,6 +24,7 @@ namespace platform
         struct Probe
         {
             ForkState           fork = ForkState::Unknown;
+            LoaderState         loader = LoaderState::Unknown;
             char                revision[kRevisionSize + 1] = {};
             bool                canLoadOld = false;
             std::atomic<bool>   done { false };
@@ -41,7 +43,12 @@ namespace platform
             opened = svcConnectToPort(&port, "plg:ldr");
         }
         if (R_FAILED(opened))
-            return R_DESCRIPTION(opened) == RD_NOT_FOUND ? ForkState::Absent : ForkState::Unknown;
+        {
+            if (R_DESCRIPTION(opened) != RD_NOT_FOUND)
+                return ForkState::Unknown;
+            probe.loader = LoaderState::Missing;
+            return ForkState::Absent;
+        }
 
         u32         *command = getThreadCommandBuffer();
         ForkState   fork = ForkState::Unknown;
@@ -65,6 +72,9 @@ namespace platform
                     probe.revision[0] = '\0';
             }
         }
+        command[0] = IPC_MakeHeader(2, 0, 0);
+        if (R_SUCCEEDED(svcSendSyncRequest(port)) && command[0] == IPC_MakeHeader(2, 2, 0) && R_SUCCEEDED(static_cast<Result>(command[1])))
+            probe.loader = command[2] != 0 ? LoaderState::On : LoaderState::Off;
         svcCloseHandle(port);
         return fork;
     }
@@ -97,6 +107,7 @@ namespace platform
         if (!probe->done)
             return;
         out.fork = probe->fork;
+        out.loader = probe->loader;
         out.revision = probe->revision;
         out.canLoadOld = probe->canLoadOld;
     }

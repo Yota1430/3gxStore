@@ -988,6 +988,59 @@ namespace core
         return { FileStatus::Ok, to };
     }
 
+    FileResult Installer::chooseFile(const std::string &folder, const std::string &chosen)
+    {
+        struct Step
+        {
+            std::string from, to;
+            uint32_t    size;
+        };
+
+        std::vector<std::string>    names;
+        std::vector<Step>           steps;
+        Step                        enable;
+        bool                        isFound = chosen.empty();
+
+        if (!_fs.list(folder, names))
+            return { FileStatus::Failed, folder };
+        for (const std::string &name : names)
+        {
+            const std::string   path = folder + "/" + name;
+            const bool          isChosen = samePath(path, chosen);
+            PluginFileName      file;
+            uint32_t            size = 0;
+
+            if (!splitPluginPath(path, file) || _fs.type(path) != EntryType::File)
+                continue;
+            if (!_fs.size(path, size))
+                return { FileStatus::Failed, path };
+            isFound = isFound || isChosen;
+            if (isChosen == !file.isDisabled())
+                continue;
+            file.suffix = isChosen ? "" : ".bk";
+            if (isChosen)
+                enable = { path, file.path(), size };
+            else
+                steps.push_back({ path, file.path(), size });
+        }
+        if (!isFound)
+            return { FileStatus::Missing, chosen };
+        if (!enable.from.empty())
+            steps.push_back(enable);
+        for (size_t i = 0; i < steps.size(); i++)
+        {
+            const FileResult result = moveFile(steps[i].from, steps[i].to, steps[i].size);
+
+            if (result.status == FileStatus::Ok)
+                continue;
+            for (; i > 0 && result.status != FileStatus::RollbackFailed; i--)
+                if (moveFile(steps[i - 1].to, steps[i - 1].from, steps[i - 1].size).status != FileStatus::Ok)
+                    return { FileStatus::RollbackFailed, steps[i - 1].from };
+            return result;
+        }
+        return { FileStatus::Ok, enable.from.empty() ? chosen : enable.to };
+    }
+
     DeleteResult Installer::deleteFile(const std::string &fullPath, uint32_t size, bool isOwned)
     {
         DeleteResult    result;

@@ -1,9 +1,11 @@
 #pragma once
 #include "core/BatchUpdate.hpp"
 #include "core/Catalog.hpp"
+#include "core/Diagnosis.hpp"
 #include "core/Installer.hpp"
 #include "core/Navigation.hpp"
 #include "core/PluginFile.hpp"
+#include "core/RiskScan.hpp"
 #include "core/QrCode.hpp"
 #include "core/SelfUpdate.hpp"
 #include "core/Settings.hpp"
@@ -33,11 +35,11 @@ namespace ui
         void    exit();
 
     private:
-        enum class Screen { Home, Plugins, Search, Detail, Versions, Settings, Languages, Themes, Switch, Actions, More, Qr };
-        enum class SettingRow { Language, Theme, AppStart, CatalogUpdate, AppUpdate, Luma, Request, Credits };
+        enum class Screen { Home, Plugins, Search, Detail, Versions, Settings, Languages, Themes, Switch, Actions, More, Qr, Choose };
+        enum class SettingRow { Language, Theme, AppStart, CatalogUpdate, AppUpdate, Luma, SdCheck, Diagnose, Request, Credits };
         enum class Tab { Local, All, Recent, Installed, SdCard };
         enum class MoreRow { Notes, Source, Versions };
-        enum class Action { Details, Rename, Enable, Disable, Delete, Remove };
+        enum class Action { Details, Rename, Enable, Disable, Choose, Diagnose, Delete, Remove };
 
         struct Line
         {
@@ -95,6 +97,7 @@ namespace ui
         void    updateActions();
         void    updateMore();
         void    updateQr();
+        void    updateChoose();
         void    updateDialog();
         void    updateBusy();
 
@@ -121,6 +124,8 @@ namespace ui
         void    askSearchText();
         void    refreshSearch();
         void    beginInstall();
+        void    askCaution(int step);
+        void    planInstall();
         platform::NetResult downloadAll();
         platform::NetResult unpackAll();
         platform::NetResult unpack(size_t archive);
@@ -130,6 +135,17 @@ namespace ui
         void    runRemove(const std::string &id, const std::string &titleId, const std::string &name);
         void    showRemoval(const std::string &name);
         void    startScan();
+        void    startSdCheck();
+        void    showSdCheck();
+        void    startDiagnosis(const std::string &path);
+        void    showDiagnosis(bool isSingle);
+        bool    canChoose() const;
+        void    openChoose(const std::string &titleId);
+        void    runChoose(const std::string &path);
+        std::string choiceName(const core::FoundPlugin &plugin) const;
+        int     enabledChoices() const;
+        size_t  currentChoice() const;
+        std::vector<std::string> listedHashes() const;
         void    syncScan(const std::string &folder);
         void    selectFile(const std::string &path);
         void    openActions(const FileTarget &target);
@@ -232,6 +248,8 @@ namespace ui
         void    drawMoreBottom();
         void    drawQrTop();
         void    drawQrBottom();
+        void    drawChooseTop();
+        void    drawChooseBottom();
         void    drawRecentTop();
         void    drawUpdatesTop();
         void    drawSettingsTop();
@@ -318,6 +336,24 @@ namespace ui
         core::ScanResult        _newScan;
         std::atomic<uint32_t>   _scanFolders { 0 }, _scanFound { 0 };
         core::FileCheck         _fileCheck;
+        struct RiskFile
+        {
+            std::string path;
+            uint8_t     risks = 0;
+        };
+        std::vector<RiskFile>   _risky;
+        struct TroubledFile
+        {
+            std::string                 path;
+            std::vector<core::Trouble>  troubles;
+        };
+        std::vector<TroubledFile>       _troubled;
+        std::vector<std::string>        _crowded;
+        std::vector<core::FoundPlugin>  _choices;
+        std::string             _choiceTitle;
+        ListView                _choiceList;
+        uint32_t                _checkedCount = 0, _unreadCount = 0;
+        bool                    _checkCancelled = false, _checkIncomplete = false;
         core::FileResult        _fileResult;
         core::DeleteResult      _deleteResult;
 

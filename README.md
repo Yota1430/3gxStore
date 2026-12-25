@@ -16,6 +16,10 @@
 - QR コードで、作者のページを開いたり、載せてほしい 3gx をリクエストしたりできます
 - SD に置く前に、ファイルが壊れていないかを SHA-256 で確かめます
 - SD の中の 3gx を全部一覧にして、名前変更・無効化・有効化・削除ができます
+- SD の中の 3gx に、SD を消す・`boot.firm` を書き換えるなどの危ない処理がないかを検査できます
+- 注意がいる 3gx には「注意」の札が付き、入れる前に 2 回確認します
+- 1 つのゲームに 3gx がいくつもあるとき、使うものを 1 つ選べます(公式の Luma3DS のとき)
+- 3gx が動かないときに、原因を調べられます
 - 古い形式の 3gx に必要な [MyLuma3DS](https://github.com/Yota1430/MyLuma3DS)(非公式の Luma3DS)に切り替えられます。今の `boot.firm` はバックアップとして残します
 - ダウンロード中は、進み具合・速さ・残り時間が出ます
 - 起動したときに、アプリの新しい版を確認してから、カタログを更新します(設定で別々にオフにできます)
@@ -40,7 +44,7 @@ uploader.jp で配られていた 3gx は、ここに保存して配っていま
 
 新しい版が出ていないかは、GitHub Actions が 1 日に 1 回調べて、一覧を自動で更新します。
 
-1 つずつの動作や安全性は確かめていません。オンラインでチートを使うと、利用停止になったり、ほかの人の迷惑になったりします。
+危ない処理がないかを自動で検査していますが、全部は見つけられません。1 つずつの動作や安全性は確かめていません。オンラインでチートを使うと、利用停止になったり、ほかの人の迷惑になったりします。
 
 「人気」の印は、1,000 回以上ダウンロードされた 3gx に付きます。おすすめや、安全という意味ではありません。回数は、配布元の GitHub のリリースの合計です。100 回未満のものと、リリースで配られていないものは、回数を出しません。師匠3gx Release 1 は、元の配布ページに出ていた回数(20,926 回)です。
 
@@ -70,6 +74,10 @@ Each plugin belongs to its author. If you are an author and do not want your plu
 - Open the author's page or request a plugin from your phone with a QR code
 - Every file is checked against its SHA-256 before it is placed on the SD card
 - List every 3gx on the SD card, and rename, disable, enable or delete it
+- Check the plugins on the SD card for risky code, such as wiping the SD card or replacing `boot.firm`
+- Plugins that need care have a "Caution" badge, and the app asks twice before installing them
+- Choose which plugin to use when a game has more than one (on official Luma3DS)
+- Find out why a plugin does not work
 - Optionally switch to [MyLuma3DS](https://github.com/Yota1430/MyLuma3DS), an unofficial build of Luma3DS that old-format plugins need. The current `boot.firm` is kept as a backup
 - Progress bars with download speed and time left
 - Checks for a new version of the app and then updates the catalog at startup. Each can be turned off in the settings
@@ -92,7 +100,7 @@ Plugins that were shared on uploader.jp are saved and hosted here, because that 
 
 **If you are the author of a plugin and do not want it here, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.**
 
-The plugins have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
+Plugins are scanned automatically for risky code, but the scan cannot find everything. They have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
 
 The "Popular" badge marks plugins with 1,000 or more downloads. It is not a recommendation, and it does not mean that a plugin is safe. The number is the total downloads of the plugin's GitHub releases. No number is shown below 100 downloads or when a plugin has no GitHub release. For Shisho 3gx Release 1, it is the number shown on its original download page (20,926).
 

@@ -171,6 +171,7 @@ namespace core
         const InstalledEntry    *ownerOf(const std::string &fullPath) const;
         FileCheck               checkFile(const std::string &fullPath, uint32_t size);
         FileResult              moveFile(const std::string &from, const std::string &to, uint32_t size);
+        FileResult              chooseFile(const std::string &folder, const std::string &chosen);
         DeleteResult            deleteFile(const std::string &fullPath, uint32_t size, bool isOwned);
 
         bool                    cleanTemp();

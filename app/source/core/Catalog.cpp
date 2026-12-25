@@ -368,6 +368,7 @@ namespace core
         plugin.downloads = readCount(json["downloads"]);
         plugin.stars = readCount(json["stars"]);
         plugin.permission = readText(json, "permission", 500, true);
+        plugin.caution = readText(json, "caution", 500, true);
         plugin.searchKey = makeSearchKey(plugin.name, json["reading"].str());
         plugin.baseGames = readTitles(json["titles"], catalog);
 
@@ -484,7 +485,7 @@ namespace core
         std::string key;
         size_t      skippedGames = 0;
         size_t      pluginsAt = 0;
-        bool        hasSchema = false, hasGames = false, hasPlugins = false, hasLuma = false;
+        bool        hasSchema = false, hasGames = false, hasPlugins = false, hasCautious = false, hasLuma = false;
 
         const auto fail = [&out](CatalogError error)
         {
@@ -544,6 +545,12 @@ namespace core
                 }
                 pluginsAt = reader.pos();
                 if (!reader.skip())
+                    return fail(CatalogError::BadJson);
+            }
+            else if (key == "cautious" && !hasCautious && hasSchema && hasGames)
+            {
+                hasCautious = true;
+                if (!readPlugins(reader, allowLocalHttp, out, progress))
                     return fail(CatalogError::BadJson);
             }
             else if (key == "luma" && !hasLuma)

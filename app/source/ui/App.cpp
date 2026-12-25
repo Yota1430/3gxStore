@@ -603,6 +603,8 @@ namespace ui
             back();
         else if (operateList(_pluginList, _input) && _pluginList.count > 0)
             openDetail(game.plugins[static_cast<size_t>(_pluginList.selected)], game.titleId);
+        else if (_input.pressed(KEY_X) && canChoose() && !game.isAny())
+            openChoose(game.titleId);
     }
 
     void App::askSearchText()
@@ -691,6 +693,8 @@ namespace ui
 
         _article = Article();
         addText(_article, width, fill(Str::DetailVersion, versionText(version)) + "  " + dateText(plugin.dateOf(version)), Color::Ink);
+        if (plugin.isCautious())
+            addText(_article, width, tr(Str::CautionBadge) + ": " + plugin.caution.shown(), Color::Warn);
         if (!plugin.author.shown().empty())
             addText(_article, width, fill(Str::Author, plugin.author.shown()), Color::Ink);
         if (!plugin.source.empty())
@@ -769,7 +773,7 @@ namespace ui
 
     void App::openSettings()
     {
-        _settingRows = { SettingRow::Language, SettingRow::Theme, SettingRow::AppStart, SettingRow::CatalogUpdate, SettingRow::AppUpdate, SettingRow::Luma, SettingRow::Request, SettingRow::Credits };
+        _settingRows = { SettingRow::Language, SettingRow::Theme, SettingRow::AppStart, SettingRow::CatalogUpdate, SettingRow::AppUpdate, SettingRow::Luma, SettingRow::SdCheck, SettingRow::Diagnose, SettingRow::Request, SettingRow::Credits };
         if (requestUrl().empty())
             _settingRows.erase(std::find(_settingRows.begin(), _settingRows.end(), SettingRow::Request));
         _settingList.place(0, kHeight - 26, 26);
@@ -791,6 +795,8 @@ namespace ui
                 case SettingRow::CatalogUpdate: openSwitch(Str::CatalogUpdateLabel, &Settings::updatesCatalog); break;
                 case SettingRow::AppUpdate:     _appUpdated || hasAppUpdate() ? openAppUpdate() : checkApp(true); break;
                 case SettingRow::Luma:          openLuma(); break;
+                case SettingRow::SdCheck:       startSdCheck(); break;
+                case SettingRow::Diagnose:      startDiagnosis(""); break;
                 case SettingRow::Request:       openQr(tr(Str::RequestPlugin), requestUrl()); break;
                 case SettingRow::Credits:       break;
             }
@@ -871,6 +877,26 @@ namespace ui
     }
 
     void App::beginInstall()
+    {
+        if (_catalog.plugins[_plugin].isCautious())
+            askCaution(1);
+        else
+            planInstall();
+    }
+
+    void App::askCaution(int step)
+    {
+        const Plugin &plugin = _catalog.plugins[_plugin];
+
+        if (step == 1)
+            showMessage(tr(Str::CautionBadge), Color::Warn, { { plugin.name.shown(), Color::Ink }, { plugin.caution.shown(), Color::Warn } },
+                        tr(Str::CautionNext), [this] { askCaution(2); }, DialogButton::Cancel);
+        else
+            showMessage(tr(Str::CautionAgain), Color::Warn, { { tr(Str::CautionSure), Color::Warn } }, tr(Str::Install),
+                        [this] { planInstall(); }, DialogButton::Cancel);
+    }
+
+    void App::planInstall()
     {
         const Plugin    &plugin = _catalog.plugins[_plugin];
         const Game      &game = _catalog.games[_targets[static_cast<size_t>(_targetList.selected)]];
@@ -1204,6 +1230,118 @@ namespace ui
         });
     }
 
+    void App::startSdCheck()
+    {
+        Busy busy;
+
+        _scanFolders = 0;
+        _scanFound = 0;
+        busy.title = tr(Str::SdCheck);
+        busy.label = Str::SdChecking;
+        busy.canCancel = true;
+        busy.isScan = true;
+        busy.after = [this] { showSdCheck(); };
+        startJob(std::move(busy), [this]
+        {
+            ScanOptions options;
+
+            options.skipped = { _installer.layout().temp() };
+            options.cancelled = [this] { return _transfer.cancel.load(); };
+            options.progress = [this](size_t folders, size_t files)
+            {
+                _scanFolders = static_cast<uint32_t>(folders);
+                _scanFound = static_cast<uint32_t>(files);
+            };
+
+            const ScanResult found = scanPlugins(_sd, options);
+
+            _risky.clear();
+            _checkedCount = _unreadCount = 0;
+            _checkCancelled = found.cancelled;
+            _checkIncomplete = found.incomplete;
+            _scanFound = 0;
+            for (const FoundPlugin &file : found.files)
+            {
+                if (_checkCancelled || _transfer.cancel.load())
+                {
+                    _checkCancelled = true;
+                    break;
+                }
+
+                const auto  source = _sd.open(file.path);
+                uint8_t     risks = 0;
+
+                if (source == nullptr || !scanRisks(*source, risks))
+                    _unreadCount++;
+                else
+                {
+                    _checkedCount++;
+                    if (risks != 0)
+                        _risky.push_back({ file.path, risks });
+                }
+                _scanFound++;
+            }
+            if (_risky.empty() || _checkCancelled)
+                return;
+
+            const std::vector<std::string> listed = listedHashes();
+
+            _risky.erase(std::remove_if(_risky.begin(), _risky.end(), [&](const RiskFile &file)
+            {
+                std::string sha256;
+                uint32_t    size = 0;
+
+                return _sd.hash(file.path, sha256, size) && std::binary_search(listed.begin(), listed.end(), sha256);
+            }), _risky.end());
+        });
+    }
+
+    std::vector<std::string> App::listedHashes() const
+    {
+        std::vector<std::string> hashes;
+
+        for (const Plugin &plugin : _catalog.plugins)
+            for (const Version &version : plugin.versions)
+            {
+                VersionFiles files;
+
+                if (loadVersion(_catalog, version, platform::kAllowLocalHttp, files))
+                    for (const CatalogFile &file : files.files)
+                        if (file.isPlugin)
+                            hashes.push_back(file.sha256);
+            }
+        std::sort(hashes.begin(), hashes.end());
+        return hashes;
+    }
+
+    void App::showSdCheck()
+    {
+        static constexpr std::pair<uint8_t, Str> kReasons[] = { { kRiskPin, Str::RiskPin }, { kRiskLumaConfig | kRiskLumaIni, Str::RiskLumaConfig },
+                                                                { kRiskBoot, Str::RiskBoot }, { kRiskNand, Str::RiskNand },
+                                                                { kRiskWipe, Str::RiskWipe }, { kRiskHidden, Str::RiskHidden } };
+
+        if (_checkCancelled)
+            return;
+
+        std::vector<std::pair<std::string, Color>> body = { { fill(Str::SdCheckCount, std::to_string(_checkedCount)), Color::Ink } };
+
+        if (_unreadCount != 0)
+            body.push_back({ fill(Str::SdCheckUnread, std::to_string(_unreadCount)), Color::Warn });
+        if (_checkIncomplete)
+            body.push_back({ tr(Str::ScanIncomplete), Color::Warn });
+        for (const RiskFile &file : _risky)
+        {
+            body.push_back({ "\n" + shownPath(file.path), Color::Ink });
+            for (const auto &reason : kReasons)
+                if ((file.risks & reason.first) != 0)
+                    body.push_back({ tr(reason.second), Color::Warn });
+        }
+        if (!_risky.empty())
+            body.push_back({ "\n" + tr(Str::SdCheckAction), Color::Ink });
+        body.push_back({ (_risky.empty() ? "\n" : "") + tr(Str::SdCheckLimit), Color::Dim });
+        showMessage(tr(_risky.empty() ? Str::SdCheckNone : Str::SdCheckFound), _risky.empty() ? Color::Ok : Color::Warn, body);
+    }
+
     void App::syncScan(const std::string &folder)
     {
         if (_scanned)
@@ -1222,7 +1360,8 @@ namespace ui
 
     void App::openActions(const FileTarget &target)
     {
-        PluginFileName file;
+        PluginFileName  file;
+        std::string     titleId;
 
         _target = target;
         _actions.clear();
@@ -1232,6 +1371,9 @@ namespace ui
         {
             _actions.push_back(Action::Rename);
             _actions.push_back(file.isDisabled() ? Action::Enable : Action::Disable);
+            if (canChoose() && placeOf(file, _installer.layout().plugins, titleId) == PluginPlace::Game)
+                _actions.push_back(Action::Choose);
+            _actions.push_back(Action::Diagnose);
         }
         _actions.push_back(target.isEntry ? Action::Remove : Action::Delete);
         _actionList.place(0, kHeight - 26, 31);
@@ -1256,7 +1398,8 @@ namespace ui
         if (!operateList(_actionList, _input))
             return;
 
-        PluginFileName file;
+        PluginFileName  file;
+        std::string     titleId;
 
         splitPluginPath(_target.path, file);
         switch (_actions[static_cast<size_t>(_actionList.selected)])
@@ -1274,6 +1417,13 @@ namespace ui
             case Action::Disable:
                 file.suffix = ".bk";
                 runMove(file.path());
+                break;
+            case Action::Choose:
+                if (placeOf(file, _installer.layout().plugins, titleId) == PluginPlace::Game)
+                    openChoose(titleId);
+                break;
+            case Action::Diagnose:
+                startDiagnosis(_target.path);
                 break;
             case Action::Delete:
                 askDelete();
@@ -1511,6 +1661,7 @@ namespace ui
                 case Screen::Actions: updateActions(); break;
                 case Screen::More:    updateMore(); break;
                 case Screen::Qr:      updateQr(); break;
+                case Screen::Choose:  updateChoose(); break;
             }
         if (_needsCatalog && !_busy.active && !_dialog.open && !_quit)
         {

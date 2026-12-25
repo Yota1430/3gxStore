@@ -52,10 +52,13 @@ namespace core
 
     enum class ForkState { Absent, Present, Unknown };
 
+    enum class LoaderState { Unknown, Missing, Off, On };
+
     struct RunningLuma
     {
         uint32_t    system = 0;
         ForkState   fork = ForkState::Absent;
+        LoaderState loader = LoaderState::Unknown;
         std::string revision;
         std::string path;
         bool        isSdMode = false;

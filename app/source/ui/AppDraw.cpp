@@ -120,17 +120,19 @@ namespace ui
     void App::drawPluginName(float x, float y, float height, float room, const Plugin &plugin, bool hasBadge, Color color)
     {
         constexpr float     kGap = 6, kBadgeHeight = 15;
-        const std::string   badge = tr(Str::Popular);
+        const std::string   badge = tr(plugin.isCautious() ? Str::CautionBadge : Str::Popular);
         const float         badgeWidth = std::ceil(_canvas.width(badge, kSmall)) + 8;
         const std::string   name = ellipsize(plugin.name.shown(), hasBadge ? room - kGap - badgeWidth : room, _canvas.measure(kNormal));
 
+        if (plugin.isCautious() && color == Color::Ink)
+            color = Color::Caution;
         _canvas.text(x, y, height, name, kNormal, color);
         if (!hasBadge)
             return;
         x = std::round(x + _canvas.width(name, kNormal) + kGap);
         y = std::round(y + (height - kBadgeHeight) / 2);
-        _canvas.roundRect(x, y, badgeWidth, kBadgeHeight, 3, Color::Badge);
-        _canvas.text(x + badgeWidth / 2, y, kBadgeHeight, badge, kSmall, Color::OnBadge, Align::Center);
+        _canvas.roundRect(x, y, badgeWidth, kBadgeHeight, 3, plugin.isCautious() ? Color::CautionBadge : Color::Badge);
+        _canvas.text(x + badgeWidth / 2, y, kBadgeHeight, badge, kSmall, plugin.isCautious() ? Color::OnCautionBadge : Color::OnBadge, Align::Center);
     }
 
     void App::drawPluginRow(float y, float height, bool selected, const Plugin &plugin, const std::string &right, int rank)
@@ -140,7 +142,7 @@ namespace ui
 
         if (rank != 0)
             _canvas.text(kPad + 16, y, height - 1, std::to_string(rank), kSmall, selected ? Color::OnAccentDim : Color::Dim, Align::Right);
-        drawPluginName(left, y, height - 1, room, plugin, rank == 0 && plugin.isPopular(), selected ? Color::OnAccent : Color::Ink);
+        drawPluginName(left, y, height - 1, room, plugin, plugin.isCautious() || (rank == 0 && plugin.isPopular()), selected ? Color::OnAccent : Color::Ink);
     }
 
     void App::drawHalfTabs(float y, float height, Str left, Str right, bool onRight, float scale)
@@ -241,7 +243,7 @@ namespace ui
         {
             if (y + kLineHeight > bottom)
                 break;
-            drawPluginName(kPad, y, kLineHeight, kTopWidth - kPad * 2, _catalog.plugins[plugin], _catalog.plugins[plugin].isPopular(), Color::Ink);
+            drawPluginName(kPad, y, kLineHeight, kTopWidth - kPad * 2, _catalog.plugins[plugin], _catalog.plugins[plugin].isCautious() || _catalog.plugins[plugin].isPopular(), Color::Ink);
             y += kLineHeight;
         }
     }
@@ -498,6 +500,8 @@ namespace ui
                 case Action::Rename:    name = Str::Rename; break;
                 case Action::Enable:    name = Str::Enable; break;
                 case Action::Disable:   name = Str::Disable; break;
+                case Action::Choose:    name = Str::ChoosePlugin; break;
+                case Action::Diagnose:  name = Str::Diagnose; break;
                 case Action::Delete:    name = Str::Delete; break;
                 case Action::Remove:    name = Str::Remove; break;
             }
@@ -536,7 +540,7 @@ namespace ui
         _canvas.rect(0, 28, kBottomWidth, 1, Color::Line);
         drawIcon(kPad, 4, 20, game);
         _canvas.textFit(kPad + 30, 0, 28, kBottomWidth - kPad * 2 - 30, game.name.shown(), kNormal, Color::Ink);
-        drawFooter(kBottomWidth, tr(Str::PluginsFooter));
+        drawFooter(kBottomWidth, tr(canChoose() && !game.isAny() ? Str::PluginsChooseFooter : Str::PluginsFooter));
     }
 
     void App::drawSearchTop()
@@ -713,6 +717,12 @@ namespace ui
             case SettingRow::AppUpdate:
                 drawPage(Str::AppUpdateLabel, appLines());
                 break;
+            case SettingRow::SdCheck:
+                drawPage(Str::SdCheck, {});
+                break;
+            case SettingRow::Diagnose:
+                drawPage(Str::Diagnose, {});
+                break;
             case SettingRow::Request:
                 drawPage(Str::RequestPlugin, { { tr(Str::RequestNote), Color::Ink } });
                 break;
@@ -741,10 +751,11 @@ namespace ui
             { tr(Str::LanguageLabel), languageName(_settings.language) }, { tr(Str::ThemeLabel), tr(kThemes[_settings.theme].name) },
             { tr(Str::AppStartLabel), switchName(_settings.updatesApp) }, { tr(Str::CatalogUpdateLabel), switchName(_settings.updatesCatalog) },
             { tr(Str::AppUpdateLabel), appState() },
-            { tr(Str::LumaName), lumaState() }, { tr(Str::RequestPlugin), "" }, { tr(Str::Credits), "Yota" } } };
+            { tr(Str::LumaName), lumaState() }, { tr(Str::SdCheck), "" }, { tr(Str::Diagnose), "" }, { tr(Str::RequestPlugin), "" }, { tr(Str::Credits), "Yota" } } };
 
         const SettingRow    selected = _settingRows[static_cast<size_t>(_settingList.selected)];
-        const bool          isAction = selected == SettingRow::AppUpdate || selected == SettingRow::Luma || selected == SettingRow::Request;
+        const bool          isAction = selected == SettingRow::AppUpdate || selected == SettingRow::Luma || selected == SettingRow::SdCheck || selected == SettingRow::Diagnose
+                                     || selected == SettingRow::Request;
         const Str           footer = selected == SettingRow::Credits ? Str::FooterBack : isAction ? Str::FooterSelect : Str::SettingsFooter;
 
         for (int i = 0; i < _settingList.count; i++)
@@ -927,6 +938,7 @@ namespace ui
                 case Screen::Actions: drawActionsTop(); break;
                 case Screen::More:    drawMoreTop(); break;
                 case Screen::Qr:      drawQrTop(); break;
+                case Screen::Choose:  drawChooseTop(); break;
             }
 
         _canvas.select(GFX_BOTTOM);
@@ -946,6 +958,7 @@ namespace ui
                 case Screen::Actions: drawActionsBottom(); break;
                 case Screen::More:    drawMoreBottom(); break;
                 case Screen::Qr:      drawQrBottom(); break;
+                case Screen::Choose:  drawChooseBottom(); break;
                 case Screen::Languages: drawChoices(_languageList, { tr(Str::LanguageEnglish), tr(Str::LanguageJapanese) }, static_cast<size_t>(_settings.language)); break;
                 case Screen::Switch:  drawChoices(_switchList, { tr(Str::On), tr(Str::Off) }, _settings.*_switchValue ? 0 : 1); break;
                 case Screen::Themes:

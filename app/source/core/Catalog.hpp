@@ -78,13 +78,14 @@ namespace core
     struct Plugin
     {
         std::string             id, date, source;
-        LocalText               name, author, description, permission;
+        LocalText               name, author, description, permission, caution;
         std::string             searchKey;
         std::vector<uint16_t>   baseGames;
         std::vector<uint16_t>   games;
         std::vector<Version>    versions;
         uint32_t                downloads = 0, stars = 0;
 
+        bool                    isCautious() const { return !caution.en.empty(); }
         bool                    isPopular() const { return downloads >= kPopularDownloads; }
         const std::string       &dateOf(const Version &version) const { return version.date.empty() ? date : version.date; }
         const std::vector<uint16_t> &gamesOf(const Version &version) const { return version.games.empty() ? baseGames : version.games; }

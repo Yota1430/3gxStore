@@ -32,9 +32,6 @@
       "description": "Minecraft の Modernization Megapack 用の設定と便利機能。"
      }
     }
-   ],
-   "allow": [
-    "luma-ini"
    ]
   },
   "zaksabeast/Pokemon-Bank-Offline-Mod": {
@@ -328,6 +325,9 @@
       "description": "妖怪ウォッチバスターズ2 用。作者の説明はない。"
      }
     }
+   ],
+   "allow": [
+    "hidden"
    ]
   },
   "Kou1236/CelebiHunter": {
@@ -505,10 +505,15 @@
       "0004000000030800"
      ],
      "description": "For Mario Kart 7 time trials.",
+     "caution": "It is encrypted, so its contents cannot be checked.",
      "ja": {
-      "description": "マリオカート7 のタイムアタック用。英語。"
+      "description": "マリオカート7 のタイムアタック用。英語。",
+      "caution": "暗号化されていて、中身を確かめられない。"
      }
     }
+   ],
+   "allow": [
+    "hidden"
    ]
   },
   "IcefirePhoenix/Tricord_3DS_Plugin": {
@@ -1228,9 +1233,6 @@
       "description": "妖怪ウォッチ2 真打のチート。"
      }
     }
-   ],
-   "allow": [
-    "boot"
    ]
   },
   "MiRiFu/yw3-3gx": {
@@ -1249,9 +1251,6 @@
       "description": "妖怪ウォッチ3 スキヤキのチート。"
      }
     }
-   ],
-   "allow": [
-    "boot"
    ]
   },
   "djaysan/3ds-ingame-guides": {
@@ -2214,27 +2213,6 @@
      "ja": {
       "description": "ジャンプのチート1つ。",
       "caution": "対応ゲームがわからない。ちがうゲームで使うと止まることがある。"
-     }
-    }
-   ]
-  },
-  "saigantomoki/saigantomoki": {
-   "items": [
-    {
-     "id": "saigan-mk7",
-     "name": "MarioKart7 (re-upload)",
-     "reading": "まりおかーと",
-     "match": "^MarioKart7\\.3gx$",
-     "titles": [
-      "0004000000030600",
-      "0004000000030700",
-      "0004000000030800"
-     ],
-     "description": "A re-uploaded Mario Kart 7 plugin.",
-     "caution": "Uploaded by someone other than the author. Its origin cannot be checked.",
-     "ja": {
-      "description": "再配布されたマリオカート7のプラグイン。",
-      "caution": "作者ではない人が置いたもの。出どころを確かめられない。"
      }
     }
    ]

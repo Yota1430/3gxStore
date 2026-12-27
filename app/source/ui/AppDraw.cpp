@@ -154,9 +154,9 @@ namespace ui
             const bool  active = i == current;
             const float x = width * static_cast<float>(i);
 
-            _canvas.rect(x, y, width, height - 2, Color::Panel);
-            _canvas.rect(x, y + height - 2, width, 2, active ? Color::Accent : Color::Line);
-            _canvas.text(x + width / 2, y, height - 2, tr(names[i]), scale, active ? Color::Ink : Color::Dim, Align::Center);
+            _canvas.rect(x, y, width, height - 2, active ? Color::Accent : Color::Panel);
+            _canvas.rect(x, y + height - 2, width, 2, active ? Color::OnAccent : Color::Line);
+            _canvas.text(x + width / 2, y, height - 2, tr(names[i]), scale, active ? Color::OnAccent : Color::Dim, Align::Center);
         }
     }
 
@@ -201,7 +201,8 @@ namespace ui
 
             const Game &game = _catalog.games[games[static_cast<size_t>(i)]];
 
-            drawRow(y, list.rowHeight, i == list.selected, game.name.shown(), countText(game.plugins.size(), Str::PluginOne, Str::PluginMany), &game);
+            drawRow(y, list.rowHeight, i == list.selected, game.name.shown(),
+                    game.plugins.empty() ? countText(game.cheats.size(), Str::TextOne, Str::TextMany) : countText(game.plugins.size(), Str::PluginOne, Str::PluginMany), &game);
         }
         drawScrollbar(list);
     }
@@ -237,7 +238,8 @@ namespace ui
             _canvas.text(left, y, 26, line, kBig, Color::Ink);
             y += 26;
         }
-        _canvas.text(left, y, kLineHeight, countText(game.plugins.size(), Str::SummaryOne, Str::SummaryMany) + (game.isAny() ? "" : "   ID: " + game.titleId), kNormal, Color::Dim);
+        _canvas.text(left, y, kLineHeight, (game.plugins.empty() ? "" : countText(game.plugins.size(), Str::SummaryOne, Str::SummaryMany))
+                     + (game.cheats.empty() ? "" : (game.plugins.empty() ? "" : "  ") + fill(Str::SummaryTexts, std::to_string(game.cheats.size()))) + (game.isAny() ? "" : "   ID: " + game.titleId), kNormal, Color::Dim);
         y = std::max(y + kLineHeight, kHeader + 8 + 48.0f) + 14;
         for (size_t plugin : game.plugins)
         {
@@ -287,14 +289,14 @@ namespace ui
             drawFileSummary(file->path, file->size);
         else if (const Game *game = selectedHomeGame())
             drawGameSummary(*game, offline ? kHeight - kFooter : kHeight - 4);
+        else if (_homeList.count > 0 && isCheatRow(static_cast<size_t>(_homeList.selected)))
+            drawCheatRowTop();
         else if (updateRows() != 0)
             drawUpdatesTop();
         else if (_tab == Tab::Recent && !_recent.empty())
             drawRecentTop();
         else if (_tab == Tab::Installed)
             drawEmpty(kHeader + 8, { tr(Str::NothingInstalled) });
-        else if (_tab == Tab::SdCard)
-            drawEmpty(kHeader + 8, { tr(_scanned ? Str::NoFiles : Str::ScanCanceled), tr(Str::ScanAgain) });
         else if (_catalog.plugins.empty())
             drawEmpty(kHeader + 8, { tr(Str::NoCatalog), tr(Str::Reload) });
         else if (_tab == Tab::Recent && _order == Order::Favorites)
@@ -479,7 +481,13 @@ namespace ui
                         disabled ? Color::Dim : Color::Ink, update ? Color::Ok : Color::Dim);
                 continue;
             }
-            const std::string   &path = _scan.files[index - updateRows()].path;
+            if (isCheatRow(index))
+            {
+                drawRow(y, _homeList.rowHeight, i == _homeList.selected, tr(Str::CheatManage), "");
+                continue;
+            }
+
+            const std::string   &path = _scan.files[index - headRows()].path;
             const bool          update = fileUpdate(path) != nullptr;
 
             splitPluginPath(path, file);
@@ -497,7 +505,7 @@ namespace ui
         if (canSort())
             drawSubTabs(kTabHeight, kOrderHeight, _hasPopular ? std::vector<Str> { Str::OrderNew, Str::OrderPopular, Str::OrderFavorites }
                         : std::vector<Str> { Str::OrderNew, Str::OrderFavorites }, currentOrder(), kSmall);
-        drawFooter(kBottomWidth, tr(canSort() ? Str::RecentFooter : _tab == Tab::Recent ? Str::HomeFooter : _tab == Tab::SdCard ? (selectedFile() == nullptr && !_updates.empty() ? Str::UpdateScanFooter : Str::SdCardFooter) : selectedInstalled() == nullptr && !_updates.empty() ? Str::FooterSelect : Str::InstalledFooter));
+        drawFooter(kBottomWidth, tr(canSort() ? Str::RecentFooter : _tab == Tab::Recent ? Str::HomeFooter : _tab == Tab::SdCard ? (selectedFile() == nullptr ? Str::UpdateScanFooter : Str::SdCardFooter) : selectedInstalled() == nullptr && !_updates.empty() ? Str::FooterSelect : Str::InstalledFooter));
     }
 
     void App::drawActionsTop()
@@ -541,6 +549,11 @@ namespace ui
     {
         const Game &game = _catalog.games[_game];
 
+        if (_showsCheats)
+        {
+            drawCheatListTop();
+            return;
+        }
         drawTopHeader(game.name.shown(), countText(game.plugins.size(), Str::PluginOne, Str::PluginMany));
         if (_pluginList.count > 0)
         {
@@ -554,7 +567,9 @@ namespace ui
     {
         const Game &game = _catalog.games[_game];
 
-        for (int i = 0; i < _pluginList.count; i++)
+        if (_showsCheats)
+            drawCheatListBottom();
+        for (int i = 0; i < _pluginList.count && !_showsCheats; i++)
         {
             const Plugin    &plugin = _catalog.plugins[game.plugins[static_cast<size_t>(i)]];
             float           y;
@@ -567,7 +582,14 @@ namespace ui
         _canvas.rect(0, 28, kBottomWidth, 1, Color::Line);
         drawIcon(kPad, 4, 20, game);
         _canvas.textFit(kPad + 30, 0, 28, kBottomWidth - kPad * 2 - 30, game.name.shown(), kNormal, Color::Ink);
-        drawFooter(kBottomWidth, tr(canChoose() && !game.isAny() ? Str::PluginsChooseFooter : Str::PluginsFooter));
+        if (!game.cheats.empty())
+        {
+            if (game.plugins.empty())
+                drawSubTabs(29, kOrderHeight, { Str::TabCheats }, 0, kNormal);
+            else
+                drawSubTabs(29, kOrderHeight, { Str::TabPlugins, Str::TabCheats }, _showsCheats ? 1 : 0, kNormal);
+        }
+        drawFooter(kBottomWidth, tr(!_showsCheats && canChoose() && !game.isAny() ? Str::PluginsChooseFooter : game.cheats.empty() || game.plugins.empty() ? Str::PluginsFooter : Str::PluginsTabsFooter));
     }
 
     void App::drawSearchTop()
@@ -969,6 +991,13 @@ namespace ui
                 case Screen::More:    drawMoreTop(); break;
                 case Screen::Qr:      drawQrTop(); break;
                 case Screen::Choose:  drawChooseTop(); break;
+                case Screen::Cheat:   drawCheatTop(); break;
+                case Screen::Codes:
+                case Screen::CodeText: drawCodesTop(); break;
+                case Screen::PlaceCheat: drawPlaceTop(); break;
+                case Screen::CheatGames: drawCheatGamesTop(); break;
+                case Screen::ManageCheats:
+                case Screen::CheatActions: drawManageTop(); break;
             }
 
         _canvas.select(GFX_BOTTOM);
@@ -989,6 +1018,13 @@ namespace ui
                 case Screen::More:    drawMoreBottom(); break;
                 case Screen::Qr:      drawQrBottom(); break;
                 case Screen::Choose:  drawChooseBottom(); break;
+                case Screen::Cheat:   drawCheatBottom(); break;
+                case Screen::Codes:   drawCodesBottom(); break;
+                case Screen::CodeText: drawCodeTextBottom(); break;
+                case Screen::PlaceCheat: drawPlaceBottom(); break;
+                case Screen::ManageCheats: drawManageBottom(); break;
+                case Screen::CheatGames: drawCheatGamesBottom(); break;
+                case Screen::CheatActions: drawCheatActionsBottom(); break;
                 case Screen::Languages: drawChoices(_languageList, { tr(Str::LanguageEnglish), tr(Str::LanguageJapanese) }, static_cast<size_t>(_settings.language)); break;
                 case Screen::Switch:  drawChoices(_switchList, { tr(Str::On), tr(Str::Off) }, _settings.*_switchValue ? 0 : 1); break;
                 case Screen::Themes:

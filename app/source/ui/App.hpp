@@ -1,6 +1,7 @@
 #pragma once
 #include "core/BatchUpdate.hpp"
 #include "core/Catalog.hpp"
+#include "core/CheatText.hpp"
 #include "core/Diagnosis.hpp"
 #include "core/Favorites.hpp"
 #include "core/Installer.hpp"
@@ -37,11 +38,13 @@ namespace ui
         void    exit();
 
     private:
-        enum class Screen { Home, Plugins, Search, Detail, Versions, Settings, Languages, Themes, Switch, Actions, More, Qr, Choose };
+        enum class Screen { Home, Plugins, Search, Detail, Versions, Settings, Languages, Themes, Switch, Actions, More, Qr, Choose, Cheat, Codes, CodeText, PlaceCheat, CheatGames, ManageCheats, CheatActions };
         enum class SettingRow { Language, Theme, AppStart, CatalogUpdate, AppUpdate, Luma, SdCheck, Diagnose, Request, Replies, Credits };
         enum class Tab { Local, All, Recent, Installed, SdCard };
         enum class Order { Newest, Popular, Favorites };
         enum class MoreRow { Favorite, Notes, Source, Versions };
+        enum class PlaceWay { Add, Replace, Name, Cancel };
+        enum class CheatAction { Codes, Enable, Disable, Rename, Delete };
         enum class Action { Update, Details, Rename, Enable, Disable, Choose, Diagnose, Delete, Remove };
 
         struct Line
@@ -73,6 +76,18 @@ namespace ui
             std::string path;
             uint32_t    size = 0;
         };
+        struct CurrentCheats
+        {
+            bool        exists = false, isReadable = false, isHidden = false;
+            uint32_t    size = 0;
+            size_t      codes = 0;
+            std::string name;
+        };
+        struct CheatGameRow
+        {
+            core::Game  game;
+            size_t      count = 0;
+        };
         struct Busy
         {
             bool                    active = false;
@@ -101,6 +116,14 @@ namespace ui
         void    updateMore();
         void    updateQr();
         void    updateChoose();
+        void    updateCheatList();
+        void    updateCheat();
+        void    updateCodes();
+        void    updateCodeText();
+        void    updatePlaceCheat();
+        void    updateManage();
+        void    updateCheatGames();
+        void    updateCheatActions();
         void    updateDialog();
         void    updateBusy();
 
@@ -146,6 +169,42 @@ namespace ui
         void    showSdCheck();
         void    startDiagnosis(const std::string &path);
         void    showDiagnosis(bool isSingle);
+        const core::CheatEntry &shownCheat() const;
+        size_t  manageRows() const;
+        size_t  slotCount() const { return _cheatBackups.size() + (_currentCheats.exists ? 1 : 0); }
+        const core::CheatBackup *shownSlot() const;
+        std::string slotTitle(const core::CheatBackup *slot) const;
+        std::string keptName(PlaceWay way) const;
+        PlaceWay    shownWay() const;
+        size_t  cheatRows() const { return _tab == Tab::SdCard ? 1 : 0; }
+        size_t  headRows() const { return updateRows() + cheatRows(); }
+        bool    isCheatRow(size_t index) const { return cheatRows() != 0 && index == updateRows(); }
+        void    openCheatGames();
+        bool    listCheatGames();
+        void    selectSlot(const std::string &name, bool isCurrent);
+        void    closeManage();
+        void    openCheatActions();
+        void    askSlotName();
+        void    askKeptName();
+        bool    enterCheatName(std::string &name);
+        void    refreshCheats();
+        void    showCheatTab(bool isCheats);
+        void    openCheat(size_t index);
+        void    fetchCheat(std::function<void()> after);
+        void    placeCheat();
+        void    writeCheat(bool isAdded);
+        void    openManage(const std::string &titleId);
+        void    changeCheats(std::function<core::CheatStatus(const std::string &)> change, const std::string &name, bool isCurrent);
+        void    openCodes(const std::string &title, const std::string &text);
+        void    layoutCode();
+        void    showCodeRows(std::vector<core::CheatRow> rows, int selected = 0);
+        void    showFolder(size_t folder, size_t from = 0);
+        void    askCodeSearch();
+        void    endCodeSearch();
+        void    closeCodes();
+        void    openCodeText(const core::CheatCode &code);
+        std::string folderText(size_t folder) const;
+        std::string rowName(const core::CheatRow &row) const;
         bool    canChoose() const;
         void    openChoose(const std::string &titleId);
         void    runChoose(const std::string &path);
@@ -264,6 +323,23 @@ namespace ui
         void    drawQrBottom();
         void    drawChooseTop();
         void    drawChooseBottom();
+        void    drawCheatListTop();
+        void    drawCheatListBottom();
+        void    drawCurrentCheats();
+        void    drawCheatTop();
+        void    drawCheatBottom();
+        void    drawCodesTop();
+        void    drawCodesBottom();
+        void    drawCodeTextBottom();
+        void    drawPlaceTop();
+        void    drawPlaceBottom();
+        void    drawManageBottom();
+        void    drawCheatGamesTop();
+        void    drawCheatGamesBottom();
+        void    drawCheatRowTop();
+        void    drawManageTop();
+        void    drawCheatActionsBottom();
+        void    drawNames(const ListView &list, const std::vector<std::string> &names, const std::vector<std::string> &rights = {});
         void    drawRecentTop();
         void    drawUpdatesTop();
         void    drawSettingsTop();
@@ -282,6 +358,7 @@ namespace ui
         Input                   _input;
         platform::SdFileSystem  _sd;
         core::Installer         _installer;
+        core::CheatStore        _cheats;
         core::StartupStatus     _startup = core::StartupStatus::Ok;
         platform::TitleScan     _titles;
         platform::SystemStatus  _status;
@@ -303,6 +380,25 @@ namespace ui
         std::vector<core::BatchItem>    _updates;
         ListView                _pluginList;
         size_t                  _game = 0;
+        bool                    _showsCheats = false;
+        size_t                  _cheat = 0;
+        CurrentCheats           _currentCheats;
+        std::vector<core::CheatBackup>  _cheatBackups;
+        std::string             _cheatText, _cheatTextId;
+        core::CheatStatus       _cheatStatus = core::CheatStatus::Ok;
+        bool                    _cheatFits = true;
+        core::CheatSummary      _codes;
+        std::vector<core::CheatRow> _codeRows;
+        std::vector<std::string>    _codeLines;
+        size_t                  _codeFolder = 0;
+        int                     _codeReturn = 0;
+        std::string             _codesTitle, _codeQuery;
+        int                     _shownCode = -1;
+        std::vector<PlaceWay>   _placeWays;
+        std::string             _cheatTitle, _placeStamp, _keptName;
+        std::vector<CheatGameRow>   _cheatGames;
+        std::vector<CheatAction>    _cheatActions;
+        ListView                _cheatList, _codeList, _lineList, _placeList, _manageList, _cheatGameList, _cheatActionList;
         ListView                _searchList;
         std::string             _query;
         bool                    _searchPlugins = false;
@@ -407,6 +503,7 @@ namespace ui
         platform::Worker        _worker;
     };
 
+    core::PadState  padState(const Input &input);
     bool        operateList(ListView &list, const Input &input);
     std::string sizeText(uint32_t bytes);
     std::string dateText(const std::string &date);

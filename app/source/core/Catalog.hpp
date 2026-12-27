@@ -32,7 +32,7 @@ namespace core
         LocalText           name;
         Icon                icon;
         std::string         searchKey;
-        std::vector<size_t> plugins;
+        std::vector<size_t> plugins, cheats;
 
         bool                isAny() const { return id == 0; }
     };
@@ -94,11 +94,20 @@ namespace core
         size_t                  defaultVersion(size_t game) const;
     };
 
+    struct CheatEntry
+    {
+        std::string             id, date, source, url, sha256;
+        LocalText               name, description, permission;
+        std::vector<uint16_t>   games;
+        uint32_t                size = 0, codes = 0, removed = 0;
+    };
+
     struct Catalog
     {
         std::string         text;
         std::vector<Game>   games;
         std::vector<Plugin> plugins;
+        std::vector<CheatEntry> cheats;
         LumaRelease         luma;
         size_t              skipped = 0;
 

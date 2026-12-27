@@ -1,4 +1,5 @@
 #include "core/Catalog.hpp"
+#include "core/CheatText.hpp"
 #include "core/Json.hpp"
 #include "core/SafePath.hpp"
 #include "core/Text.hpp"
@@ -391,7 +392,54 @@ namespace core
         return !plugin.versions.empty();
     }
 
-    static bool readPlugins(JsonReader &reader, bool allowLocalHttp, Catalog &out, Progress *progress)
+    static bool readCheat(const Json &json, bool allowLocalHttp, const Catalog &catalog, CheatEntry &cheat)
+    {
+        cheat.id = json["id"].str();
+        cheat.name = readText(json, "name", 80);
+        cheat.date = cleanText(json["date"].str(), 20);
+        cheat.source = cleanText(json["source"].str(), 300);
+        cheat.description = readText(json, "description", 1000, true);
+        cheat.permission = readText(json, "permission", 500, true);
+        cheat.url = json["url"].str();
+        cheat.codes = readCount(json["codes"]);
+        cheat.removed = readCount(json["removed"]);
+        cheat.games = readTitles(json["titles"], catalog);
+        for (uint16_t game : cheat.games)
+            if (catalog.games[game].isAny())
+                return false;
+        return json.isObject() && isPluginId(cheat.id) && !foldForSearch(cheat.name.en).empty() && !cheat.games.empty() && cheat.codes != 0
+            && isAllowedUrl(cheat.url, allowLocalHttp) && readHash(json["sha256"], cheat.sha256) && json["size"].toUint(cheat.size)
+            && cheat.size != 0 && cheat.size <= kMaxCheatSize
+            && std::none_of(catalog.cheats.begin(), catalog.cheats.end(), [&](const CheatEntry &other) { return other.id == cheat.id; });
+    }
+
+    static bool addPlugin(const Json &item, bool allowLocalHttp, Catalog &out)
+    {
+        Plugin plugin;
+
+        if (!readPlugin(item, allowLocalHttp, out, plugin, out.skipped))
+            return false;
+        for (uint16_t game : plugin.games)
+            out.games[game].plugins.push_back(out.plugins.size());
+        out.plugins.push_back(std::move(plugin));
+        return true;
+    }
+
+    static bool addCheat(const Json &item, bool allowLocalHttp, Catalog &out)
+    {
+        CheatEntry cheat;
+
+        if (!readCheat(item, allowLocalHttp, out, cheat))
+            return false;
+        for (uint16_t game : cheat.games)
+            out.games[game].cheats.push_back(out.cheats.size());
+        out.cheats.push_back(std::move(cheat));
+        return true;
+    }
+
+    using AddItem = bool (*)(const Json &, bool, Catalog &);
+
+    static bool readItems(JsonReader &reader, bool allowLocalHttp, Catalog &out, Progress *progress, AddItem add)
     {
         if (!reader.open('['))
             return false;
@@ -399,7 +447,6 @@ namespace core
         {
             const size_t    start = reader.pos();
             Json            item;
-            Plugin          plugin;
 
             if (!reader.read(item))
             {
@@ -410,13 +457,7 @@ namespace core
                     return false;
                 out.skipped++;
             }
-            else if (readPlugin(item, allowLocalHttp, out, plugin, out.skipped))
-            {
-                for (uint16_t game : plugin.games)
-                    out.games[game].plugins.push_back(out.plugins.size());
-                out.plugins.push_back(std::move(plugin));
-            }
-            else
+            else if (!add(item, allowLocalHttp, out))
                 out.skipped++;
             if (progress != nullptr)
                 progress->reach(static_cast<uint32_t>(reader.pos()));
@@ -485,7 +526,7 @@ namespace core
         std::string key;
         size_t      skippedGames = 0;
         size_t      pluginsAt = 0;
-        bool        hasSchema = false, hasGames = false, hasPlugins = false, hasCautious = false, hasLuma = false;
+        bool        hasSchema = false, hasGames = false, hasPlugins = false, hasCautious = false, hasCheats = false, hasLuma = false;
 
         const auto fail = [&out](CatalogError error)
         {
@@ -539,7 +580,7 @@ namespace core
                 hasPlugins = true;
                 if (hasSchema && hasGames)
                 {
-                    if (!readPlugins(reader, allowLocalHttp, out, progress))
+                    if (!readItems(reader, allowLocalHttp, out, progress, addPlugin))
                         return fail(CatalogError::BadJson);
                     continue;
                 }
@@ -550,7 +591,13 @@ namespace core
             else if (key == "cautious" && !hasCautious && hasSchema && hasGames)
             {
                 hasCautious = true;
-                if (!readPlugins(reader, allowLocalHttp, out, progress))
+                if (!readItems(reader, allowLocalHttp, out, progress, addPlugin))
+                    return fail(CatalogError::BadJson);
+            }
+            else if (key == "texts" && !hasCheats && hasSchema && hasGames)
+            {
+                hasCheats = true;
+                if (!readItems(reader, allowLocalHttp, out, progress, addCheat))
                     return fail(CatalogError::BadJson);
             }
             else if (key == "luma" && !hasLuma)
@@ -572,11 +619,13 @@ namespace core
         if (pluginsAt != 0)
         {
             reader.restart(pluginsAt);
-            if (!readPlugins(reader, allowLocalHttp, out, progress))
+            if (!readItems(reader, allowLocalHttp, out, progress, addPlugin))
                 return fail(CatalogError::BadJson);
         }
         for (Game &game : out.games)
             std::stable_sort(game.plugins.begin(), game.plugins.end(), [&out](size_t a, size_t b) { return isMorePopular(out.plugins[a], out.plugins[b]); });
+        for (Game &game : out.games)
+            std::stable_sort(game.cheats.begin(), game.cheats.end(), [&out](size_t a, size_t b) { return out.cheats[a].date > out.cheats[b].date; });
         return out.plugins.empty() && out.skipped != skippedGames ? fail(CatalogError::Empty) : CatalogError::None;
     }
 
@@ -598,7 +647,7 @@ namespace core
         std::vector<size_t> found;
 
         for (size_t i = 0; i < catalog.games.size(); i++)
-            if (!catalog.games[i].plugins.empty() && matchesFolded(catalog.games[i].searchKey, needle))
+            if ((!catalog.games[i].plugins.empty() || !catalog.games[i].cheats.empty()) && matchesFolded(catalog.games[i].searchKey, needle))
                 found.push_back(i);
         return found;
     }

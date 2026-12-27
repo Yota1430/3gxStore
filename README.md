@@ -14,6 +14,9 @@
 - 3gx を、新しい順か、ダウンロードの多い人気順で見られます。よくダウンロードされている 3gx には「人気」の印が付きます
 - 最新の版も昔の版も入れられ、更新の内容を読んだり、まとめて更新したりできます
 - QR コードで、作者のページを開いたり、載せてほしい 3gx をリクエストしたりできます
+- チートコードの txt も入れられます。今の txt に追加するか、置きかえるかを選べます。前の txt は、名前を付けて残せます
+- 入れた txt の名前変更・有効化・無効化・削除ができます
+- txt の中のコードを、フォルダ分けのまま見たり、検索したり、1 行ずつ読んだりできます
 - SD に置く前に、ファイルが壊れていないかを SHA-256 で確かめます
 - SD の中の 3gx を全部一覧にして、名前変更・無効化・有効化・削除ができます
 - このアプリで入れていない 3gx も、カタログにある版と中身が同じなら、新しい版に更新できます
@@ -42,7 +45,18 @@
 
 uploader.jp で配られていた 3gx は、ここに保存して配っています。uploader.jp は 2027年1月20日に全データを削除するので、そのあとは手に入らなくなるためです。作者が二次配布を禁止しているとわかったものは載せていません。ほとんどは作者の許可を確認できていません。許可がわかっているものは、アプリの中の 3gx の説明に書いてあります。
 
-**自分の 3gx を載せてほしくない作者の方は、[Issue](https://github.com/Yota1430/3gxStore/issues) か Discord (yota1430) でお知らせください。すぐに外します。**
+**自分の 3gx や txt を載せてほしくない作者の方は、[Issue](https://github.com/Yota1430/3gxStore/issues) か Discord (yota1430) でお知らせください。すぐに外します。**
+
+### チートコードの txt
+
+uploader.jp で配られていたチートコードの txt も、同じ理由で保存して配っています。入れる場所は `/cheats/<タイトル ID>.txt` で、Rosalina のチートメニューか、3gx の Action Replay で使います。
+
+- ほかの人をクラッシュさせる・操作する・キックするなどのコードは抜いています。名前や中身から探しているので、残っているかもしれません
+- 文字の形式は UTF-8 にそろえています
+- コードが多い txt は、Rosalina では途中までしか出ません
+- 1 つずつのコードがゲームで動くかは確かめていません
+
+### 更新と安全
 
 新しい版が出ていないかは、GitHub Actions が 1 日に 1 回調べて、一覧を自動で更新します。
 
@@ -74,6 +88,9 @@ Each plugin belongs to its author. If you are an author and do not want your plu
 - Sort plugins by newest or most popular. Widely downloaded plugins have a "Popular" badge
 - Install the latest version or an older one, see what changed, and update everything at once
 - Open the author's page or request a plugin from your phone with a QR code
+- Install cheat code txt files too. Add them to the current txt or replace it. The previous txt is kept under a name you choose
+- Rename, enable, disable or delete the txt files on the SD card
+- Browse the codes in a txt by folder, search them, and read them line by line
 - Every file is checked against its SHA-256 before it is placed on the SD card
 - List every 3gx on the SD card, and rename, disable, enable or delete it
 - Update plugins that you did not install with this app, if the file matches a version in the catalog
@@ -102,7 +119,18 @@ Most plugins are downloaded by the 3DS directly from the GitHub pages where they
 
 Plugins that were shared on uploader.jp are saved and hosted here, because that site deletes all of its data on January 20, 2027 and they would no longer be available. Plugins whose authors are known to forbid redistribution are not included. For most of them, the author's permission has not been confirmed. Where permission is known, the plugin's page in the app says so.
 
-**If you are the author of a plugin and do not want it here, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.**
+**If you are the author of a plugin or txt file and do not want it here, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.**
+
+### Cheat code txt files
+
+Cheat code txt files that were shared on uploader.jp are saved and hosted here for the same reason. They are installed to `/cheats/<title ID>.txt` and used from the Rosalina cheat menu or the Action Replay menu of a 3gx plugin.
+
+- Codes that crash, control or kick other players have been removed. They were found by name and content, so some may remain
+- All files are converted to UTF-8
+- Rosalina shows only part of a txt that has too many codes
+- The codes have not been individually tested in the games
+
+### Updates and safety
 
 Plugins are scanned automatically for risky code, but the scan cannot find everything. They have not been individually tested or checked for safety. Using cheats online can get you banned and spoils the game for others.
 
@@ -124,7 +152,7 @@ make cia BANNERTOOL=/path/to/bannertool
 
 The app reads `app.json` (its own latest version) and `catalog.json` from the `catalog` release. GitHub Actions looks for new versions once a day and updates it (`.github/workflows/catalog.yml`). If something looks wrong, the previous catalog is kept.
 
-Game names are in `ゲーム.json`, the GitHub repositories are in `github.json`, and the plugins hosted here are in `hosted.json`. To make the catalog by hand (needs a logged-in `gh`):
+Game names are in `ゲーム.json`, the GitHub repositories are in `github.json`, the plugins hosted here are in `hosted.json`, and the cheat code txt files are in `texts.json`. To make the catalog by hand (needs a logged-in `gh`):
 
 ```sh
 python tools/fetch_github.py index.json.gz

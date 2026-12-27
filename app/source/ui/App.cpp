@@ -68,7 +68,7 @@ namespace ui
 
     static std::string folderOf(const std::string &path) { return path.substr(0, path.rfind('/')); }
 
-    static PadState padState(const Input &input)
+    PadState padState(const Input &input)
     {
         const auto has = [&](u32 key) { return (input.repeat & key) != 0; };
 
@@ -86,7 +86,7 @@ namespace ui
         return out;
     }
 
-    App::App(): _installer(_sd, Layout()) {}
+    App::App(): _installer(_sd, Layout()), _cheats(_sd, CheatPaths()) {}
 
     bool App::init(const std::string &path)
     {
@@ -372,7 +372,7 @@ namespace ui
 
     bool App::isListed(const Game &game) const
     {
-        return !game.plugins.empty() && (_tab == Tab::All || isOnConsole(game));
+        return (!game.plugins.empty() || !game.cheats.empty()) && (_tab == Tab::All || isOnConsole(game));
     }
 
     void App::listRecent()
@@ -438,7 +438,7 @@ namespace ui
     void App::selectTab(Tab tab)
     {
         const bool  same = tab == _tab;
-        const int   selected = _homeList.selected - static_cast<int>(updateRows());
+        const int   selected = _homeList.selected - static_cast<int>(headRows());
 
         _tab = tab;
         _updates = listUpdates(_catalog, _installer.db());
@@ -458,7 +458,7 @@ namespace ui
         _homeList.reset(static_cast<int>(tabCount()));
         if (same && _homeList.count > 0)
         {
-            _homeList.selected = std::min(std::max(selected + static_cast<int>(updateRows()), 0), _homeList.count - 1);
+            _homeList.selected = std::min(std::max(selected + static_cast<int>(headRows()), 0), _homeList.count - 1);
             _homeList.showSelected();
         }
         if (tab == Tab::SdCard && !_scanTried)
@@ -471,7 +471,7 @@ namespace ui
         {
             case Tab::Recent:       return _recent.size();
             case Tab::Installed:    return _installer.db().entries.size() + updateRows();
-            case Tab::SdCard:       return _scan.files.size() + updateRows();
+            case Tab::SdCard:       return _scan.files.size() + headRows();
             default:                return _homeGames.size();
         }
     }
@@ -510,9 +510,9 @@ namespace ui
     {
         const size_t index = static_cast<size_t>(_homeList.selected);
 
-        if (_tab != Tab::SdCard || _homeList.count == 0 || index < updateRows())
+        if (_tab != Tab::SdCard || _homeList.count == 0 || index < headRows())
             return nullptr;
-        return &_scan.files[index - updateRows()];
+        return &_scan.files[index - headRows()];
     }
 
     bool operateList(ListView &list, const Input &input)
@@ -609,7 +609,9 @@ namespace ui
             {
                 if ((file = selectedFile()) == nullptr)
                 {
-                    if (!_updates.empty())
+                    if (isCheatRow(static_cast<size_t>(_homeList.selected)))
+                        openCheatGames();
+                    else if (!_updates.empty())
                         askUpdate(_updates, tr(Str::UpdateAll));
                     return;
                 }
@@ -658,16 +660,20 @@ namespace ui
     void App::openGame(size_t game)
     {
         _game = game;
-        _pluginList.place(29, kHeight - 29 - 26, 31);
-        _pluginList.reset(static_cast<int>(_catalog.games[game].plugins.size()));
+        showCheatTab(_catalog.games[game].plugins.empty());
         _screens.push_back(Screen::Plugins);
     }
 
     void App::updatePlugins()
     {
         const Game &game = _catalog.games[_game];
+        const bool  tapped = _input.tappedIn(0, 29, kBottomWidth, kOrderHeight) && (_input.touch.x >= kBottomWidth / 2) != _showsCheats;
 
-        if (_input.pressed(KEY_B))
+        if (!game.cheats.empty() && !game.plugins.empty() && (_input.pressed(KEY_L | KEY_R) || tapped))
+            showCheatTab(!_showsCheats);
+        else if (_showsCheats)
+            updateCheatList();
+        else if (_input.pressed(KEY_B))
             back();
         else if (operateList(_pluginList, _input) && _pluginList.count > 0)
             openDetail(game.plugins[static_cast<size_t>(_pluginList.selected)], game.titleId);
@@ -1454,7 +1460,7 @@ namespace ui
             return;
         for (size_t i = 0; i < _scan.files.size(); i++)
             if (foldCase(_scan.files[i].path) == foldCase(path))
-                _homeList.selected = static_cast<int>(i + updateRows());
+                _homeList.selected = static_cast<int>(i + headRows());
         _homeList.showSelected();
     }
 
@@ -1768,6 +1774,13 @@ namespace ui
                 case Screen::More:    updateMore(); break;
                 case Screen::Qr:      updateQr(); break;
                 case Screen::Choose:  updateChoose(); break;
+                case Screen::Cheat:   updateCheat(); break;
+                case Screen::Codes:   updateCodes(); break;
+                case Screen::CodeText: updateCodeText(); break;
+                case Screen::PlaceCheat: updatePlaceCheat(); break;
+                case Screen::CheatGames: updateCheatGames(); break;
+                case Screen::ManageCheats: updateManage(); break;
+                case Screen::CheatActions: updateCheatActions(); break;
             }
         if (_needsCatalog && !_busy.active && !_dialog.open && !_quit)
         {

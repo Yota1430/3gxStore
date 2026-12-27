@@ -59,6 +59,10 @@ namespace core
         Diagnose, DiagnoseFound, DiagnoseNone, DiagnoseVersion, DiagnoseMore, LoaderOff, LoaderMissing,
         TroubleDisabled, TroubleExtension, TroubleShortName, TroubleLetters, TroubleUnreadable, TroubleNotPlugin, TroubleDamaged, TroubleNewFormat,
         TroubleEmulator, TroubleWrongGame, TroubleNoGame, TroubleSeveral, TroubleTooLarge,
+        TabPlugins, TabCheats, PluginsTabsFooter, SummaryTexts, TextOne, TextMany, CodeOne, CodeMany, CodeNoName, CodeLineOne, CodeLineMany, CodeSearchHint, CodesFooter, CodeSearchFooter,
+        CheatRemoved, CheatOnline, CheatShowCodes, CheatAdd, CheatKeptAs, CheatKeptName, CheatCurrent, CheatNone, CheatNotUtf8, CheatAlready,
+        CheatHowTo, CheatTooMany, CheatLumaFirst, CheatManage, CheatManageNote, CheatManaged, CheatOneActive, CheatNameTaken,
+        CheatGetFailed, CheatTooLarge, CheatRestoreFailed,
         Count,
     };
 

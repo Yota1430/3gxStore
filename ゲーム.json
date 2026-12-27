@@ -96,5 +96,18 @@
   "000400000017B300": {"name": "Monster Strike (JP)", "reading": "モンスターストライク もんすたーすとらいく モンスト もんすと monster strike monst", "icon": {"text": "M", "color": "#c0603a"}, "ja": {"name": "モンスターストライク"}},
   "00040000001C1800": {"name": "Snack World: Trejarers (JP)", "reading": "スナックワールド トレジャラーズ すなっくわーるど とれじゃらーず", "icon": {"text": "S", "color": "#b0567f"}, "ja": {"name": "スナックワールド トレジャラーズ"}},
   "000400000F701700": {"name": "The Binding of Isaac: Rebirth (JP)", "reading": "The Binding of Isaac: Rebirth (JP) isaac あいざっく", "icon": {"text": "I", "color": "#7a5a8a"}, "ja": {"name": "アイザックの伝説 リバース"}},
+  "0004000000030A00": {"name": "Mario Kart 7 (KR)", "reading": "マリオカート7 (韓国版) まりおかーと7 mario kart mk7", "icon": {"text": "K", "color": "#c9543f"}, "ja": {"name": "マリオカート7 (韓国版)"}},
+  "000400000008B400": {"name": "Mario Kart 7 (TW)", "reading": "マリオカート7 (台湾版) まりおかーと7 mario kart mk7", "icon": {"text": "K", "color": "#c9543f"}, "ja": {"name": "マリオカート7 (台湾版)"}},
+  "000400000008B500": {"name": "Mario Kart 7 (CN)", "reading": "マリオカート7 (中国版) まりおかーと7 mario kart mk7", "icon": {"text": "K", "color": "#c9543f"}, "ja": {"name": "マリオカート7 (中国版)"}},
+  "0004000000048100": {"name": "Monster Hunter 3G", "reading": "モンスターハンター3G もんすたーはんたー3G MH3G tri", "icon": {"text": "3", "color": "#3f7fa8"}, "ja": {"name": "モンスターハンター3G"}},
+  "0004000000053B00": {"name": "Resident Evil: Revelations (JP)", "reading": "バイオハザード リベレーションズ ばいおはざーど りべれーしょんず biohazard revelations", "icon": {"text": "R", "color": "#8a4040"}, "ja": {"name": "バイオハザード リベレーションズ"}},
+  "0004000000078500": {"name": "Danball Senki Baku Boost", "reading": "ダンボール戦機 爆ブースト だんぼーるせんき ばくぶーすと lbx little battlers experience", "icon": {"text": "L", "color": "#b5702c"}, "ja": {"name": "ダンボール戦機 爆ブースト"}},
+  "00040000000B8B00": {"name": "Super Smash Bros. for Nintendo 3DS (JP)", "reading": "大乱闘スマッシュブラザーズ for Nintendo 3DS だいらんとうすまっしゅぶらざーず すまぶら スマブラ smash bros", "icon": {"text": "S", "color": "#a8485a"}, "ja": {"name": "大乱闘スマッシュブラザーズ for Nintendo 3DS"}},
+  "0004000000182E00": {"name": "Puzzle & Dragons X: Dragon Chapter", "reading": "パズドラクロス 龍の章 ぱずどらくろす りゅうのしょう パズドラX pazudora cross", "icon": {"text": "P", "color": "#7d5fb0"}, "ja": {"name": "パズドラクロス 龍の章"}},
+  "0004000000182F00": {"name": "Puzzle & Dragons X: God Chapter", "reading": "パズドラクロス 神の章 ぱずどらくろす かみのしょう パズドラX pazudora cross", "icon": {"text": "P", "color": "#b5702c"}, "ja": {"name": "パズドラクロス 神の章"}},
+  "000400000018B000": {"name": "Yo-kai Sangokushi", "reading": "妖怪三国志 ようかいさんごくし 妖怪三國志 yokai sangokushi", "icon": {"text": "Y", "color": "#8a6a2c"}, "ja": {"name": "妖怪三国志"}},
+  "00040000001A0000": {"name": "Team Kirby Clash Deluxe (JP)", "reading": "みんなで！カービィハンターズZ みんなで かーびぃはんたーずぜっと kirby clash hunters", "icon": {"text": "K", "color": "#c0607f"}, "ja": {"name": "みんなで！カービィハンターズZ"}},
+  "000400000F710900": {"name": "Back in 1995 (JP)", "reading": "Back in 1995 ばっくいん1995 back in 1995", "icon": {"text": "B", "color": "#4a6a7a"}, "ja": {"name": "Back in 1995"}},
+  "0004001000020700": {"name": "Mii Maker (JP)", "reading": "Miiスタジオ みいすたじお mii maker studio", "icon": {"text": "M", "color": "#5a8a5a"}, "ja": {"name": "Miiスタジオ"}},
   "0000000000000000": {"name": "Any game", "reading": "any all どのゲームでも どのげーむでも ぜんぶ すべて", "icon": {"text": "*", "color": "#6d7a77"}, "ja": {"name": "どのゲームでも"}}
 }

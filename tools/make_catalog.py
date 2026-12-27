@@ -174,6 +174,17 @@ def github_items(games, notes, path):
                    **({"caution": item["caution"]} if "caution" in item else {}),
                    "ja": item.get("ja", {}) | {"permission": "作者の GitHub から直接ダウンロードします。"}, "titles": titles, "versions": [v[0] for v in versions]}
 
+def text_items(games):
+    items = json.loads((ROOT / "texts.json").read_text(encoding="utf-8"))
+    for item in items:
+        missing = [t for t in item["titles"] if t not in games]
+        if missing or not item["titles"] or ANY in item["titles"]:
+            sys.exit(f"{item['id']}: 対応ゲームが正しくない: {missing}")
+        if item["codes"] <= 0 or item["removed"] < 0 or item["size"] <= 0:
+            sys.exit(f"{item['id']}: 数が正しくない")
+    return items
+
+
 def luma_release():
     done = subprocess.run(["gh", "api", f"repos/{LUMA}/releases/latest"], capture_output=True, text=True, encoding="utf-8")
     if done.returncode != 0:
@@ -227,17 +238,18 @@ def main():
         if missing:
             sys.exit(f"{item['id']}: ゲーム.json にない: {missing}")
     plugins += github_items(games, notes, index)
-    ids = [p["id"] for p in plugins]
+    texts = text_items(games)
+    ids = [p["id"] for p in plugins + texts]
     if len(set(ids)) != len(ids) or not all(re.fullmatch(r"[a-z0-9-]+", i) for i in ids):
         sys.exit("id が重なっているか、正しくない")
-    used = {t for p in plugins for t in p["titles"]}
-    catalog = {"schema": 2, "luma": luma_release(), "games": {t: games[t] for t in sorted(used, key=lambda t: (t == ANY, games[t]["name"].lower(), t))}, "plugins": [p for p in plugins if "caution" not in p], "cautious": [p for p in plugins if "caution" in p]}
+    used = {t for p in plugins + texts for t in p["titles"]}
+    catalog = {"schema": 2, "luma": luma_release(), "games": {t: games[t] for t in sorted(used, key=lambda t: (t == ANY, games[t]["name"].lower(), t))}, "plugins": [p for p in plugins if "caution" not in p], "cautious": [p for p in plugins if "caution" in p], "texts": texts}
     text = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
     out.write_text(text, encoding="utf-8", newline="\n")
     app_out.write_text(json.dumps(app_release() or {}, separators=(",", ":")), encoding="utf-8", newline="\n")
     for n in notes:
         print("注意:", n)
-    print(f"載せた: {len(plugins)} 件 / 版 {sum(len(p['versions']) for p in plugins)} / ゲーム {len(catalog['games'])} / {len(text.encode()) // 1024} KB")
+    print(f"載せた: {len(plugins)} 件 / 版 {sum(len(p['versions']) for p in plugins)} / txt {len(texts)} / ゲーム {len(catalog['games'])} / {len(text.encode()) // 1024} KB")
 
 
 if __name__ == "__main__":

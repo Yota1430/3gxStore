@@ -7,7 +7,8 @@ HEAD = """このアプリに載せている 3gx の一覧と、アプリが読�
 
 - 3gx はそれぞれの作者のものです。
 - GitHub の 3gx は、3DS が下の配布元から直接ダウンロードします。ここには置いていません。作者から個別の許可は取っていません。
-- 師匠3gx Release 1 だけは、ここにも置いています(同梱の README で二次配布が許可されています)。
+- uploader.jp で配られていた 3gx とチートコードの txt は、ここに保存して配っています(uploader.jp は 2027年1月20日に全データを削除します)。ほとんどは作者の許可を確認できていません。
+- txt からは、ほかの人をクラッシュさせる・操作する・キックするなどのコードを抜いています。
 - **載せてほしくない作者の方は、[Issue](https://github.com/Yota1430/3gxStore/issues) か Discord (yota1430) でお知らせください。すぐに外します。**
 
 ---
@@ -16,7 +17,8 @@ The plugins listed in the app, and the data it reads. To get the app, open the [
 
 - Each plugin belongs to its author.
 - Plugins on GitHub are downloaded by the 3DS directly from the sources below. They are not hosted here. The authors have not been asked individually.
-- Only Shisho 3gx Release 1 is also hosted here, as its README allows redistribution.
+- Plugins and cheat code txt files that were shared on uploader.jp are saved and hosted here, because that site deletes all of its data on January 20, 2027. For most of them, the author's permission has not been confirmed.
+- Codes that crash, control or kick other players have been removed from the txt files.
 - **If you are an author and do not want your plugin listed, please open an [issue](https://github.com/Yota1430/3gxStore/issues) or message yota1430 on Discord. It will be removed promptly.**
 
 ---

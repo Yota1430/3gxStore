@@ -11,6 +11,7 @@ on:
       - "tools/**"
       - "github.json"
       - "hosted.json"
+      - "texts.json"
       - "ゲーム.json"
 
 permissions:

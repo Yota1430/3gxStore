@@ -30,7 +30,15 @@ def lost(hosted, assets):
                     yield f"リリースにない、または中身が違う: {part['url']}"
 
 
-def problems(old, new, old_app, new_app, hosted, size):
+def lost_texts(texts, assets):
+    have = {a["url"]: a for a in assets}
+    for item in texts:
+        asset = have.get(item["url"])
+        if asset is None or asset["size"] != item["size"] or asset["digest"] != f"sha256:{item['sha256']}":
+            yield f"リリースにない、または中身が違う: {item['url']}"
+
+
+def problems(old, new, old_app, new_app, hosted, texts, size):
     if size > MAX_SIZE:
         yield f"カタログが大きすぎる: {size}"
     before, after = {p["id"] for p in old["plugins"]}, {p["id"] for p in new["plugins"]}
@@ -55,6 +63,11 @@ def problems(old, new, old_app, new_app, hosted, size):
         for url in urls(plugin):
             if not url.startswith(SOURCES):
                 yield f"使えない URL: {plugin['id']}: {url}"
+    if new.get("texts") != texts:
+        yield "txt の一覧が違う"
+    for item in texts:
+        if not item["url"].startswith(SOURCES):
+            yield f"使えない URL: {item['id']}: {item['url']}"
     if old_app and not new_app:
         yield "3gx Store の版が消えた"
     if not re.fullmatch(r"v\d+\.\d+(\.\d+)?-yota\d+", new["luma"]["version"]):
@@ -67,8 +80,11 @@ def main():
     old_app = load(before_dir / "app.json") if (before_dir / "app.json").exists() else {}
     new_app = load(after_dir / "app.json")
     hosted = load(Path(__file__).resolve().parent.parent / "hosted.json")
-    bad = list(problems(old, new, old_app, new_app, hosted, (after_dir / "catalog.json").stat().st_size))
-    bad += lost(hosted, load(after_dir / "assets.json")["assets"])
+    texts = load(Path(__file__).resolve().parent.parent / "texts.json")
+    bad = list(problems(old, new, old_app, new_app, hosted, texts, (after_dir / "catalog.json").stat().st_size))
+    assets = load(after_dir / "assets.json")["assets"]
+    bad += lost(hosted, assets)
+    bad += lost_texts(texts, assets)
     for text in bad:
         print("だめ:", text)
     if bad:

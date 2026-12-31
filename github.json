@@ -162,6 +162,21 @@
      }
     },
     {
+     "id": "yota-sushitempura",
+     "name": "Yota Plugin (Sushi/Tempura)",
+     "reading": "Yota Plugin (スシ・テンプラ) よたぷらぐいん すし てんぷら",
+     "titles": [
+      "0004000000191000",
+      "0004000000191100"
+     ],
+     "description": "Cheats and tools for Yo-kai Watch 3: Sushi and Tempura. In Japanese.",
+     "match": "-SushiTempura\\.3gx$",
+     "ja": {
+      "name": "Yota Plugin (スシ・テンプラ)",
+      "description": "妖怪ウォッチ3 スシ・テンプラのチートと便利ツール。"
+     }
+    },
+    {
      "id": "yota-busters2",
      "name": "Yota Plugin (Busters 2)",
      "reading": "Yota Plugin (バスターズ2) よたぷらぐいん ばすたーず2",

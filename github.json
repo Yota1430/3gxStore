@@ -191,7 +191,8 @@
     }
    ],
    "allow": [
-    "boot"
+    "boot",
+    "hidden"
    ]
   },
   "Yota1430/Yo-kai-Watch2.3gx": {
